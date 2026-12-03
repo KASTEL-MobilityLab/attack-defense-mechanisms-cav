@@ -1,0 +1,115 @@
+/* BibTeX key: Hasan2020
+ * ID:         S15
+ * Authors:    Monowar Hasan, Sibin Mohan, Takayuki Shimizu, Hongsheng Lu
+ * Title:      Securing Vehicle-to-Everything (V2X) Communication Platforms
+ * URL:        https://doi.org/10.1109/TIV.2020.2987430
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Table II */
+	Attacks in different communication scenarios {
+		Jamming,
+		Data flooding,
+		Sybil,
+		Message replay
+	},
+	
+	
+	/* Table III */
+	V2X Attack Classifications {
+		DoS Attacks {
+			Routing-based,
+			Flooding,
+			Jamming
+		},
+		Sybil Attacks,
+		False Data Injection
+	},
+
+	/* Table IV */
+	Further attacks on V2X {
+		Entity-centric {
+			DoS {
+				jamming,
+				flooding,
+				resource exhaustion,
+				malicious packet dropping or forwarding,
+				packet flooding
+			},
+			Sybil attack,
+			False event notification,
+			False data injection,
+			Position cheating
+		},
+		Data centric {
+			DoS {
+				packet flooding
+			},
+			Sybil attack,
+			False event notification,
+			Position cheating,
+			False data injection,
+			GPS spoofing
+		}
+	}
+},
+
+Attackers {
+	Method { /*Distinguishing feature was not explicitly mentioned in the paper */
+		Active, 
+		Passive
+	},
+	Access { /*Distinguishing feature was not explicitly mentioned in the paper */
+		Online,
+		Offline
+	},
+	Location { /*Distinguishing feature was not explicitly mentioned in the paper */
+		Internal, 
+		External
+	}
+	
+},
+
+Mitigations {
+	/* Focus on V2X, Fig. 7 */
+	Classification of Detection and Prevention Mechanisms {
+		By type {
+			Proactive, 
+			Reactive {
+				Entity-centric {
+					Behavioral,
+					Trust-based
+				}, 
+				Data-centric {
+					Plausibility-based,
+					Consistency-based
+				}
+			}
+		},
+		By scope {
+			Local,
+			Cooperative,
+			Hybrid
+		}
+		
+	},
+	/* Section VI */
+	DOS and Sybil Attack Detection {
+		DOS Detection and Mitigation,
+		Detecting Sybil Attacks {
+			Infrastructure-less Sybil Detection,
+			RSU-Assisted Sybil Detection 
+		}
+	},
+	/* Section VII */
+	Integrity Checking {
+		Event Validation,
+		Behavioral Analysis and Message Integrity Checking,
+		Location and GPS Signal Verification,
+		Reputation Analysis and Revocation
+	}
+}

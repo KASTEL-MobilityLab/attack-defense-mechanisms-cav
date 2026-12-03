@@ -1,0 +1,73 @@
+/* BibTeX key: Kloukiniotis2022
+ * ID:         S28
+ * Authors:    A. Kloukiniotis, A. Papandreou, A. Lalos, P. Kapsalas, D.-V. Nguyen, K. Moustakas
+ * Title:      Countering Adversarial Attacks on Autonomous Vehicles Using Denoising Techniques: A Review
+ * URL:        https://doi.org/10.1109/OJITS.2022.3142612
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+/* It is unclear if the leafs of perception layer and decision layer are indeed meant to be attacks.
+ * They are however depicted as such in Figure 1.
+ */
+Attacks {
+	Sensing Layer {
+		Sensor Attacks {
+			Jamming attacks,
+			Spoofing attacks
+		},
+		Adversarial Evasion Attacks {
+			Iterative methods,
+			Optimization-based methods
+		},
+		Vehicular Ad hoc Network Attacks {
+			Sybil attacks,
+			Eavesdropping attack
+		},
+		Hardware Attacks {
+			ECU Firmware attacks
+		}
+	},
+	Perception Layer {
+		Adversarial Poisoning Attacks {
+			Semantic segmentation,
+			Object detection,
+			Localization,
+			Object classification,
+			Flow estimation
+		}
+	},
+	Decision Layer {
+		Ego-motion estimation,
+		Path planning,
+		Agent trajectory prediction 
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Add Extra Model {
+		Adversarial Detection,
+		Ensemble Algorithms
+	},
+	Modify Data {
+		Feature Denoising,
+		Input Transformation {
+			Traditional low-level image processing {
+				Unsupervised Traditional Restoration Techniques,
+				Supervised Traditional Restoration Techniques
+			},
+			Supervised Adversarial Defense
+		},
+		Adversarial Training
+	},
+	Modify Model {
+		Gradient Hiding,
+		Defensive Distillation,
+		Network Verification
+	}
+}

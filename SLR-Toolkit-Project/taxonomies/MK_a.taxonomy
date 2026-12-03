@@ -1,0 +1,78 @@
+/* BibTeX key: Mikavica2021
+ * ID:         S243
+ * Authors:    Branka Mikavica, Aleksandra Kostic-Ljubisavljevic
+ * Title:      Blockchain-based solutions for security, privacy, and trust management in vehicular networks: a survey
+ * URL:        https://doi.org/10.1007/s11227-021-03659-x
+ */
+   
+Protection Goals {
+	/*Section 2.1 */
+	Availability,
+	Confidentiality,
+	Authenticity,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	/*no attack classification*/
+},
+
+Attackers {
+	/*no attacker classification */
+	
+},
+
+Mitigations {
+	privacy preservation schemes { /* Section 2.2 */
+		schemes based on symmetric cryptography,
+		schemes based on public key infrastructure,
+		schemes based on identity-based signature,
+		schemes based on certificateless signature,
+		schemes based on group signature
+	},
+	Trust management in vehicular networks {/* Section 2.3 */
+		Entity-centric trust methods,
+		Data-centric trust methods,
+		Combined  trust methods
+	},
+	Cryptography mechanism { /* Table 3 */
+		Hybrid cryptography,
+		PKI,
+		Key exchange,
+		RSA encryption and AES encryption
+	},
+	Trust management method { /* Table 4 */
+		Combined trust method,
+		Entity centric,
+		Cluster-based
+	},
+	Blockchain { 
+		Blockchain type { /* Section 2.4 and 3.1 */
+			public, 
+			private,
+			consortium
+		},
+		Blockchain-based solutions for security threats in vehicular networks { /* Section 3.1 */
+			Blockchain-based solutions for security threats in VANETs,
+			Blockchain-based solutions for security threats in vehicular delay-tolerant networks,
+			Blockchain-based solutions for security threats in vehicular social networking,
+			Blockchain-based solutions for security threats in IoV,
+			Blockchain-based solutions for security threats among connected vehicles,
+			Blockchain-based solutions for security threats among electric vehicles,
+			Blockchain-based solutions for security threats in vehicular fog computing
+		},
+		Blockchain-based solutions for privacy preservation in vehicular networks { /* Section 3.2 */
+			Blockchain-based solutions for privacy preservation in VANET,
+			Blockchain-based solutions for privacy preservation in IoV,
+			Blockchain-based solutions for privacy preservation among connected vehicles,
+			Blockchain-based solutions for privacy preservation in vehicular fog computing
+			},
+		Blockchain-based solutions for trust management in vehicular networks { /* Section 3.3 */
+			Blockchain-based solutions for trust management in VANETs,
+			Blockchain-based solutions for trust management in IoV,
+			Blockchain-based solutions for trust management among connected vehicles,
+			Blockchain-based solutions for trust management in vehicular edge computing networks
+		}
+	}
+}

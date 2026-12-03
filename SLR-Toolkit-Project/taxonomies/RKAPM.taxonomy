@@ -1,0 +1,59 @@
+/* BibTeX key: Rajapaksha2023
+ * ID:         S139
+ * Authors:    Sampath Rajapaksha, Harsha K. Kalutarage, M. Omar Al-Kadri, Andrei Petrovski, Garikayi Madzudzo, Madeline Cheah
+ * Title:      AI-Based Intrusion Detection Systems for In-Vehicle Networks: A Survey
+ * URL:        https://doi.org/10.1145/3570954
+ */
+
+Protection Goals {
+	Authentication,
+	Confidentiality,
+	Integrity
+},
+
+Attacks {
+	/* Focus on in-vehicle networks (Section 4.3, Figure 6) */
+	DoS,
+	Fuzzing,
+	Replay,
+	Spoofing, /* Further distinguished as "RPM spoofing" and "gear spoofing", but classification unclear */
+	Masquerade, /* Also referred to as "impersonation" within the paper */
+	Other,
+
+	/* Table 2 */
+	Spoofing, 
+	CAN message injection, 
+	Information disclosure,
+	Brute force
+
+	/* Paper refers to many other (types of) attacks (especially in the tables included), but their classification is unclear.
+	 * In particular there is a set of "plateau", "continuous", "playback", "suppress", and "flooding" attacks introduced by a specific dataset (Section 5.5) 
+	 */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	
+	/* Intrusion detection systems (Section 5, Figure 6 and 7) */
+	ID-Based Detection,
+	Payload-Based Detection,
+	CAN Frame-Based Detection,
+	Physical Characteristics-Based Detection
+
+	/* Each detection can be realized with a specific ML training and a specific AI algorithm.
+	 * 
+	 * ML Training {
+	 *	 Supervised Learning, Unsupervised Learning
+	 * },
+	 *
+	 * AI Algorithm {
+	 *   Traditional ML Models,
+	 *   Deep Learning Models,
+	 *   Sequence Learning Models,
+	 *   Hybrid Models
+	 * }
+	 */
+}

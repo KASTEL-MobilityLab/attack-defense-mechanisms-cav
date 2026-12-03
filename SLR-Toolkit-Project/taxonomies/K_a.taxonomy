@@ -1,0 +1,23 @@
+/* BibTeX key: Kadam2021
+ * ID:         S164
+ * Authors:    Megha V. Kadam
+ * Title:      Recent security solutions for VANET communications: A systematic review
+ * URL:        https://www.turcomat.org/index.php/turkbilmat/article/view/2637
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Cryptography Based Methods,
+	Trust Based Methods
+}

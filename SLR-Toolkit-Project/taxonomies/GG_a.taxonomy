@@ -1,0 +1,155 @@
+/* BibTeX key: Gayathri2022
+ * ID:         S111
+ * Authors:    M. Gayathri, C. Gomathy
+ * Title:      An Overview of Security Services and Trust-Based Authentication Schemes in VANET
+ * URL:        https://doi.org/10.1007/978-981-16-8721-1_19
+ */
+
+ /* Focus of taxonomy on trust-based authentication schemes in VANET
+  * Also includes classifications of trust models and risk elements (see below)
+  */
+
+Protection Goals {
+	Authentication,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Non-Repudiation
+
+	/* The paper also includes Digital certificates and Digital signatures in the same place, 
+	 * but the running text clearly states that there is only the "five categories" above */
+},
+
+Attacks {
+	Authentication {
+		Tunneling,
+		Sybil attack,
+		GPS spoofing,
+		Node impersonation,
+		Replay attack,
+		Message tampering
+	},
+	Availability {
+		Denial of service,
+		Malware attack,
+		Jamming,
+		Broadcast tampering,
+		Black and gray hole attack,
+		Spamming,
+		Greedy behavior attack
+	},
+	Integrity {
+		Masquerading,
+		Illusion attack
+	},
+	Confidentiality {
+		Traffic analysis attack,
+		Eavesdropping,
+		Man in the middle attack
+	},
+	Non-Repudiation {
+		Repudiation attack
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	Authentication {
+		Tunneling {
+			RSU cooperation-based approach
+		},
+		Sybil attack {
+			PKC,
+			PVM,
+			RTM
+		},
+		GPS spoofing {
+			RSU cooperation-based approach
+		},
+		Node impersonation {
+			Kalman filter and watermarking
+		},
+		Replay attack {
+			Pseudo identity-joining process with the _RSU /* RSU in parentheses -> typo? */ 
+		},
+		Message tampering {
+			The watchdog-based scheme,
+			AWF
+		}
+	},
+	Availability {
+		Denial of service {
+			MMPDA
+		},
+		Malware attack {
+			Updating software regularly
+		},
+		Jamming {
+			The measure of correlation among the error and the correct reception times
+		},
+		Broadcast tampering {
+			Threshold-based trust
+		},
+		Black, gray hole attack {
+			AODV,
+			Dynamic trust-based method
+		},
+		Spamming {
+			Updating of software
+		},
+		Greedy behavior attack {
+			GDVAN
+		}
+	},
+	Integrity {
+		Illusion attack {
+			Plausibility validation network - PVN
+		}
+	},
+	Confidentiality {
+		Traffic analysis attack {
+			Homomorphic encryption operation on Global Encoding Vectors - GEVs
+		},
+		Eavesdropping {
+			Strong firewalls
+		},
+		Man in the middle attack {
+			Strong firewalls
+		}
+	},
+	Non-Repudiation {
+		Repudiation attack {
+			Digital signature
+		}
+	}
+},
+
+
+Trust Models {
+	Entity-based,
+	Data-oriented,
+	Hybrid
+},
+
+Risk Elements {
+	Application type {
+		Infotainment application,
+		Traffic efficiency,
+		safety application
+	},
+	Vehicle context {
+		Time,
+		Lane,
+		Road,
+		Traffic,
+		Speed,
+		Weather
+	},
+	Driver-s attitude {
+		Experience,
+		Age
+	}
+}

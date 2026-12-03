@@ -1,0 +1,64 @@
+/* BibTeX key: Kumar2022
+ * ID:         S178
+ * Authors:    Santosh Kumar, Amol Vasudeva, Manu Sood
+ * Title:      Sybil Attack Countermeasures in Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1109/CIEES55704.2022.9990799
+ */
+
+/* Paper is mainly about sybil attacks */
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* Some of the critial security attacks on VANETs */
+	Black Hole Attack,
+	Bogus Information Attack,
+	Denial of Service Attack,
+	Eavesdropping,
+	Fake Information,
+	GPS Spoofing,
+	Impersonation Attack,
+	Location Trailing,
+	Malware Attack,
+	Man-in-the-Middle Attack,
+	Masquerading,
+	Replay Attack,
+	Routing Attack,
+	Spamming Attack,
+	Timing Attack,
+	Sybil Attack {
+		Based on Identity {
+			Fabricated identity Sybil attack,
+			Stolen or spoofed or impersonation identity Sybil attack
+		},
+		Based on Communication {
+			Direct Sybil attack,
+			Indirect Sybil attack
+		},
+		Based on Participation {
+			Simultaneous Sybil assault,
+			Non-simultaneous Sybil assault
+		}
+	}
+},
+
+Attackers {
+	/* No attacker differentiation given */
+},
+
+Mitigations {
+	/* Countermeasures for sybil attack 
+	 * Each solution is only backed by a single source, so this seems more like different solutions and not a classification. 
+	 */
+	Sybil Attack {
+		Identity Authentication,
+		Location Verification,
+		Resource Testing,
+		Received Signal Strength Indicator,
+		Trust and Reputation value,
+		Angel of Arrival-based Approach,
+		Cryptography-based Solutions,
+		Data Mining-based Solutions
+	}
+}

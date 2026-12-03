@@ -1,0 +1,234 @@
+/* BibTeX key: Safwat2022
+ * ID:         S63
+ * Authors:    Mena Safwat, Ali Elgammal, Eslam G. AbdAllah, Marianne A. Azer
+ * Title:      Survey and taxonomy of information-centric vehicular networking security attacks
+ * URL:        https://doi.org/10.1016/j.adhoc.2021.102696
+ */
+   
+Protection Goals { /* Section 3 */
+	Data integrity,
+	Availability,
+	Confidentiality,
+	Authentication,
+	Non-repudiation and Privacy
+},
+
+Attacks {
+
+	Types { /* Figure 5 and Section 3 */
+		
+		/* Protection goals reused to classify attack types, which are assigned to VANETs and/or ICN (Information Centric Networks).
+		 * 
+		 * According to Figure 6, some attacks are eliminated by the integration of ICN in VANETs.
+		 * Conversely, one attack (Void Announcement) is newly introduced by the integration.
+		 */
+		Data integrity {
+			VANETs {
+				Message Suppression,
+				Masquerading, /* Eliminated */
+				Replay
+			},
+			ICN {
+				Packet mistreatment
+			}
+		},
+		Availability {
+			VANETs {
+				Denial-of-service attack,
+				Jamming,
+				Black-hole,
+				Malware,
+				Broadcast Tampering, /* Eliminated */
+				Greedy Behavior,
+				Spamming
+			},
+			ICN {
+				Flooding,
+				Routing Source,
+				Mobile blockade,
+				Bogus announcements,
+				Cache pollution { /* Eliminated */
+					Random Requests Attack,
+					Unpopular Requests Attack
+				},
+				Jamming
+			},
+			
+			Integration of ICN in VANETs {
+				Void Announcement /* Introduced */
+			}
+		},
+		Confidentiality { 
+			/* Each of the attacks applies to both ICN and VANETs */
+				Eavesdropping, /* Eliminated */
+				Traffic Analysis /* Eliminated */
+		},
+		Authentication {
+			VANETs {
+				GPS Spoofing,
+				Free-Riding,
+				Sybil, /* Eliminated */
+				Tunneling
+			},
+			ICN {
+				Hijacking,
+				Breaching signer-s key, /* Falsely assigned to Confidentiality in Figure 5 */
+				Unauthorized access
+			}
+		},
+		Non-repudiation_Privacy {
+			VANETs {
+				Repudiation /* Eliminated */
+			},
+			ICN {
+				Watchlist, /* Eliminated */
+				Sniffing, /* Eliminated */
+				Interception, /* Eliminated */
+				Time analysis /* Eliminated */
+			}
+		}
+	},
+	
+	Severity { /* Section 5 and Table 1 */
+				
+		Scale {
+			Low,
+			Medium,
+			High
+		},
+		
+		Metrics {
+			
+			/* Severity of each attack type defined per metric in Figure 8,
+			 * scales include 'no impact' as well */
+			
+			Generic {
+				Built-in security,
+				Resources consuming
+			},
+			ICN {
+				Data continuous updates, 
+				In-network caching,
+				Name-based routing
+			},
+			VANETs {
+				Ultra low latency communications,
+				Predictability, 
+				Breach crises
+			}
+		}
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations { /* Classified by protection goals and attack types (with some mitigations N/A) */
+	Data integrity {
+		Message suppression {
+			Forged data filtering scheme
+		},
+		Masquerading {
+			Unique verifiable keys
+		},
+		Replay {
+			Timestamp technique
+		},
+		Packet Mistreatment {
+			/* Mitigations N/A */
+		}
+	},
+	Availability {
+		Distributed Denial-of-Service {
+			Storage-efficient data structure and Bloom filter detection method
+		},
+		Jamming {
+			/* Mitigations N/A */
+		},
+		Black-hole {
+			Cross layer detection schemes
+		},
+		Malware {
+			/* Mitigations N/A */
+		},
+		Broadcast Tampering {
+			Watchdog-based detection schemes
+		},
+		Greedy Behavior {
+			Linear regression schemes
+		},
+		Spamming {
+			/* Mitigations N/A */
+		},
+		Flooding {
+			Rate limitation approach
+		},
+		Mobile blockade {
+			GMLF mechanism
+		},
+		Routing Source {
+			GMLF mechanism
+		},
+		Bogus announcements {
+			/* Mitigations N/A */
+		},
+		Cache pollution {
+			/* Mitigations N/A */
+		},
+		Void Announcement {
+			/* Mitigations N/A */
+		}
+	},
+	Confidentiality {
+		Eavesdropping {
+			Proximity-based,
+			Steganographic,
+			Cryptographic
+		},
+		Traffic Analysis {
+			VIPER Protocol
+		}
+	},
+	Authentication {
+		GPS Spoofing {
+			Attack detection framework
+		},
+		Free-Riding {
+			Cooperative message authentication scheme
+		},
+		Sybil Attacks {
+			EBRS,
+			SybilGuard
+		},
+		Tunneling {
+			Packet leashes method
+		},
+		Hijacking {
+			/* Mitigations N/A */
+		},
+		Breaching signer-s key {
+			/* Mitigations N/A */
+		},
+		Unauthorized access {
+			/* Mitigations N/A */
+		}
+	},
+	Non-repudiation_Privacy {
+		Repudiation {
+			ACPN framework
+		},
+		Watchlist {
+			/* Mitigations N/A */
+		},
+		Sniffing {
+			/* Mitigations N/A */
+		},
+		Interception {
+			/* Mitigations N/A */
+		},
+		Time analysis {
+			/* Mitigations N/A */
+		}
+	}
+}

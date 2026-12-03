@@ -1,0 +1,41 @@
+/* BibTeX key: Sumra2015
+ * ID:         S91
+ * Authors:    Irshad Ahmed Sumra, Halabi Bin Hasbullah, Jamalul-Lail Bin AbManan
+ * Title:      Attacks on security goals (confidentiality, integrity, availability) in VANET: A survey
+ * URL:        https://doi.org/10.1007/978-981-287-158-9_5
+ */
+   
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability
+},
+
+Attacks {
+	Confidentiality {
+		Monitoring Attack,
+		Traffic Analysis Attack,
+		Man in the Middle Attack
+	},
+	Integrity {
+		Message Alteration Attack,
+		Message Fabrication Attack,
+		Incorrect Data Injecting Attack
+	},
+	Availability {
+		Denial of Service Attack,
+		Distributed Denial of Service Attack,
+		Broadcast Tampering Attack,
+		Malware Attack,
+		Spamming Attack,
+		Blackhole Attack 
+	}
+},
+
+Attackers {
+	/* No attackers classified. */
+},
+
+Mitigations {
+	/* No mitigations classified. */
+}

@@ -1,0 +1,50 @@
+/* BibTeX key: Hussain2022
+ * ID:         S18
+ * Authors:    Naziya Hussain, Preeti Rani, Harsha Chouhan, Urvashi Sharma Gaur
+ * Title:      Cyber Security and Privacy of Connected and Automated Vehicles (CAVs)-Based Federated Learning: Challenges, Opportunities, and Open Issues
+ * URL:        https://doi.org/10.1007/978-3-030-85559-8_11
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks { /* Table 3 */
+	Poisoning,
+	Eavesdropping, 
+	Inference,
+	GANs,
+	Poisoning trojans, 
+	Model update poisoning,
+	Eavesdropping,
+	Backdoor attacks, 
+	System calculation of the communication costs
+	Poisoning attacks 
+	Malicious server
+	Sybil-based label flipping backdoor poisoning attacks
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	FL Defense approaches { /* Table 3 */
+		Sniper,
+		Knowledge distillation,
+		Anomaly Detection,
+		Moving target defense,
+		Pruning,
+		Data Sanitization,
+		Trusted execution environment,
+		Fool-s gold,
+		Federated multitask learning
+	},
+	Enhancement privacy preservation method in FL { /* Table 4: VerifyNet left out as does not seem to be a class */
+		Multi-party computation of confidentiality,
+		Privacy differential,
+		Hybridized,
+		VerifyNet,
+		Adversarial training
+	}
+}

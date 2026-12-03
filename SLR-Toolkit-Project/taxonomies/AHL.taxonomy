@@ -1,0 +1,43 @@
+/* BibTeX key: Ali2019
+ * ID:         S116
+ * Authors:    Ikram Ali, Alzubair Hassan, Fagen Li
+ * Title:      Authentication and privacy schemes for vehicular ad hoc networks (VANETs): A survey
+ * URL:        https://doi.org/10.1016/j.vehcom.2019.02.002
+ */
+   
+Protection Goals {
+	Source authentication,
+	Message authentication,
+	Privacy,
+	Collusion resistance,
+	Non-repudiation,
+	Traceability,
+	Un-linkability,
+	Identity anonymity,
+	Un-forgeability
+},
+
+Attacks {
+	Modification,
+	DoS,
+	Impersonation,
+	Bogus information,
+	Replay,
+	ID disclosure,
+	Sybil,
+	Location tracking
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	VANETs authentication and privacy schemes {
+		Pseudonymous based authentication and privacy schemes - PAPS,
+		Group signature based authentication and privacy schemes - GAPS,
+		ID-PKC based authentication and privacy schemes - IAPS,
+		Hybrid anonymous based authentication and privacy schemes - HAPS
+	}
+
+}

@@ -1,0 +1,46 @@
+/* BibTeX key: Pavithra2020
+ * ID:         S76
+ * Authors:    T. Pavithra, B.S. Nagabhushana
+ * Title:      A Survey on Security in VANETs
+ * URL:        https://doi.org/10.1109/ICIRCA48905.2020.9182823
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks { /* Table I, distinguished by (a) type of packet, (b) protocol stack, and (c) activity of attackers */
+	Denial of Service, /* Section III.A */
+	Black Hole attack, /* Section III.B */
+	Cooperative Blackhole attack,
+	Gray hole attack, /* Section III.C */
+	Worm hole attack, /* Section III.D */
+	Flooding, /* Section III.E */
+	Jelly Fish attack, /* Section III.F */
+	Packet drop attack, /* Section III.G */
+	Sybil Attack, /* Section III.H */
+	Bogus Registration attack, /* Section III.I */
+	Byzantine, /* Section III.P */
+	Cache Poisoning, /* Section III.J */
+	Cooperative Blackmail,
+	Data Corruption,
+	Eavesdropping,
+	Impersonation attack, /* Section III.K */
+	Jamming, /* Section III.L */
+	Location disclosure attack,
+	Man In the Middle attack, /* Section III.M */
+	Repudiation,
+	Resource Consumption attack,
+	Rushing attack, /* Section III.N */
+	Session hijacking, /* Section III.O */
+	Sink Hole attack,
+	Traffic Analysis
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

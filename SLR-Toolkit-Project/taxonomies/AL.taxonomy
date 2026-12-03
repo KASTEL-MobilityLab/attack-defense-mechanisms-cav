@@ -1,0 +1,103 @@
+/* BibTeX key: Al-Turjman2020
+ * ID:         S258
+ * Authors:    Fadi Al-Turjman, Joel Poncha Lemayian
+ * Title:      Intelligence, security, and vehicular sensor networks in internet of things (IoT)-enabled smart-cities: An overview
+ * URL:        https://doi.org/10.1016/j.compeleceng.2020.106776
+ */
+ 
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {  /* restricted to attacks on Vehicular Sensor Networks */
+
+	/* two separate classifications given (one of them referring to "Threats") without any clear relation */
+	
+	Threats { /* Figure 2 */
+		Physical Attacks {
+			Micro-Probing,
+			Reverse Engineering
+		},
+		
+		Side Channel Attacks {
+			Timing Analysis,
+			Power Analysis,
+			Fault Analysis,
+			Electromagnetic Analysis
+		},
+		
+		Environmental Attacks,
+		
+		Cryptanalysis Attacks {
+			Ciphertext-only attack,
+			Known-plaintext attack,
+			Chosen-plaintext attack,
+			Man-in-the-middle attack
+		},
+		
+		Software Attacks {
+			Virus,
+			Trojan-Horse,
+			Logic Bombs,
+			Worms,
+			Denial of Service
+		},
+		
+		Network Attacks {
+			Monitor and Eavesdropping,
+			Traffic Analysis,
+			Camouflage,
+			Denial of Service Attacks,
+			Node Subversion,
+			Node Malfunction,
+			Node Capture,
+			Node Outage,
+			Message Corruption,
+			False Node,
+			Replication Attacks,
+			Routing Attacks
+		}
+	},
+
+	Types { /* Section 6.2, listed separately from the taxonomy above */
+		Masquerade,
+		False Information,
+		Location Tracking,
+		GPS Spoofing,
+		Physical or Electronic Outage,
+		Wormhole,
+		Black Hole,
+		Malware and Spam,
+		Illusion Attack,
+		Impersonation Attack
+	}
+	
+},
+
+Attackers {
+	Side { /* distinguishing feature was not explicitly mentioned in the paper */
+		Insider,
+		Outsider
+	},
+	
+	Intention { /* distinguishing feature was not explicitly mentioned in the paper */
+		Malicious,
+		Rationale
+	},
+	
+	Activity { /* distinguishing feature was not explicitly mentioned in the paper */
+		Active,
+		Passive
+	},
+	
+	Scope { /* distinguishing feature was not explicitly mentioned in the paper */
+		Local,
+		Extended
+	}
+},
+
+Mitigations { /* Section 4.3 */
+	Symmetric algorithms - secret-key algorithms,
+	Asymmetric algorithms - public-key algorithms,
+	Hash functions
+}

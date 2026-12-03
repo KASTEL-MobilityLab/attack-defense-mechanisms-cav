@@ -1,0 +1,32 @@
+/* BibTeX key: Dolnak2019
+ * ID:         S112
+ * Authors:    I. Dolnak, A. Jantosova, J. Litvik
+ * Title:      An overview of DNS security in V2X networks
+ * URL:        https://doi.org/10.1109/ICETA48886.2019.9040111
+ */
+
+/* Focus of taxonomy on DNS security in V2X networks */
+
+Protection Goals {
+	/* No protection goals classified */
+},
+
+Attacks {
+	DNS attacks {
+		Domain hijacking,
+		DNS flood attack,
+		Distributed Reflection Denial of Service,
+		Cache poisoning,
+		DNS hijack attack,
+		Random subdomain attack,
+		Phantom domain attack
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	/* No definite classification of mitigations  */
+}

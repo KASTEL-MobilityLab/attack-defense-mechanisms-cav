@@ -1,0 +1,25 @@
+/* BibTeX key: Mohammadi2015
+ * ID:         S163
+ * Authors:    Mahdiyeh Ali Mohammadi, Ali A. Pouyan
+ * Title:      Defense mechanisms against Sybil attack in vehicular ad hoc network
+ * URL:        https://doi.org/10.1002/sec.1049
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Only Sybil attack on VANET is considered */
+	Resource testing methods,
+	Methods based on Location - position verification,
+	Methods based on encryption and authentication
+}

@@ -1,0 +1,22 @@
+/* BibTeX key: Khodaei2015
+ * ID:         S182
+ * Authors:    Mohammad Khodaei, Panos Papadimitratos
+ * Title:      The Key to Intelligent Transportation: Identity and Credential Management in Vehicular Communication Systems
+ * URL:        https://doi.org/10.1109/MVT.2015.2479367
+ */
+   
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* No attacks given */
+},
+
+Attackers {
+	/* No classification of attackers given */
+},
+
+Mitigations {
+	/* No mitigations given */
+}

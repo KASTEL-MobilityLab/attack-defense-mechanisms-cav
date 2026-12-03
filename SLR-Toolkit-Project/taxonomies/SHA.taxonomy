@@ -1,0 +1,48 @@
+/* BibTeX key: Sumra2014
+ * ID:         S70
+ * Authors:    Irshad Ahmed Sumra, Halabi Bin Hasbullah, Jamalul-Lail Bin Abmanan
+ * Title:      Effects of attackers and attacks on availability requirement in vehicular network: A survey
+ * URL:        https://doi.org/10.1109/ICCOINS.2014.6868376
+ */
+
+/* Paper restricted to availability attacks */
+   
+Protection Goals { /* Table I */
+	Entity identification,
+	Entity authentication,
+	Attribute authentication,
+	Privacy preservation,
+	Non-repudiation,
+	Confidentiality,
+	Availability,
+	Data Trust
+},
+
+Attacks { /* Section III */
+	Denial of Services Attack {
+		Drop Communication Packets,
+		Network Overloaded or Overwhelm Network Resources,
+		Jammed Communication channels in V2V and V2R
+	},
+	Distributed Denial of Service Attack,
+	Broadcast Tampering Attack,
+	Malware Attack,
+	Spamming Attack,
+	Black Hole Attack	
+},
+
+Attackers { /* restricted to 'Availability' security requirements (Fig. 2) */
+	Malicious Attacker {
+		Passive Attacker
+	},
+	Active Attacker {
+		Insider Attacker
+	},
+	Local Attacker {
+		Outsider Attacker
+	}
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

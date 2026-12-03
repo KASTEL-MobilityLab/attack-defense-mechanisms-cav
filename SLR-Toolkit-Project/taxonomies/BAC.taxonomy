@@ -1,0 +1,42 @@
+/* BibTeX key: Bernardini2017
+ * ID:         S7
+ * Authors:    César Bernardini, Muhammad Rizwan Asghar, Bruno Crispo
+ * Title:      Security and privacy in vehicular communications: Challenges and opportunities
+ * URL:        https://doi.org/10.1016/j.vehcom.2017.10.002
+ */
+
+/* There are security and privacy issues addressed separately for 
+ * intra-vehicle communications (Section 3),
+ * in-vehicle network gateways (Section 4), and
+ * inter-vehicle communication (Section 5).
+ *  
+ * However these issues span protection goals (e.g. "Integrity"), 
+ * mitigations (e.g. "Vehicular Public Key Infrastructure"), 
+ * technologies (e.g. "Self-adaptive Network"), 
+ * and attacks (e.g. "Attacks on Third Party Interfaces).
+ *  
+ * Accordingly, there is no dedicated classification of attacks or mitigations.
+ */
+
+Protection Goals {
+	Authentication,
+	Intellectual Property Protection,
+	Confidentiality,
+	Integrity,
+	Access Control,
+	Message Freshness,
+	Privacy,
+	Availability
+},
+
+Attacks {
+	/* No attacks classified. */ 
+},
+
+Attackers {
+	/* No attackers classified. */
+},
+
+Mitigations {
+	/* No mitigations classified. */
+}

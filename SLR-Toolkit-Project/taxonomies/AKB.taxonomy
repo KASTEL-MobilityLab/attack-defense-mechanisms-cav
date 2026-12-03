@@ -1,0 +1,41 @@
+/* BibTeX key: Amirkhani2023
+ * ID:         S29
+ * Authors:    Abdollah Amirkhani, Mohammad Parsa Karimi, Amin Banitalebi-Dehkordi
+ * Title:      A survey on adversarial attacks and defenses for object detection and their applications in autonomous vehicles
+ * URL:        https://doi.org/10.1007/s00371-022-02660-6
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Adversarial Attacks in autonomous vehicles {
+		Black Box {
+			Transformation method,
+			Score method,
+			Decision method
+		},
+		White Box {
+			Gradient-based method,
+			Optimization-based method,
+			Generative method
+		}
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Proactive {
+		Model Ensemble,
+		Certified Robustness,
+		Network Regularization
+	},
+	Reactive {
+		Adversarial Detection,
+		Feature Squeezing,
+		Anomaly Detection
+	}
+}

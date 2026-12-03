@@ -1,0 +1,34 @@
+/* BibTeX key: Rathod2017
+ * ID:         S249
+ * Authors:    Arpita Rathod, Shreya Patel
+ * Title:      A survey on black hole & gray hole attacks detection scheme for vehicular ad-hoc network
+ * URL:        https://www.irjet.net/archives/V4/i11/IRJET-V4I11275.pdf
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	Impersonation Attack,
+	Denial of Service Attack,
+	Routing Attack {
+		Worm Hole Attack,
+		Black Hole Attack,
+		Gray Hole Attack
+	}
+},
+
+Attackers {
+	Passive Attacker,
+	Active Attacker,
+	Insider Attacker,
+	Outsider Attacker,
+	Malicious Attacker,
+	Rational Attacker,
+	Local Attackers
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

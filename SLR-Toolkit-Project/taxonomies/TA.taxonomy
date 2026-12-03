@@ -1,0 +1,66 @@
+/* BibTeX key: DeepaThilak2016
+ * ID:         S235
+ * Authors:    K. Deepa Thilak, A. Amuthan
+ * Title:      DoS attack on VANET routing and possible defending solutions-A survey
+ * URL:        https://doi.org/10.1109/ICICES.2016.7518892
+ */
+   
+Protection Goals {
+	Authenticity,
+	Integrity,
+	Confidentiality,
+	Availability,
+	Non-Repudiation
+},
+
+Attacks {
+	Attacks by Protection Goals { /* Table 1 */
+		Authenticity {
+			Sybil attack,
+			Replay attack,
+			GPS Spoofing,
+			Position faking
+		},
+		Integrity {
+			Replay,
+			Message Suppression or Fabrication or Alteration,
+			Masquerade
+		},
+		Confidentiality {
+			Eavesdropping,
+			Information gathering,
+			Traffic analysis
+		},
+		Availability {
+			DoS,
+			Jamming,
+			Black Hole attack,
+			broadcast tampering
+		},
+		Non-Repudiation {
+			Loss of event traceability
+		}
+	},
+	
+	DoS attack { /*3.2. enumeration */
+		DoS,
+		Flooding,
+		Jamming attack,
+		Black Hole attack,
+		Broadcast tampering or spamming,
+		Malware,
+		Distributed DoS
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Solutions for DoS in VANET {
+		Cryptographic solutions
+		
+		/* other solutions are IP-based, routing algorithm, etc but not explicitly classified by the authors */
+	}
+}

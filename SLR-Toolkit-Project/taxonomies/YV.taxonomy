@@ -1,0 +1,33 @@
+/* BibTeX key: Yadav2016
+ * ID:         S321
+ * Authors:    Kirti A. Yadav, P. Vijayakumar
+ * Title:      VANET and its security aspects: A review
+ * URL:        https://doi.org/10.17485/ijst/2016/v9i44/97105
+ */
+   
+Protection Goals {
+	Availability,
+	Integrity,
+	Confidentiality,
+	Privacy,
+	Authentication,
+	Non-Repudiation,
+	Freshness
+},
+
+Attacks {
+	/* No attacks classified */
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	Authentication,
+	Group signature,
+	Detection and correction of malicious data,
+    Hardware security,
+    Public key infrastructure,
+    Certificate revocation
+}

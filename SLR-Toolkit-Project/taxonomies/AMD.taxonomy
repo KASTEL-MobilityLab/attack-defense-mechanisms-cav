@@ -1,0 +1,35 @@
+/* BibTeX key: Atmaca2019
+ * ID:         S166
+ * Authors:    Ugur I. Atmaca, Carsten Maple, Mehrdad Dianati
+ * Title:      Emerging privacy challenges and approaches in CAV systems
+ * URL:        https://doi.org/10.1049/cp.2019.0141
+ */
+   
+Protection Goals {
+	Authentication,
+	Data integrity,
+	Privacy and anonymity,
+	Availability,
+	Traceability and revocation,
+	Authorisation,
+	Non-repudiation,
+	Robustness,
+	Confidentiality
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Section 6 */
+	Privacy-Preserving Approaches {
+		Privacy Based on Anonymity,
+		Privacy Based on Perturbation,
+		Privacy Based on Cryptography
+	}
+}

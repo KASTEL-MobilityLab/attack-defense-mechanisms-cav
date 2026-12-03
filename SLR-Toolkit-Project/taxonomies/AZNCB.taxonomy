@@ -1,0 +1,170 @@
+/* BibTeX key: Ahmad2024
+ * ID:         S41
+ * Authors:    Jameel Ahmad, Muhammad Umer Zia, Ijaz Haider Naqvi, Jawwad Nasar Chattha, Faran Awais Butt, Tao Huang, Wei Xiang
+ * Title:      Machine learning and blockchain technologies for cybersecurity in connected vehicles
+ * URL:        https://doi.org/10.1002/widm.1515
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Sensors in CAVs {
+		Camera {
+			Visible Light {
+				Blinding with confronted Laser,
+				adversarial image,
+				fake vision,
+				blind spot
+			}
+		},
+		GPS {
+			Microwave {
+				Spoofing,
+				Jamming
+			}
+		},
+		RADAR {
+			mmWave {
+				Spoofing,
+				Jamming
+			}
+		},
+		LiDAR {
+			Infrared Laser {
+				Spoofing,
+				Jamming,
+				DoS,
+				Replay Attack
+			}
+		},
+		IMU {
+			Electrical {
+				Acoustic perturbations in gyro and accelerometer readings,
+				false road gradient data
+			}
+		}
+	},
+	Intra-vehicle network {
+		CAN {
+			Masquerading attacks,
+			Eavesdropping attacks,
+			Injection attacks,
+			Replay attacks,
+			Bus-off attacks,
+			Denial of service
+		},
+		LIN {
+			Message spoofing,
+			Response collision,
+			Header collision
+		},
+		FlexRay {
+			Static segment attacks
+		},
+		MOST {
+			Synchronization disruption attacks,
+			Jamming attacks			
+		},
+		Ethernet {
+			Network access attacks,
+			Traffic confidentiality attacks,
+			Traffic integrity attacks,
+			Control override attacks,
+			In-vehicle network access attacks,
+			Dongle exploitation attacks
+		}
+	},
+	V2X threats {
+		DoS attacks,
+		Black-hole attacks,
+		Replay attacks,
+		Sybil attacks,
+		Malware,
+		Falsified-information attacks,
+		Timing attacks,
+		Impersonation attacks
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	V2X {
+		Detection {
+			RADAR sensor failure and cyberattack {
+				Observer based semi-autonomous adaptive cruise control
+			},
+			Sensor anomaly or cyberattack {
+				CNN-KF based anomaly detection and identification
+			},
+			Denial of service {
+				IDS - LSTM auto-encoder algorithm-based intrusion detection system,
+				DSE - decentralized security exchange
+			}, 
+			sniffing {
+				IDS - LSTM auto-encoder algorithm-based intrusion detection system,
+				DSE - decentralized security exchange
+			},
+			distributed denial of service {
+				IDS - LSTM auto-encoder algorithm-based intrusion detection system,
+				DSE - decentralized security exchange
+			},
+			spoofing and replay attacks {
+				IDS - LSTM auto-encoder algorithm-based intrusion detection system,
+				DSE - decentralized security exchange
+			},
+			Intrusion detection prediction and reaction systems {
+				Cooperative game model
+			},
+			Platooning {
+				Denial of service {
+					CACC - Observer based cooperative adaptive cruise control,
+					biometric privacy,
+					resilient distributed Kalman filter
+				}
+			},
+			Data Injection Attack on RADAR or IMU or LiDAR or Camera and roadside sensor {
+				Multi-armed bandit algorithm for safe speed and distance between vehicles
+			},
+			In-vehicle CAN {
+				Low-rate replay-based injection attacks {
+					Subsequence mining-based anomaly detection
+				}
+			},
+			In-vehicle CAN-FD {
+				Masquerade attacks {
+					Message authentication codes
+				}
+			},
+			Distributed denial-of-service {
+				Blockchain
+			},
+			Denial-of-service {
+				Blockchain-secured fog computing,
+				SVM classifier
+			},
+			Presence of Malicious Devices {
+				TOPSIS - Blockchain-secured trust model based on technique for order preference by similarity to the ideal solution
+			},
+			Internal and external sensors and communication channels {
+				Cloud-assisted computing, AWS cloudlets
+			}
+		}
+	},
+	Adversarial Attacks {
+		Proactive {
+			Adversarial training,
+			Network distillation,
+			Classifier and model modification,
+			Model ensemble,
+			Network regularization
+		},
+		Reactive {
+			Adversarial detection,
+			Adversarial transformation
+		}
+	}
+}

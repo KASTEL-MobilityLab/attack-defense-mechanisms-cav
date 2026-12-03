@@ -1,0 +1,38 @@
+/* BibTeX key: Sharma2017b
+ * ID:         S247
+ * Authors:    Lavanya Sharma, Sunil Kumar Bharti, Dileep Kumar Yadav
+ * Title:      Vehicular Ad Hoc Networks (VANETs): A Survey on Security issues and challenges
+ * URL:        https://ijarcce.com/upload/2017/si/ICACTRP-17/IJARCCE-ICACTRP
+ */
+   
+Protection Goals {
+	Authentication,
+	Availability,
+	Non repudiation,
+	Confidentiality,
+	Privacy
+	
+},
+
+Attacks {
+	Denial of service attack,
+	Replay attack,
+	Sybil attack,
+	ID disclosure attack
+},
+
+Attackers {
+	Malicious attackers,
+	Selfish drivers,
+	Pranksters,
+	Snoops
+},
+
+Mitigations { /*unsure whether this classification is correct, as some classes may overlap */
+	Public Key-based approaches,
+	VPKI-based approach,
+	Certificate Revocation-based approach,
+	Anonymous key-based approach,
+	Group signature-based approach
+	
+}

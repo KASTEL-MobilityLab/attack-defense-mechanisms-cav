@@ -1,0 +1,51 @@
+/* BibTeX key: Patel2015
+ * ID:         S58
+ * Authors:    Nirav J. Patel, Rutvij H. Jhaveri
+ * Title:      Trust based approaches for secure routing in VANET: A survey
+ * URL:        https://doi.org/10.1016/j.procs.2015.03.112
+ */
+ 
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Trust establishment approaches {
+		Infrastructure models {
+			Centralized {
+				Online,
+				Offline
+			},
+			Distributed {
+				Online, 
+				Offline
+			}
+		},
+		Self Organization models {
+			Direct trust model, 
+			Indirect trust model, 
+			Hybrid trust mode
+		}
+	},
+
+	Routing protocols {
+		Topology Based {
+			Proactive,
+			Reactive,
+			Hybrid
+		},
+		Position Based {
+			DTN,
+			Non-DTN,
+			Hybrid
+		}
+	}
+}

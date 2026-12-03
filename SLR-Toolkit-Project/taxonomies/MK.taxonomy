@@ -1,0 +1,75 @@
+/* BibTeX key: Mecheva2020
+ * ID:         S94
+ * Authors:    Teodora Mecheva, Nikolay Kakanakov
+ * Title:      Cybersecurity in Intelligent Transportation Systems
+ * URL:        https://doi.org/10.3390/computers9040083
+ */
+   
+Protection Goals {
+	/* No classification of protection goals */
+},
+
+Attacks { /* listed in Table 1 */ 
+	 Perception layer {
+	 	Denial-of-Service,
+	 	Spoofing,
+	 	Internal vehicle network attack
+	 },
+	 Network layer {
+	 	Sybil Attacks,
+	 	Denial-of-Service,
+	 	Man-in-the-Middle,
+	 	Eavesdropping,
+	 	Routing attacks,
+	 	Identity attack,
+	 	Timing attack
+	 },
+	 Support layer {
+	 	Attack against Fog
+	 },
+	 Application layer {
+	 	Data poisoning, /* included in 'AI attacks' referred to in Section 2.10 */
+	 	Environmental Perturbations,
+	 	Policy manipulation
+	 }
+},
+
+Attackers {
+	/* No classification of attackers */
+},
+
+Mitigations { /* listed in Table 2 (and mapped to attacks) */
+	Perception layer {
+		Security by Contract,
+		Sensor Fusion	
+	},
+	Network layer {
+	 	Blockchain,
+	 	Reputation based models,
+	 	Bloom filter combined with auxiliary methods,
+	 	Game theory
+	 	
+	},
+	Support layer {
+	 	Authentication, /* More explicitly referred to as 'Anonymous Authentication in Fog' in Section 5.2 */
+	 	Encryption, /* Referred to as 'encrypted communication' in Section 4 */
+	 	Key management,
+	 	Regular auditing
+	},
+	Application layer {
+	 	Blockchain,
+	 	AI,
+	 	Machine learning,
+	 	Ontology,
+	 	Game theory
+	}
+	
+	/* Additionally, some classic approaches are mentioned in Section 4 (but not included in Table 2).
+	 * 
+	 * Private network,
+	 * Secure routing,
+	 * Cryptographic methods, probably including Encryption listed above
+	 * Network segmentation
+	 * 
+	 */
+}

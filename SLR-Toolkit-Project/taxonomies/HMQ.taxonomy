@@ -1,0 +1,33 @@
+/* BibTeX key: He2017
+ * ID:         S73
+ * Authors:    Qiyi He, Xiaolin Meng, Rong Qu
+ * Title:      Survey on cyber security of CAV
+ * URL:        https://doi.org/10.1109/CPGPS.2017.8075153
+ */
+   
+Protection Goals {
+	/* no clasification of protection goals */
+},
+
+Attacks { /* Section II */
+	Passive Attacks { /* Section II.A */
+		Eavesdropping and Release of the Information,
+		Traffic Analysis
+	},
+	Active Attacks { /* Section II.B */
+		Spoofing,
+		Replay Attack,
+		Modification,
+		Denial of Service
+	}
+},
+
+Attackers {
+	/* no clasification of attackers */
+},
+
+Mitigations { /* Section IV */
+	Authentication,
+	Encryption,
+	Standard and Regulation
+}

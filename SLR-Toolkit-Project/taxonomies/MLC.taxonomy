@@ -1,0 +1,210 @@
+/* BibTeX key: Masood2020
+ * ID:         S180
+ * Authors:    Arooj Masood, Demeke Shumeye Lakew, Sungrae Cho
+ * Title:      Security and Privacy Challenges in Connected Vehicular Cloud Computing
+ * URL:        https://doi.org/10.1109/COMST.2020.3012961
+ */
+    
+Protection Goals {
+	/* They give different Security Requirements for the different layers. 
+	 * Not all of these are necessarily protection goals.
+	 */
+	Physical Resource Layer {
+		Integrity of Trusted Hardware Security Module,
+		Integrity and Authenticity of In-vehicle Software and Data,
+		Integrity and Authenticity of In-vehicular Communication,
+		Confidentiality of In-vehicular Communication and Data,
+		Proof of Platform Integrity and Authenticity to Other Vehicles
+	},
+	V2X Network Layer {
+		Availability,
+		Data Confidentiality,
+		Data Integrity,
+		Authentication,
+		Key Agreement,
+		Privacy and Anonymity,
+		Authorization,
+		Non-repudiation,
+		Traceability and Revocation,
+		Trust Management
+	},
+	Vehicular Cloud Layer {
+		Access Control,
+		Attack Detection,
+		Integrity,
+		Security Auditing,
+		Confidentiality,
+		Non Repudiation
+	}
+},
+
+Attacks {
+
+	/* Fig. 6, Sect. V */
+	Physical Resource Layer {
+		On-board Unit {
+			Malware,
+			Disable Brake,
+			Stop Engine
+		},
+		In-vehicle CAN Bus Network {
+			Indirect Physical Access {
+				On-board Diagnostic {
+					Eavesdrop,
+					Malware,
+					Flooding,
+					Replay,
+					Dropping
+				},
+				Media Player {
+					Malware,
+					Tampering
+				},
+				Automotive Charging {
+					Jamming,
+					Malware,
+					Dropping
+				}
+			},
+			Short-range Wireless Access {
+				Bluetooth Capability {
+					Malware
+				}
+			},
+			Long Range Wireless Access {
+				Broadcast Channels {
+					Flooding,
+					Dropping
+				},
+				Addressable Channels {
+					Jamming,
+					Tampering,
+					Dropping
+				}
+			}
+		},
+		Road-side unit {
+			Malware,
+			Jamming
+		}
+	},
+
+	/* Fig. 6, Sect. VI */
+	V2X Network Layer {
+
+		WAVE or DSRC and 4G or LTE and WiFI {
+
+			Attacks to Privacy and Anonymity {
+				/* only running text */
+			},
+			Attacks to Availability {
+				Jamming Attack,
+				Flooding Attack,
+				Blackhole Attack,
+				Malware Attack,
+				Spamming Attack,
+				Isolation Attack
+			},
+			Attacks to Integrity {
+				Masquerading Attack,
+				Data Tampering Attack,
+				Man-in-the-Middle Attack,
+				Data Alteration Attack,
+				Data Replay Attack
+			},
+			Attacks to Authentication {
+				 Impersonation Attack,
+				 Sybil Attack,
+				 GPS Spoofing,
+				 Tunneling Attack
+			},
+			Attacks to Authorization {
+				/* only running text */
+			},
+			Attacks to Confidentiality {
+				Eavesdropping Attack,
+				Data Interception Attack
+			},
+			Attacks to Non-repudiation {
+				/* only running text */
+			}
+		}
+	},
+
+	/* Fig. 6, Sect. VII */
+	Vehicular Cloud Layer {
+
+		/* Sect. VII-A */
+		Attacks on Hypervisor and Virtual Machines {
+			Hyperjacking,
+			Bluepill Attack,
+			Resource Freeing Attack - RFA,
+			Man-in-the Middle Attack,
+			Side Channel Attack
+		}
+	},
+
+	/* Sect. VIII-B */
+	VCC-A System Level {
+		Impersonation Attack,
+		Replay Attack,
+		Location and Identity Privacy
+	},
+
+	/* Sect. IX */
+	VCC Applications {
+		
+		/* Sect. IX-A.2 */
+		Outsourced Computing {
+			 Data Analysis Attack,
+			 Arbitrary Results Attack
+		},
+
+		/* Sect. IX-B.2 */
+		Data Sharing and Access Control {
+			 Attack on Data Privacy,
+			 Attack on Anonymity,
+			 Collusion Attack
+		},
+
+		/* Sect. IX-C.2 */
+		Data Outsourcing {
+			Badmouth Attack,
+			Identity and Location Privacy Attack,
+			Newcomer Attack,
+			On-Off Attack
+		},
+
+		/* Sect. IX-D.2 */
+		Value-Added Services {
+			Impersonation Attack,
+			Replay Attack,
+			Location and Identity Privacy
+		}
+	}
+},
+
+Attackers {
+	/* Attacker model */
+	Membership {
+		Internal,
+		External
+	},
+	Attack Method {
+		Active,
+		Passive
+	},
+	Attack Intention {
+		Malicious,
+		Non-Malicious
+	},
+	Scope of Attack {
+		Local,
+		Global
+	}
+},
+
+Mitigations {
+	/* In table 4, 5, 6, 7 and 8 they give Security Solutions
+	 * However they just give a list with some examples with similar approaches grouped*/
+}

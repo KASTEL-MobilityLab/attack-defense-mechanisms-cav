@@ -1,0 +1,97 @@
+/* BibTeX key: Wang2022
+ * ID:         S193
+ * Authors:    Zhendong Wang, Haoran Wei, Jianda Wang, Xiaoming Zeng, Yuchao Chang
+ * Title:      Security Issues and Solutions for Connected and Autonomous Vehicles in a Sustainable City: A Survey
+ * URL:        https://doi.org/10.3390/su141912409
+ */
+ 
+   
+Protection Goals {
+	/* No protection goals classfied */
+},
+
+Attacks {
+	/* Attacks are named in Fig. 4, but no classification is performed */
+	Block 1 {
+		DoS,
+		Jamming,
+		Broadcast tampering,
+		Greedy behavior,
+		Black hole,
+		Spamming,
+		Malware
+	},
+	
+	Block 2 {
+		Man in the middle,
+		Sybil,
+		GPS spoofing and position faking,
+		Masquerading,
+		Tunneling,
+		Key replication
+	},
+	
+	Block 3 {
+		Eavesdropping,
+		Traffic analysis,
+		Information gathering,
+		Tracking
+	},
+	
+	Block 4 {
+		Message suppression,
+		Message tampering,
+		Message alteration
+	},
+	
+	Block 5 {
+		Loss of event traceability,
+		Wormhole
+	}
+},
+
+Attackers {
+	/* No classification of different attackers is performed */
+},
+
+Mitigations {
+	/* Mitigations are given and solutions to a number of attacks are given.
+	   However, no real classification is performed and at some point solutions are just steps of instructions to mitigate an attack and not necessarily categories of mitigations. 
+	 */
+	/* Mitigations from Fig. 4 */
+	Block 1 {
+		Digital signature, 
+		Strong authentication and accountability,
+		Effective routing protocol,
+		Frequency hopping,
+		Switching channel
+	},
+	
+	Block 2 {
+		Digital signature,
+		Trusted hardware,
+		Central validation authority,
+		Time stamping,
+		Including sequence number in message,
+		Applying registration
+	},
+	
+	Block 3 {
+		Encryption of data and the corresponding position and vehicle identification,
+		Anonymity,
+		Pseudonym change,
+		Variable MAC and IP address
+	},
+	
+	Block 4 {
+		Data correction,
+		Challenge response authentication,
+		Establish group communication,
+		Using checksum and plausibility check
+	},
+	Block 5 {
+		Trusted hardware - only modified by authorization,
+		Authenticate and verify the data input
+	}
+	 
+}

@@ -1,0 +1,30 @@
+/* BibTeX key: Kaurav2021
+ * ID:         S251
+ * Authors:    Arun Singh Kaurav, Sushama Rani Dutta
+ * Title:      Detection and prevention from different attacks in VANET: A survey
+ * URL:        https://doi.org/10.1088/1742-6596/2040/1/012017
+ */
+   
+Protection Goals {
+	integrity,
+	availability,
+	confidentiality
+},
+
+Attacks {
+	Routing attacks {
+		Modified or replayed routing information,
+		selective forwarding,
+		sinkhole attack,
+		sybil attack,
+		wormhole attack
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

@@ -1,0 +1,92 @@
+/* BibTeX key: Babaghayou2020
+ * ID:         S12
+ * Authors:    Messaoud Babaghayou, Nabila Labraoui, Ado Adamou Abba Ari, Nasreddine Lagraa, Mohamed Amine Ferrag
+ * Title:      Pseudonym change-based privacy-preserving schemes in vehicular ad-hoc networks: A survey
+ * URL:        https://doi.org/10.1016/j.jisa.2020.102618
+ */
+   
+Protection Goals {
+	Revocability,
+	Authentication,
+	Availability,
+	Integrity,
+	Non-Repudiation,
+	Confidentiality,
+	Privacy and Anonymity {
+		Minimum disclosure,
+		Unlinkability,
+		Perfect forward privacy
+	},
+	Traceability
+},
+
+Attacks { /* two separate classifications */
+
+	General { /* VANET, section 3.3.2 */
+		Denial of Service,
+		Eavesdropping attack,
+		Identity disclosure,
+		Location tracking {
+			semantic linking attack,
+			syntactic linking attack
+		},
+		Malware attack,
+		Man in the middle attack,
+		Masquerade attack
+	},
+
+	Location tracking techniques { /* Privacy, Section 4.3.5 */
+		Radio-based techniques {
+			Syntactic linking attack,
+			Semantic linking attack
+		},
+		License plate recognition techniques
+	}
+},
+
+Attackers {
+	Strategy {
+		Active,
+		Passive
+	},
+	Goal {
+		Malicious,
+		Rational
+	},
+	Capability {
+		Insider,
+		Outsider		
+	},
+	Locality {
+		Global,
+		Local
+	},
+	Mobility {
+		Static,
+		Dynamic
+	},
+	Occasion {
+		Permanent,
+		Temporal
+	}
+},
+
+Mitigations {
+	Pseudonym Schemes {
+		Asymmetric Cryptography,
+		Symmetric Cryptography,
+		Group Signature,
+		Identity-based Cryptography
+	},
+	Pseudonym change strategies { /* Fig. 11 */
+		Trigger-based {
+			Zone-aware,
+			Time-aware,	
+			Condition-satisfied
+		},
+		Trigger-free {
+			Zone-based,
+			Time-based
+		}
+	}
+}

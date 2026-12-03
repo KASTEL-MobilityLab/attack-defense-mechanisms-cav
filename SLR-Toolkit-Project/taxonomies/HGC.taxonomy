@@ -1,0 +1,45 @@
+/* BibTeX key: Halder2020
+ * ID:         S10
+ * Authors:    Subir Halder, Amrita Ghosal, Mauro Conti
+ * Title:      Secure over-the-air software updates in connected vehicles: A survey
+ * URL:        https://doi.org/10.1016/j.comnet.2020.107343
+ */
+
+/* Focus of the paper on over-the-air software updates in connected vehicles */
+   
+Protection Goals { /* Section 2.2.3, specific to OTA updates */	
+	Protection of update software package during transmission,
+	Protection of update software package while stored,
+	Verification of update software authorization,
+	Protection of the update software installation,
+	Protection from overloading the backend
+	
+	/* 'Security challenges' (including Data integrity) listed in Section 2.2.2,
+	 * but no further classification of protection goals
+	 */
+},
+
+Attacks {
+	/* no classification of attacks */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Secure OTA software update approaches { /* Figure 5 and Section 3.1 */
+		Symmetric key, /* Section 3.1.1 */
+		Hash function, /* Section 3.1.2 */
+		Blockchain, /* Section 3.1.3 */
+		RSA and steganography, /* Section 3.1.4 */
+		Symmetric key and asymmetric key, /* Section 3.1.5 */
+		Secure Hardware Module, /* Section 3.1.6 */
+		Secure Update Framework /* Section 3.1.7 */
+	},
+	
+	Other OTA update approaches { /* Section 3.2 */
+		BRKGA,
+		TMDSP
+	}
+}

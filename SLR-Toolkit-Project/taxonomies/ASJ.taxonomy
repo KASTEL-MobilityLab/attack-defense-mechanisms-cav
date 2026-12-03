@@ -1,0 +1,68 @@
+/* BibTeX key: Alnasser2019
+ * ID:         S275
+ * Authors:    Aljawharah Alnasser, Hongjian Sun, Jing Jiang
+ * Title:      Cyber security challenges and solutions for V2X communications: A survey
+ * URL:        https://doi.org/10.1016/j.comnet.2018.12.018
+ */
+   
+Protection Goals {
+	Availability,
+	Integrity,
+	Confidentiality,
+	Authenticity,
+	Non-repudiation
+},
+
+Attacks {
+	Availability {
+		Blackhole and Greyhole attacks,
+		Flooding attack,
+		Jamming attack,
+		Coalition and platooning attacks		
+	},
+	Integrity {
+		Alter or inject false messages attack,
+		Replay attack,
+		GPS spoofing attack
+	},
+	Confidentiality {
+		Eavesdropping attack,
+		Location tracking		
+	},
+	Authenticity {
+		Certificate replication attack,
+		Sybil attack,
+		Masquerading attack or impersonation attack
+	}
+},
+
+Attackers {
+	Internal,
+	External
+},
+
+Mitigations {
+	Cryptography-based solutions{ /*Figure 5*/
+		Encryption,
+		Key Management,
+		Authentication
+	},
+	Behavior-based solutions {
+		Weighted-sum,
+		Rewarding scheme,
+		Fuzzy Logic,
+		Other {
+			Support Vector Machine,
+			Rule-based,
+			Dempster Shafer Theory,
+			Subjective Logic,
+			Packet modification,
+			Heuristics-based
+		}
+	},
+	Identity-based solutions {
+		Geographic proximity,
+		Random pseudonyms,
+		Group ID
+	}
+}

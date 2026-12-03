@@ -1,0 +1,39 @@
+/* BibTeX key: Lim2011
+ * ID:         S305
+ * Authors:    Hun-Jung Lim, Tai-Myoung Chung
+ * Title:      A Survey on Privacy Problems and Solutions for VANET Based on Network Model
+ * URL:        https://doi.org/10.1007/978-3-642-24669-2_8
+ */
+Protection Goals {
+	Privacy {
+		Data Privacy,
+		Identity Privacy,
+		Location Privacy
+	}
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations { 
+	/* Section 5 */
+	Pseudonymization,
+	Random silent period {
+		
+		/* Figure 10 makes the following additional distinction, 
+		 * but the representation of "privacy solutions" in Fig. 3, 5, 7, 8 does not fully qualify as a 			 
+		 * mitigations taxonomy (heavily intermingled with other information)
+		 */
+		 
+		/* Cascades silent period,
+		 * User centric silent period,
+		 * Netwk centric silent period
+		 */
+	},
+	Mix-zone
+}

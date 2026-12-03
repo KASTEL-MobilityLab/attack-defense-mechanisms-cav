@@ -1,0 +1,32 @@
+/* BibTeX key: Al-Mekhlafi2021
+ * ID:         S299
+ * Authors:    Zeyad Ghaleb Al-Mekhlafi, Badiea Abdulkarem Mohammed
+ * Title:      A Survey on Security Schemes based on Conditional Privacy-Preserving in Vehicular Ad Hoc Networks
+ * URL:        http://paper.ijcsns.org/07_book/202111/20211114.pdf
+ */
+Protection Goals {
+	Integrity and authentication, 
+	Identity privacy preservation,
+	Traceability and revocation
+},
+
+Attacks {
+	Replay attacks,
+	Modification attacks,
+	Impersonation attacks,
+	Man-In-The-Middle attacks
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	VANET {
+		Conditional Privacy-Preserving Schemes {
+			PKI-SCPP,
+			GS-SCPP,
+			ID-SCPP
+		}
+	}
+}

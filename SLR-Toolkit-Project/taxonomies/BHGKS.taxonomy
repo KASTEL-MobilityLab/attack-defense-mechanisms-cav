@@ -1,0 +1,122 @@
+/* BibTeX key: Bendiab2023
+ * ID:         S30
+ * Authors:    Gueltoum Bendiab, Amina HameurLaine, Georgios Germanos, Nicholas Kolokotronis, Stavros Shiaeles
+ * Title:      Autonomous Vehicles Security: Challenges and Solutions Using Blockchain and Artificial Intelligence
+ * URL:        https://doi.org/10.1109/TITS.2023.3236274
+ */
+   
+Protection Goals { /*Figure 5 */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Trust,
+	Privacy
+},
+
+Attacks {
+	Manipulation-based attacks {
+		Man-in-the-Middle attack,
+		Injection attacks,
+		Tampering attacks,
+		Modification attacks
+	},
+	Identity-based attacks {
+		Spoofing attacks /* only given in the running text: {
+			GPS spoofing,
+			LiDAR spoofing,
+			radar spoofing,
+			GNSS spoofing,
+			camera spoofing
+		} */,
+		Impersonation attacks,
+		Replay attack,
+		Sybil attack,
+		Passcode and Key attacks /* only given in the running text: {
+			Brute force,
+			dictionary,
+			rainbow table,
+			password theft,
+			social engineering
+		} */
+	},
+	service-based attacks {
+		DoS and DDoS attacks,
+		Jamming attacks,
+		Routing attacks /* only given in the running text: {
+			black hole attacks,
+			grey hole attacks,
+			wormhole attacks,
+			sinkhole attacks,
+			rushing attacks
+		} */,
+		Sensor blinding attacks /* camera, radar, LiDAR */,
+		Spamming attacks
+	},
+	software-based attacks {
+		Malware attacks /* only given in the running text: {
+			viruses,
+			worms,
+			trojans,
+			rootkits,
+			backdoors
+		} */,
+		Ransomware attacks,
+		Attacks on machine learning /* only given in the running text: {
+			evasion,
+			poisoning,
+			inference,
+			trojaning,
+			backdooring,
+			reprogramming 
+		} */,
+		Mobile app attacks
+	},
+	Data Privacy {
+		Location Trailing attacks,
+		Eavesdropping attacks /*aka. sniffing or snooping attacks */,
+		Traffic Analysis attacks,
+		Home attacks
+	},
+	Physical-Access attacks {
+		Direct access attacks,
+		Indirect access attacks
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/*Blockchain Techniques {
+		public,
+		private,
+		consortium
+	},
+	AI models {
+		supervised learning,
+		unsupervised learning,
+		reinforcement learning
+	},
+	Blockchain and AI combined*/
+	
+	Blockchain Techniques {
+		Transparent and Secure Storage of Data,
+		Securing Communication Channels,
+		Data Integrity and Privacy,
+		Forensics Applications,
+		Reputation and Trust Management
+	},
+	Artificial Intelligence Models {
+		Intrusion Detection and Prevention,
+		Malware Analysis and Classification,
+		Reputation and Trust Management,
+		Data Privacy and Integrity
+	},
+	Integration of Blockchain and Artificial Intelligence {
+		Secure Communication Channels,
+		Data Privacy and Integrity,
+		Collaborative Learning,
+		Collaborative Intrusion Detection
+	}
+}

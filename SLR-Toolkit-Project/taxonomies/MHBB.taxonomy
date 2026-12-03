@@ -1,0 +1,63 @@
+
+/* BibTeX key: Mouchfiq2021
+ * ID:         S266
+ * Authors:    Nada Mouchfiq, Ahmed Habbani, Chaimae Benjbara, Halim Berradi
+ * Title:      An Overview of Security in Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1007/978-3-031-07969-6_10
+ */
+   
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authentication, 
+	Non-Repudiation,
+	Access Control
+},
+
+Attacks {
+	Physical layer {
+		Overhearing,
+		Interference,
+		Denial of Service,
+		Jamming,
+		Intercepting
+	},  
+	
+	MAC {
+		Adding or removing bits in ongoing transmission /* class? */,
+		Sparse of bandwidth for transmission,
+		Transmit unwanted information
+	},
+	
+	Network Layer {
+		Routing cache poisoning attack,
+		Rushing attack,
+		Wormhole attack,
+		Black hole attack,
+		Resource consumption attack
+	},
+	
+	Transport Layer {
+		SYN flooding attack,
+		Session Hijacking,
+		TCP ACK Storm DoS attacks
+	},
+	
+	Application Layer {
+		Malicious code attack,
+		Repudiation attack,
+		DoS attack
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations { /* the "security solutions" in Table 3 seem to be concrete approaches (many algorithms) and no classes */
+	Routing based,
+	Trust based,
+	Cluster based,
+	Location based 
+}

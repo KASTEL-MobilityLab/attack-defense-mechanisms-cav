@@ -1,0 +1,55 @@
+/* BibTeX key: Elsadig2016
+ * ID:         S254
+ * Authors:    Muawia Abdelmagid Elsadig, Yahia A. Fadlalla
+ * Title:      VANETs Security Issues and Challenges: A Survey
+ * URL:        https://doi.org/10.17485/ijst/2016/v9i28/97782
+ */
+   
+Protection Goals {
+
+	/* Figure 1 */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authenticity,
+	Non-repudiation
+},
+
+Attacks {
+
+	/* Table 1 */
+	Impersonation attack,
+	DoS,
+	Masquerading,
+	Wormhole or tunneling,
+	Bogus Information,
+	Black hole,
+	Social attack,
+	Malware,
+	Man-in-the-middle,
+	Monitoring attack,
+	Spamming,
+	Illusion Attack,
+	Timing Attack,
+	Sybil Attack,
+	GPS Spoofing
+},
+
+Attackers {
+	activity { /*feature was not explicitly mentioned in the paper. */
+		active,
+		passive
+	},
+	side { /*feature was not explicitly mentioned in the paper. */
+		outsider,
+		insider
+	},
+	intention { /*feature was not explicitly mentioned in the paper. */
+		rational,
+		malicious
+	}
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

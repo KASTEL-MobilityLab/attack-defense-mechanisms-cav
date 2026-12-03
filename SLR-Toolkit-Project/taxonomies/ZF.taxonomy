@@ -1,0 +1,44 @@
+/* BibTeX key: Zaidi2018
+ * ID:         S267
+ * Authors:    Taskeen Zaidi, Syed Faisal
+ * Title:      An overview: Various attacks in VANET
+ * URL:        https://doi.org/10.1109/CCAA.2018.8777538
+ */
+   
+Protection Goals {
+	Authenticity,
+	Availability,
+	Confidentiality
+},
+
+Attacks {
+	Denial of Service Attack,
+	Distributed Denial of Service Attack,
+	Black Hole Attack,
+	Wormhole Attack,
+	Illusion Attack,
+	Timing Attack,
+	Man in Middle Attack,
+	Global Positioning System Spoofing,
+	Social Attack,
+	Sybil Attack
+},
+
+Attackers {
+	Membership {
+		Internal, 
+		External
+	},
+	Activity {
+		Active,
+		Passive
+	},
+	Intension {
+		Rational,
+		Malicious
+	}
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

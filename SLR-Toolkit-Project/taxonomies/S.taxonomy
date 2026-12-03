@@ -1,0 +1,36 @@
+/* BibTeX key: Sumra2018b
+ * ID:         S252
+ * Authors:    Irshad Ahmed Sumra Sumra
+ * Title:      A Survey on Attacks and Detection Mechanisms in VANET
+ * URL:        https://doi.org/10.54692/ijeci.2018.02016
+ */
+   
+Protection Goals {
+	Authentication,
+	Message integrity,
+	Non-repudiation,
+	Availability,
+	Privacy
+},
+
+Attacks {
+	Location { /* Section 1.6, feature was not explicitly mentioned */
+		Inter-vehicle attacks,
+		Intra-vehicle attacks
+	},
+	
+	Types { /* Section 2, feature was not explicitly mentioned */
+		Sybil attacks,
+		Refusal of Service assault,
+		Black hole attack,
+		Worm hole attack
+	}
+},
+
+Attackers {
+	/* distinction between insider intruders and outsider intruders only in the running text */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

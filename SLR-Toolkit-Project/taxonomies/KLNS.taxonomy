@@ -1,0 +1,47 @@
+
+/* BibTeX key: Khelifi2018
+ * ID:         S265
+ * Authors:    Hakima Khelifi, Senlin Luo, Boubakr Nour, Sayed Chhattan Shah
+ * Title:      Security and Privacy Issues in Vehicular Named Data Networks: An Overview
+ * URL:        https://doi.org/10.1155/2018/5672154
+ */
+   
+Protection Goals { /*from table 2*/
+	 Authentication,
+	 Availability,
+	 Confidentiality,
+	 Integrity,
+	 Nonrepudiation
+},
+
+Attacks {
+	Infrastructure Attacks {
+		Denial of Service,
+		Black Hole and Gray Hole Attacks,
+		Wormhole Attack,
+		Man in the Middle Attack
+	},
+	Content Protection and Access Control {
+		Bogus information {
+			False Position Information,
+			GPS Spoofing,
+			Illusion Attack
+		},
+		Replay Attack
+	},
+	Content and User Privacy {
+		Sybil,
+		Masquerade Attacks, 
+		Timing Attack,
+		Snooping Attack
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification, concrete mitigations were proposed for the different attack types instead.*/
+	
+}

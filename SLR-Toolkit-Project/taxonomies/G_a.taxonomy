@@ -1,0 +1,84 @@
+/* BibTeX key: Grover2022
+ * ID:         S176
+ * Authors:    Jyoti Grover
+ * Title:      Security of Vehicular Ad Hoc Networks using blockchain: A comprehensive review
+ * URL:        https://doi.org/10.1016/j.vehcom.2022.100458
+ */
+   
+Protection Goals {
+	/* Security Challenges */
+	Privacy,
+	Safety,
+	Mobility,
+	Confidentiality,
+	Authentication,
+	Non-repudiation
+},
+
+Attacks {
+	/*
+	Characterisation per protection goal
+	Attacks on authentication,
+	Attacks on availability,
+	Attacks on confidentiality,
+	Attacks on data integrity,
+	Attacks on non-repudiation,
+	
+	Characterisation per layer
+	Attacks on physical layer,
+	Attacks in data link layer,
+	Attacks in network layer,
+	Attacks in transport layer,
+	Attacks in application layer,
+	*/
+	
+	/* Table 2 Blockchain VANET attacks */
+	Authentication {
+		Brute Force Attack,
+		GPS Spoofing,
+		Illusion Attack,
+		Bogus Information Attack,
+		Replay Attack,
+		Masquerading or Impersonation Attack,
+		Sybil Attack
+	},
+	Availability {
+		GPS Spoofing,
+		Illusion Attack,
+		Bogus Information Attack,
+		DOS and DDoS Attack,
+		Black Hole Attack
+	},
+	Confidentiality {
+		Brute Force Attack,
+		Illusion Attack,
+		Snooping,
+		Traffic Analysis,
+		Repudiation Attack,
+		Sinkhole Attack
+	},
+	Data integrity {
+		Illusion Attack,
+		Bogus Information Attack,
+		DOS and DDoS Attack,
+		Masquerading or Impersonation Attack,
+		Sinkhole Attack,
+		Timing Attack
+	},
+	Non-Repudiation {
+		Replay Attack,
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* No attackers specified */
+},
+
+Mitigations {
+	/* They give single solutions per Attack, but do not classify them.
+	 * Each solution has the according security challenges it "solves" or proteciton goals it protects listed.
+	 * 
+	 * They also give a list of trust managment techniques, authentication and existing blockchain based solutions for VANETs.
+	 */
+}

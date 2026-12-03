@@ -1,0 +1,67 @@
+/* BibTeX key: Gafencu2017
+ * ID:         S110
+ * Authors:    Lucian-Paul Gafencu, Luminita Scripcariu, Ion Bogdan
+ * Title:      An overview of security aspects and solutions in VANETs
+ * URL:        https://doi.org/10.1109/ISSCS.2017.8034893
+ */
+
+Protection Goals {
+	Authentication, 
+	Integrity, 
+	Confidentiality, 
+	Nonrepudiation, 
+	Availability, 
+	Access control
+},
+
+Attacks {
+	Jamming,
+	Eavesdropping,
+	Sybil attack,
+	Message tampering,
+	Brute force attack,
+	Key and certificate revocation,
+	Node impersonation
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations { /* two separate classifications */
+
+	Countermeasures { /* Section III */
+		Jamming {
+			Detection techniques, /* aimed at instantly detecting jamming attacks */
+			Reactive countermeasures /* that enable active action when under an attack */
+		},
+		Eavesdropping {
+			/* data encryption is not explicitly formatted as a specific countermeasure */
+		},
+		Sybil attack {
+			Registration,
+			Position verification,
+			Radio resource testing
+		},
+		Message tampering {
+			Public Key Infrastructure
+		},
+		Brute force attack {
+			Strong encryption,
+			Key generation algorithms
+		},
+		Key and certificate revocation {
+			Certificate Revocation List, /* use of certified disposable keys and the checking of the validity of digital certificates in real time */
+		},
+		Node impersonation {
+			Variable MAC and IP addresses,
+			Distance bounding protocols based on cryptographic techniques /* such as bit commitment and zero-knowledge, to address MAC and IP spoofing */
+		}
+	},
+
+	Security Solutions { /* Section IV */
+		Key management,
+		Group Signatures,
+		Authentication 
+	}
+}

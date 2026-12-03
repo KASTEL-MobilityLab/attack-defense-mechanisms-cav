@@ -1,0 +1,64 @@
+/* BibTeX key: Kalkundri2019
+ * ID:         S156
+ * Authors:    Ravi U. Kalkundri, Rajashri Khanai, Kalkundri Praveen
+ * Title:      Survey on Security for WSN based VANET using ECC
+ * URL:        https://doi.org/10.21467/ias.8.1.30-37
+ */
+   
+Protection Goals {
+	Availability,
+	Authenticity,
+	Confidentiality,
+	Integrity
+
+	/* further security requirements discussed in Section 1.2
+	 * Authentication,
+	 * Accessibility,
+	 * Information verification,
+	 * Privacy,
+	 * Emergency information,
+	 * Tamper  evidence  hardware,
+	 * Reliability,
+	 * Scalability
+	 */
+},
+
+Attacks {
+	Attacks on Availability {
+		Denial-of-Service,
+		Jamming,
+		Broadcast  tampering,
+		Malware,
+		Spamming,
+		Black hole attack
+	},
+	Attacks on Authenticity {
+		Sybil  attack,
+		Replay attack,
+		Position faking and GPS spoofing,
+		Tunnelling,
+		Key or certificate replication,
+		Message  tampering or alteration
+	},
+	Attacks on Confidentiality {
+		Eavesdropping   attack,
+		Traffic   analysis   attack
+	},
+	Attacks on Integrity {
+		Masquerading
+	},
+	Other attacks {
+		Bogus information attack,
+		Malicious node attack,
+		Selective    forwarding,
+		Flooding  of  RREQ  message
+	}
+},
+
+Attackers {
+	/* no classification */
+},
+
+Mitigations {
+	/* no classification */
+}

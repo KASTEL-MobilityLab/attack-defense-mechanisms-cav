@@ -1,0 +1,54 @@
+/* BibTeX key: Singh2016b
+ * ID:         S214
+ * Authors:    Varinderjit Singh, Karan Mahajan
+ * Title:      Vanet and its security issues-a review
+ * URL:        https://ijcseonline.org/index.php/j/article/view/1216
+ */
+
+   
+/*
+ * They give VANET Applications, Characteristics, Models
+ * 
+ * Security challenges:
+ * Real time constraint, Data consistency liability, Low tolerance for error, Key distribution, Incentives
+ */
+Protection Goals {
+	Authentication,
+	Privacy,
+	Non-Repudiation,
+	Availability,
+	Data Integrity,
+	Data Verification /* Likely falls under different protection goal */
+},
+
+Attacks {
+	Denial of Service,
+	Broadcast Tampering,
+	Malware,
+	Spamming,
+	Black Hole Attack,
+	Masquerading,
+	Replay Attack,
+	GPS Spoofing,
+	Tunneling,
+	Position Faking,
+	Message Tampering,
+	Message Suppression or Fabrication or Alteration,
+	Key or Certificate Replication, 
+	Sybil Attack
+},
+
+Attackers {
+	Active Attackers,
+	Passive Attackers,
+	Insider Attackers,
+	Outsider Attackers,
+	Malicious Attackers,
+	Rational Attackers,
+	Local Attackers,
+	Extended Attackers
+},
+
+Mitigations {
+	/* They talk about key management strategies, but not really as a mitigation against an attack. */
+}

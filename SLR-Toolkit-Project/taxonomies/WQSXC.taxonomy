@@ -1,0 +1,28 @@
+/* BibTeX key: Wang2020a
+ * ID:         S269
+ * Authors:    Yan Wang, Zhifeng Qi, Xin Sun, Zhengtao Xiang, Yufeng Chen
+ * Title:      Recent Development of Security Issues of Black Hole and Gray Hole Attacks in V2X Network
+ * URL:        https://doi.org/10.1109/ITSC45102.2020.9294227
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks {
+	Black hole and gray hole attacks 
+	/* distinction between "non-cooperative" and "collaborative" in the running text, but no structured taxonomy */ 
+},
+
+Attackers {
+	/* no classification of attackers*/
+},
+
+Mitigations {
+	Detection of black hole and gray hole attacks {
+		Reputation-based Detecting Methods,
+		ACK-based Detecting Methods,
+		Detection-based Detecting Methods
+	},
+	Prevention of black hole and gray hole attacks
+}

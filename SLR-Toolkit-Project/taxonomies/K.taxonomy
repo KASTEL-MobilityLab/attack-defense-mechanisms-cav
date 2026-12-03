@@ -1,0 +1,37 @@
+/* BibTeX key: Kim2018
+ * ID:         S20
+ * Authors:    MinSu Kim
+ * Title:      A survey of vehicular ad-hoc network security
+ * URL:        https://doi.org/10.1007/978-981-10-5281-1_35
+ */
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Confidentiality,
+	Non-repudiation
+},
+
+Attacks {
+	Bogus Information,
+	Fake Position Information,
+	ID Exposure,
+	Denial of Service,
+	Impersonation,
+	Forgery,
+	In-transit Traffic Tampering,
+	Vehicle Information Tampering,
+	Information Block,
+	Tunnel,
+	Wormhole,
+	Jungle Communication
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/*no mitigation classification */
+}

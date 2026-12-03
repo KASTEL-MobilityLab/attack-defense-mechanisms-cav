@@ -1,0 +1,61 @@
+/* BibTeX key: Boualouache2018
+ * ID:         S5
+ * Authors:    Abdelwahab Boualouache, Sidi-Mohammed Senouci, Samira Moussaoui
+ * Title:      A Survey on Pseudonym Changing Strategies for Vehicular Ad-Hoc Networks
+ * URL:        https://doi.org/10.1109/COMST.2017.2771522
+ */
+   
+Protection Goals { /* Privacy requirements classified in Section II.B /*
+	Minimum disclosure,
+	Anonymity,
+	Unlinkability,
+	Perfect forward privacy
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers { /* Classes are not explicitly named in the paper, reused names (range, method, identity) from #1195 */
+	Range {
+		Global, Local
+	},
+	Method {
+		Active, Passive
+	},
+	Identity {
+		Internal, External
+	},
+
+	Tracking period { /* Identified in Sect. II.G to evaluate the power of a "mid-sized adversary", whose coverage (range) is larger than a local passive adversary and less than a global passive adversary. */
+		Short-term, /* The adversary tries to track vehicles only for a couple of seconds. */
+		Mid-term, /* The adversary tries to track vehicles for a single trip, which can go from a couple of minutes to a couple of hours. */
+		Long-term /* In this case the period in which the adversary tries to track vehicles is extended to several days.*/
+	}
+},
+
+Mitigations {
+	/* Taxonomy of anonymous authentication schemes */
+	Pseudonym changing approach { /* Subclassification in Fig. 14 */
+		Category {
+			Mix-Zone-Based Strategies,
+			Mix-Context-Based Strategies
+		},
+		Mode {
+			Infrastructureless,
+			Infrastructure-based
+		},
+		Synchronization method {
+			Infrastructure-based,
+			Protocol-based,
+			GPS-based
+		},
+		Semantic protection {
+			Encryption,
+			Radio silence,
+			None
+		}
+	},
+	Group signatures approach, 
+	Hybrid approach
+}

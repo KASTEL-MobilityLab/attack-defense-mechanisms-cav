@@ -1,0 +1,46 @@
+/* BibTeX key: Raj2023
+ * ID:         S49
+ * Authors:    Dharm Raj, Anil Kumar Sagar
+ * Title:      Vehicular Ad-hoc Networks: A Review on Applications and Security
+ * URL:        https://doi.org/10.1007/978-3-031-45124-9_19
+ */
+   
+Protection Goals {
+	/* No protection goals are given */
+},
+
+Attacks { 
+	/* Fig3 Threat and Attacks in VANETs */
+	Sybil Attacks,
+	Denial of Service,
+	Message Tampering and Modification,
+	Location Privacy Attacks,
+	Jamming Attacks
+},
+
+Attackers {
+	/* They do not give specific attackers */
+},
+
+Mitigations {
+	/* Security Mechanisms are from Table 2 */
+	/* Security Mechanisms */
+	Message Authentication,
+	Secure Communication Protocols,
+	Secure Group Communication,
+	Privacy-Preserving Techniques,
+	Intrusion Detection Systems,
+	
+    /* Given by them as cooperative security mechanisms */
+	Cooperative Security {
+		Reputation-based Systems,
+		Misbehaviour Detection,
+		Trust Management
+	},
+	
+	Secure Vehicular Routing {
+		Secure On-Demand Routing,
+		Secure Efficient Ad hoc Distance Vector Routing,
+		Position-Based Secure Routing
+	}
+}

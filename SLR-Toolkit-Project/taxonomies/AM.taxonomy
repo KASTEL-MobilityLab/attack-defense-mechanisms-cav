@@ -1,0 +1,31 @@
+/* BibTeX key: Al-Shareeda2023
+ * ID:         S127
+ * Authors:    Mahmood A. Al-Shareeda, Selvakumar Manickam
+ * Title:      A Systematic Literature Review on Security of Vehicular Ad-Hoc Network (VANET) Based on VEINS Framework
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3274774
+ */
+   
+Protection Goals {
+	Privacy,
+	Authentication,
+	Trust Management,
+	Reliability,
+	Revocation
+},
+
+Attacks {
+	/* Restricted to VEINS framework */
+	Infrastructure,
+	Hardware and Software,
+	Wireless Interface
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Blockchain,
+	Machine Learning,
+	Software Defined Network - SDN
+}

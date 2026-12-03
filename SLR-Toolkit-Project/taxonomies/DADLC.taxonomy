@@ -1,0 +1,52 @@
+/* BibTeX key: Dwivedi2022
+ * ID:         S223
+ * Authors:    Sanjeev Kumar Dwivedi, Ruhul Amin, Ashok Kumar Das, Mark T. Leung, Kim-Kwang Raymond Choo, Satyanarayana Vollala
+ * Title:      Blockchain-based vehicular ad-hoc networks: A comprehensive survey
+ * URL:        https://doi.org/10.1016/j.adhoc.2022.102980
+ */
+   
+Protection Goals {
+	Authentication,
+	Non-repudiation,
+	Integrity,
+	Privacy,
+	Availability,
+	Confidentiality,
+	Traceability,
+	Efficiency
+},
+
+Attacks { /* Section 4 */
+	Sybil attack,
+	Node impersonation attack,
+	Man-in-the-middle attack,
+	Replay attack,
+	Vulnerabilities of smart contract,
+	Privileged insider attack,
+	Physical capture attack,
+	Message modification attack,
+	Majority attack
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+
+	Blockchain-based security solutions for VANETs { /* Figure 4 */
+		Incentive mechanism, /* illustration in Table 6 */
+		Data sharing mechanism, /* illustration in Table 8 */
+		Trust establishment, /* illustration in Table 10 */
+		Authentication, /* illustration in Table 12 */
+		Privacy-preserving, /* illustration in Table 14 */
+		Smart-contracts based system /* illustration in Table 16 */
+	},
+
+	Block chain types { /* Table 6, 8, 10, 12, 14, 16 */
+		Public Blockchain,
+		Permissionless Blockchain,
+		Permissioned Blockchain,
+		Consortium Blockchain
+	}
+}

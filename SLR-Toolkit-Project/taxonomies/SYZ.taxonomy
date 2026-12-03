@@ -1,0 +1,167 @@
+/* BibTeX key: Sun2022
+ * ID:         S280
+ * Authors:    Xiaoqiang Sun, F. Richard Yu, Peng Zhang
+ * Title:      A Survey on Cyber-Security of Connected and Autonomous Vehicles (CAVs)
+ * URL:        https://doi.org/10.1109/TITS.2021.3085297
+ */
+Protection Goals {
+	/* no protection goals were classified */
+},
+
+Attacks {
+	Vehicle to everything network {
+		Eavesdropping attacks,
+		DoS attacks,
+		Impersonation attacks,
+		Replay attacks,
+		Routing attacks,
+		Data falsification attacks
+	},
+	Key fob and keyless entry {
+		Close proximity vulnerabilities
+	},
+	TPMS {
+		Close proximity vulnerabilities
+	},
+	Bluetooth {		
+		Close proximity vulnerabilities	
+	},
+	ECUs {
+		ECUs software flashing attacks
+	},
+	Communicated date {
+		Slight attacks
+	},
+	GPS {
+		GPS spoofing attack,
+		Location trailing attacks
+	},
+	Lidar {
+		Remote sensor attacks
+	},
+	Camera {
+		Remote sensor attacks
+	},
+	Radar {
+		Remote sensor attacks
+	},
+	Cyber-risk,
+	CAN and SAE J1939 buses vulnerabilities {
+		CAN and SAE J1939 buses
+	},
+	Integrated business services {
+		Integrated business services attacks
+	},
+	Machine learning systems {
+		Attacks on machine learning systems
+	},
+	Password and key {
+		Password and key attacks
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations { /* From Table III */
+	Vehicle to everything network {
+		Eavesdropping attacks {
+			Anonymization,
+			Resource management,
+			trust-based recommendation,
+			scheduling mechanism
+		},
+		DoS attacks {
+			Sliding mode and adaptive estimation,
+			bandwidth and entropy,
+			similarity of sliding windows
+		},
+		Impersonation attacks {
+			secure transmission,
+			integrity verification,
+			authentication,
+			secure key agreement
+		},
+		Replay attacks {
+			noisy control signal method and cross correlation,
+			reset controller,
+			techniques of timestamping and XOR encoding
+		},
+		Routing attacks {
+			ant colony optimization, 
+			swarm algorithms of artificial intelligence,
+			variable control chart,
+			trust calculation
+		},
+		Data falsification attacks {
+			Location detection,
+			dynamic time window,
+			forged data filtering,
+			reputation threshold,
+			information sharing
+		},
+		Password and key attacks {
+			Secure cryptographic mechanisms,
+			multifactor authentication
+		}
+	},
+	In-vehicle network attacks {
+		Remote sensor attacks {
+			Authentication,
+			Consistency check,
+			Sensor fusion,
+			spatio-temporal challenge-response
+		},
+		GPS spoofing attack {
+			Bias estimation range check,
+			velocities consistency check,
+			statistical test,
+			least absolute shrinkage and selection operator,
+			global navigation satellite system augmentation
+		},
+		Location trailing attacks {
+			K-anonymity,
+			mix-zone,
+			software defined networks,
+			location perturbation,
+			perturbation-hidden
+		},
+		Close proximity vulnerabilities {
+			Encryption,
+			cryptographic checksum
+		},
+		CAN and SAE J1939 buses {
+			Network segmentation,
+			encryption,
+			authentication
+		},
+		ECUs software flashing attacks {
+			encryption,
+			authentication,
+			integrity check
+		},
+		Integrated business services attacks {
+			Content filtering,
+			data separation and trusted path,
+			software or hardware virtualization
+		}
+	},
+	Other attacks {
+		Infrastructure attacks {
+			Cyber-security architecture,
+			Secure aggregation,
+			Software defined security,
+			Authentication
+		},
+		Slight attacks {
+			Detect the imprecise position data
+		},
+		Attacks on machine learning systems	{
+			Data sanitization,
+			Algorithm robustness improvement,
+			Homomorphic encryption,
+			Differential privacy
+		}	 
+	}	
+}

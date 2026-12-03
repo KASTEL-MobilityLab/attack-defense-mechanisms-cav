@@ -1,0 +1,29 @@
+/* BibTeX key: Jawalkar2012
+ * ID:         S215
+ * Authors:    Dipti M. Jawalkar, Suraj N. Chute, Avinash P. Jadhao
+ * Title:      VANET and its Security Issues: An Overview
+ * URL:        https://eds.p.ebscohost.com/abstract?site=eds scope=site jrnl=09765697 AN=91876378
+ */
+
+Protection Goals {
+	 Endorsement,
+	 Accessibility,
+	 Non-Repudiation,
+	 Privacy
+},
+
+Attacks {
+	Denial of Service Attack,
+	Message Repression Attack,
+	Fabrication Attack, /* Same description as modification attack */
+	Modification Attack, /* Same description as fabrication attack */
+	Reply Attack /* Rerun transmission of an earlier message ? */
+},
+
+Attackers {
+	/* No classification of attackers are given. */
+},
+
+Mitigations {
+	/* No classification of mitigations are given. */
+}

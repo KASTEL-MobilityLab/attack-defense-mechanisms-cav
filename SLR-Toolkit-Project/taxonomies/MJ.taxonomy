@@ -1,0 +1,25 @@
+/* BibTeX key: Mohanty2012
+ * ID:         S172
+ * Authors:    Sagarika Mohanty, Debasish Jena
+ * Title:      Secure Data Aggregation in Vehicular-Adhoc Networks: A Survey
+ * URL:        https://doi.org/10.1016/j.protcy.2012.10.112
+ */
+   
+Protection Goals {
+	/* No protection goals specified */
+},
+
+Attacks {
+	/* Possible attacks on data aggregation */
+	Forging of atomic reports,
+	Forging of aggregates,
+	Suppression of aggregates	
+},
+
+Attackers {
+	/* No attacker distinction is done */
+},
+
+Mitigations {
+	/* Techniques for secure data aggregation are given but no classification performed */
+}

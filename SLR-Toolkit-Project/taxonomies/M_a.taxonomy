@@ -1,0 +1,36 @@
+/* BibTeX key: Muslam2024
+ * ID:         S162
+ * Authors:    Muhana Magboul Ali Muslam
+ * Title:      Enhancing Security in Vehicle-to-Vehicle Communication: A Comprehensive Review of Protocols and Techniques
+ * URL:        https://doi.org/10.3390/vehicles6010020
+ */
+   
+Protection Goals {
+	/* This is the taxonomy of security criteria/objectives */
+	Safety, 
+	Security, 
+	Efficiency, 
+	Environmental protection, 
+	Commercialization 
+},
+
+Attacks {
+	Sybil,
+	Eavesdropping,
+	Denial of service - DOS,
+	Node tampering,
+	Malware,
+	Jamming,
+	Black holes,
+	Replay,
+	GPS spoofing,
+	Wormhole
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

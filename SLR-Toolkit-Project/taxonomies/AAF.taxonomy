@@ -1,0 +1,32 @@
+/* BibTeX key: Abdallah2023
+ * ID:         S51
+ * Authors:    Emad E. Abdallah, Ahmad Aloqaily, Hiba Fayez
+ * Title:      Identifying Intrusion Attempts on Connected and Autonomous Vehicles: A Survey
+ * URL:        https://doi.org/10.1016/j.procs.2023.03.040
+ */
+   
+Protection Goals {
+	Encryption,
+	Authentication,
+	Availability
+},
+
+Attacks {
+	Denial-of-service - DoS,
+	Replay attack,
+	Spoofing,
+	Fuzzy,
+	Target identifier,
+	Malware
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* IDS CAN detection strategies */
+	Signature-based,
+	Specification-based approach,
+	Anomaly-based approach
+}

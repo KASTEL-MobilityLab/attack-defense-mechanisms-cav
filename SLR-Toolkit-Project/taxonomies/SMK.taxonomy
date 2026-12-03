@@ -1,0 +1,36 @@
+/* BibTeX key: Saeed2023
+ * ID:         S308
+ * Authors:    Zubair Saeed, Mubashir Masood, Misha Urooj Khan
+ * Title:      A Review: Cybersecurity Challenges and their Solutions in Connected and Autonomous Vehicles (CAVs)
+ * URL:        https://doi.org/10.12962/jaree.v7i1.322
+ */
+
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks { /* Section IV.A */
+	Passive attacks {
+		Eavesdropping,
+		Traffic Analysis
+	},
+	Active attacks {
+		Spoofing,
+		Replay Attacks,
+		Masquerades,
+		Message Modification,
+		Denial-of-Service Attack
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations { /* Section V, mapped to attacks in Table 2 */
+	Authentication,
+	Encryption,
+	Gateway Installation,
+	Isolating potential attacking surfaces from vehicular Network,
+	Intrusion Detection System 
+}

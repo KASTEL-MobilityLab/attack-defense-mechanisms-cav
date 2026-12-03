@@ -1,0 +1,121 @@
+/* BibTeX key: Sedar2023
+ * ID:         S40
+ * Authors:    Roshan Sedar, Charalampos Kalalas, Francisco Vázquez Gallego, Luis Alonso, Jesus Alonso-Zarate
+ * Title:      A Comprehensive Survey of V2X Cybersecurity Mechanisms and Future Research Paths
+ * URL:        https://doi.org/10.1109/OJCOMS.2023.3239115
+ */
+   
+Protection Goals { /* Section II.E */
+	Authentication {
+		user authentication, 
+		message authentication
+	},
+	Authorization,
+	Availability,
+	Confidentiality,
+	Integrity and data trust,
+	Privacy
+},
+
+Attacks { /* Section III.C and Figure 10 */
+	Attacks on authentication {
+		Sybil,
+		Impersonation,
+		GPS spoofing,
+		Free-riding
+	},
+	Attacks on availability {
+		DoS,
+		Jamming,
+		Flooding,
+		Spamming,
+		Malware
+	},
+	Attacks on confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		MitM
+	},
+	Attacks on integrity and data trust {
+		Message modification,
+		Replay,
+		Masquerade,
+		Illusion
+	},
+	Attacks on privacy {
+		Location tracking,
+		Identity revealing
+	},
+	
+	/* no attacks given for 'Authorization' */
+	
+	
+	/* 'Poisoning attacks' and 'Evasion attacks' mentioned in Section VI in the context of 'AI in V2X Security' */
+	/* Figure 16 */
+	Model vulnerabilities {
+		Poisoning attacks,
+		Evasion attacks,
+		Data disclosure and model malfunctions,
+		Automation and self-managing capabilities
+	},
+	AI-based attacks {
+		Stealthy botnets and zero-day threats,
+		Sophisticated malware,
+		Data falsification with deep generative models
+	}
+},
+
+Attackers { /* Section III.B */
+	Side {
+		Insider, Outsider
+	},
+	Intent {
+		Malicious, Rational
+	},
+	Activity {
+		Active, Passive
+	}
+},
+
+Mitigations { /* two separate classifications (general and AI-specific) */
+
+	Defense mechanisms for state-of-the-art security approaches in V2X communication { /* Figure 12 */
+		Proactive security { /* Section IV */
+			Cryptography based { /* Section IV.A */
+				Asymmetric - PKI,
+				Symmetric,
+				Identity-based,
+				Attribute-based
+				
+			},
+			Physical layer security, /* Section IV.B */
+			Privacy preservation /* Section IV.C */
+		},
+		Reactive security { /* Section V */
+			Signature-based,
+			Anomaly-based and Context-based { /* Section V.B, classified jointly as 'misbehavior detection' */
+				Base { /* distintive feature not explicitly named */
+					Anomaly-based,
+					Context-based
+				},
+				Center { /* distintive feature not explicitly named */
+					Entity-centric {
+						Behavioral,
+						Trust-based
+					},
+					Data-centric {
+						Plausibility-based,
+						Consistency-based
+					}
+				}
+			}
+		}
+	},
+
+	AI or ML in V2X security {	/* Figure 16 and Section VI.B */
+		Intrusion detection,
+		Authentication and access control,
+		Privacy preservation,
+		Trust management
+	}
+}

@@ -1,0 +1,24 @@
+/* BibTeX key: Zaboli2023
+ * ID:         S230
+ * Authors:    Aydin Zaboli, Junho Hong, Jaerock Kwon, John Moore
+ * Title:      A Survey on Cyber-Physical Security of Autonomous Vehicles Using a Context Awareness Method
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3338156
+ */
+   
+   /*paper focuses on active inference */
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}
+

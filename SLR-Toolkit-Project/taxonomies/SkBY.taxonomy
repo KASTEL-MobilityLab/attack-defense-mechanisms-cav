@@ -1,0 +1,50 @@
+/* BibTeX key: Shembesh2023
+ * ID:         S293
+ * Authors:    Ainor H. Shembesh, Mariam K. Darbi, Sami Benamer, Younis A. Younis
+ * Title:      Cybersecurity Challenges to VANET When RFID Tags Utilized: a Study
+ * URL:        https://doi.org/10.1109/MI-STA57575.2023.10169300
+ */
+Protection Goals {
+	/* none */
+},
+
+Attacks {
+	RFID and VANET Security Threats {
+		Eavesdropping,
+		Man-in-the-Middle,
+		Replay Attack,
+		Sybil Attack,
+		Blackhole Attack,
+		Denial-of-Service Attack,
+		Wormhole Attack,
+		Jamming Attack,
+		Free-Riding Attack,
+		Timing Attack,
+		Broadcast Tampering Attack,
+		Greedy Drivers,
+		Position Faking,
+		GPS Spoofing,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration,
+		Key or Certificate Replication,
+		The Gray Hole Attack,
+		Sinkhole Attack,
+		Spamming Attack,
+		The Tunneling Attack,
+		Traffic Analysis Attack,
+		Masquerading Attack,
+		Illusion Attack,
+		Loss of Events Traceability,
+		Brute Force Attack
+	}
+},
+
+Attackers {
+	Active,
+	Passive,
+	Semi-passive
+},
+
+Mitigations {
+	/* none */
+}

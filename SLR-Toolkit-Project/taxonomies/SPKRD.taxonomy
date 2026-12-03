@@ -1,0 +1,55 @@
+/* BibTeX key: Sapala2022
+ * ID:         S136
+ * Authors:    Tejaswi Sapala, Rama Chandra Suresh Reddy Penumallu, Reddy Sai Kiran, M.V. Rajesh, B.S. Kiruthika Devi
+ * Title:      A Survey on VANET attacks and its Security Mechanisms
+ * URL:        https://doi.org/10.1109/PDGC56933.2022.10053295
+ */
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Accessibility,
+	Secrecy
+},
+
+Attacks {
+	Collision attack,
+	Sybil attack,
+	Black-hole attack,
+	Jamming attack,
+	Distributed denial of service - DDOS
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Detection of collision attacks {
+		Lightweight Protection Regime, 
+		Rationalizing Positioning of Vehicles
+	},
+	Detection of sybil attacks {
+		MDS, 
+		Pluck Incorrect Information, 
+		GPS analysis, 
+		Motion Trajectories Similarity
+	},
+	Detection of black-hole attacks {
+		Merkle tree Method, 
+		DRI and Crosschecking,
+		Dynamic learning
+	},
+	Detection of jamming attacks {
+		Constant jammer, 
+		Deceptive jammer,
+		Random jammer, 
+		Channel-hopping jammer
+	},
+	Detection of DDOS attacks {
+		Ingress Router set to drop traffic with IP address not matching to domain prefix,
+		Egress Filtering, 
+		Route Based Distributed Packet Filtering, 
+		Secure Overlay Services
+	}
+}

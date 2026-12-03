@@ -1,0 +1,107 @@
+/* BibTeX key: Mustafa2020
+ * ID:         S319
+ * Authors:    Ahmed Shamil Mustafa, Mustafa Maad Hamdi, Hussain Falih Mahdi, Mohammed Salah Abood
+ * Title:      VANET: Towards Security Issues Review
+ * URL:        https://doi.org/10.1109/ISTT50966.2020.9279375
+ */
+Protection Goals { /* Section 3 */
+	Authentication,
+	Availability,
+	Confidentiality,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	Main attacks in VANET { /* Table I */
+		Malicious Code, 
+		Repudiation or message falsification attacks,
+		Session Hijacking,
+		SYN flooding,
+		Routing table overflow,
+		Route cache poisoning,
+		Byzantine attacks,
+		Rushing attacks,
+		Sybil attacks,
+		Sinkhole attacks,
+		Wormhole attacks,
+		Black hole attacks,
+		DOS and DDOS attack,
+		Exhaustion of bandwidth and even power,
+		Instance, jamming, eavesdropping, interference
+	},	
+	
+	/* same classification as #1109, but misses some duplicate attacks shared between classes */
+	Threats to Wireless Interface {
+		Identity and geographical position revealing,
+		DoS,
+		Sybil Attack,
+		Malware,
+		Spam,
+		Man in the Middle Attack,
+		Brute force Attack,
+		Black Hole Attack
+	},
+	Threats to Hardware and Software {
+		Injection of erroneous messages,
+		Message Suppression or alteration,
+		Usurpation of the identity of a node,
+		Tampering Hardware,
+		Routing Attack,
+		Cheating with position info and tunneling attack,
+		Timing attack,
+		Replay attack
+	},
+	Threats to Sensors input in vehicle {
+		Illusion attack,
+		Jamming attack
+	},
+	Threats to Infrastructure {
+		Unauthorized access,
+		Session Hijacking,
+		Repudiation
+	}
+},
+
+Attackers { /* same classification as #1109 */
+	
+	Classes { /* Not explicitly named, names reused from #1195 */
+		Identity {
+			Insider,
+			Outsider
+		},
+		Method {
+			Active,
+			Passive
+		},
+		Intention {
+			Malicious,
+			Rational
+		},
+		Range {
+			Local,
+			Extended
+		}
+	},
+
+	Names {
+		Selfish driver,
+		Malicious attacker,
+		Pranksters,
+		Greedy drivers,
+		Snoops or eavesdropper,
+		Industrial insiders
+	}
+},
+
+Mitigations {
+	/* No Mitigations were classified, but mentioned in Table I and assigned to network layers */
+	Various anti-virus and anti-spyware software,
+	Firewall,
+	IDS - Intrusion Detection System,
+	TLS and SSL, /* helps deter assaults, including replay assaults, masquerade attacks, and man-in-middle attacks */
+	Trust-based and cryptographic algorithm, /* can be used to protect against network layer attacks */
+	Packet-by-packet authentication scheme,
+	Distance adjustment, /* protecting flow of traffic */
+	Frequency Hopping Spread Spectrum - FHSS - and Direct Sequence Spread Spectrum - DSSS - technique
+}

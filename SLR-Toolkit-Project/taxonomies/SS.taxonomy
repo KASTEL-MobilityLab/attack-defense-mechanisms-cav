@@ -1,0 +1,34 @@
+/* BibTeX key: Sakiz2017
+ * ID:         S173
+ * Authors:    Fatih Sakiz, Sevil Sen
+ * Title:      A survey of attacks and detection mechanisms on intelligent transportation systems: VANETs and IoV
+ * URL:        https://doi.org/10.1016/j.adhoc.2017.03.006
+ */
+   
+Protection Goals {
+	/* No protection goals are given */
+},
+
+Attacks {
+	Sybil attack,
+	Denial-of-Service attack,
+	Blackhole attack,
+	Wormhole,
+	Bogus information attack {
+		False position information,
+		Sensor tampering {
+			Illusion attack,
+			GPS Spoofing
+		}
+	},
+	Replay attack,
+	Passive eavesdropping attack
+},
+
+Attackers {
+	/* No attacker specification is given */
+},
+
+Mitigations {
+	/* Mitigations are given with attacks that are covered but no further classification is performed */
+}

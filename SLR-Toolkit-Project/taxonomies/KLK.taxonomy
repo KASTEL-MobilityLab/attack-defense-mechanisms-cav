@@ -1,0 +1,165 @@
+/* BibTeX key: Kumari2023
+ * ID:         S307
+ * Authors:    Sonam Kumari, Harsh Lohiya, Rajendra Singh Kushwah
+ * Title:      A Survey on Various Issues and Challenges in VANET Security and its Solutions
+ * URL:        https://www.ijprems.com/uploadedfiles/paper/issue_9_september_2023/31993/final/fin_ijprems1694173857.pdf
+ */
+Protection Goals {
+	Authentication,
+	Reliability,
+	Confidentiality,
+	Integrity,
+	Availability,
+	Delay Handling,
+	Anonymity
+},
+
+Attacks {
+	Monitoring attacks {
+		Location Trailing, 
+		Impersonation
+	},
+	Social attacks {
+		Replay attack
+	}, 
+	Timing attacks {
+		Timing attack
+	}, 
+	Application attacks {
+		Replay attack,
+		Bogus Information
+	}, 
+	Network attacks {
+		Denial of Service attacks, 
+		Routing attacks {
+			Blackhole Attack,
+			Grayhole Attacks,
+			Wormhole Attack,
+			Eavesdropping
+		},
+		Replay attack,
+		Sybil, 
+		Impersonation, 
+		Session Hijacking		
+	}
+},
+
+Attackers {
+	Basis of membership {
+		Internal,
+		External
+	},
+	Basis of activity {
+		Active,
+		Passive
+	},
+	Basis of intensions {
+		Rational,
+		Malicious
+	}
+},
+
+Mitigations {
+	Preventive Measures {
+		Authentication {
+			Monitoring Attacks {
+				Impersonation {
+					Trust Authority,
+					PKI
+				}
+			},
+			Social Attacks,
+			Application Attacks,
+			Network Attacks {
+				Sybil {
+					Registration,
+					Position Verification,
+					Radio Resource Testing
+				},
+				Session Hijacking {
+					Encryption,
+					Random SID generation
+				},
+				Impersonation {
+					Trust Authority,
+					PKI
+				}
+			},
+			Timing Attack {
+				TPM - Encryption solution
+			}
+		},
+		Reliability {
+			Social Attacks,
+			Application Attacks
+		},
+		Confidentiality {
+			Social Attacks {
+				Replay {
+					Time-stamping
+				}
+			},
+			Application Attacks {
+				Replay {
+					Time-stamping
+				},
+				Bogus Info {
+					Hashing,
+					asymmetric crypto
+				}
+			},
+			Network Attacks {
+				Eavesdropping {
+					Creation of Cipher
+				},
+				Replay {
+					Time-stamping
+				}
+			}
+		},
+		Integrity {
+			Social Attacks {
+				Replay {
+					Time-stamping
+				}
+			},
+			Application Attacks {
+				Replay {
+					Time-stamping
+				},
+				Bogus Info
+			},
+			Network Attacks {
+				Eavesdropping {
+					Creation of Cipher
+				},
+				Replay {
+					Time-stamping
+				}
+			}
+		},
+		Availability {
+			Social Attacks,
+			Network Attacks {			
+				DoS {
+					IP info Handling
+				},
+				Routing Attacks	 {
+					Cryptography
+				}		
+			}
+		},
+		Delay Handling {
+			Social Attacks,
+			Timing Attacks
+		},
+		Anonymity and Privacy {
+			Monitoring Attacks {
+				Location Trailing {
+					ID based system
+				}
+			},
+			Social Attacks
+		}
+	}
+}

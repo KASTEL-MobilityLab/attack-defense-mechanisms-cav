@@ -1,0 +1,63 @@
+/* BibTeX key: Ranichitra2016
+ * ID:         S152
+ * Authors:    A. Ranichitra, V. Lakshmi Praba
+ * Title:      A Survey on various Security Mechanisms used in Vehicular Ad-hoc Networks
+ * URL:        https://ijairjournal.in/wwwroot/temp/ijair/May2016/t58.pdf
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Sybil attack,
+	Bogus message attack,
+	Denial of Service - DoS,
+	Eavesdropping,
+	Masquerading,
+	Wormhole attack,
+	Message Suppression attack,
+	Industrial Insiders,
+	Access control,
+	Greedy Drivers
+},
+
+Attackers {
+	Attacker Identity {
+		Insider,
+		Outsider
+	},
+	Attack Intention {
+		Malicious,
+		Rational
+	},
+	Attack Method {
+		Active,
+		Passive
+	},
+	Attack Range {
+		Local,
+		Extended
+	}
+},
+
+Mitigations {
+	Public-Key Cryptography {
+		Public-Key Certificate {
+			ID-based encryption,
+			ECDSA
+		}, 
+		Key Management {
+			Group key management,
+			Certificate Revocation
+		}, 
+		Digital Signatures {
+			Blind Signature,
+			Group Signature,
+			Proxy Signature
+		},
+		Message Authentication {
+			Hash Functions
+		}
+	}
+}

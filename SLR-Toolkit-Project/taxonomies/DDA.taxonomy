@@ -1,0 +1,22 @@
+/* BibTeX key: Diallo2021
+ * ID:         S285
+ * Authors:    El-Hacen Diallo, Omar Dib, Khaldoun Al Agha
+ * Title:      The journey of Blockchain inclusion in Vehicular Networks: A Taxonomy
+ * URL:        https://doi.org/10.1109/BCCA53669.2021.9657050
+ */
+Protection Goals {
+	Trust and Confidentiality,
+	Date Integrity and Transparency	 
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

@@ -1,0 +1,40 @@
+/* BibTeX key: Li2021
+ * ID:         S129
+ * Authors:    Meng Li, Liehuang Zhu, Zijian Zhang, Chhagan Lal, Mauro Conti, Fabio Martinelli
+ * Title:      Privacy for 5G-Supported Vehicular Networks
+ * URL:        https://doi.org/10.1109/OJCOMS.2021.3103445
+ */
+   
+Protection Goals {
+	/* Focus on privacy */
+	Data privacy {
+		Confidentiality,
+		Access Control
+	},
+	Identity privacy {
+		Anonymity,
+		Unlinkability
+	},
+	Location privacy,
+	Trajectory privacy
+},
+
+Attacks {
+	/* Focus on 5F vehicular networks */
+	Eavesdropping, 
+	Man-in-the-middle, 
+	Impersonation, 
+	Collusion, 
+	Identity revealing, 
+	Deanonymization and reidentification, 
+	Tracing, 
+	Inference
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* There is a taxonomy by application in Table 2, but it does not cluster the mitigations by method */
+}

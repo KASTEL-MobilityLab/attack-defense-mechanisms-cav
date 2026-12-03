@@ -1,0 +1,58 @@
+/* BibTeX key: Ftaimi2020
+ * ID:         S191
+ * Authors:    Sara Ftaimi, Tomader Mazri
+ * Title:      A comparative study of Machine learning algorithms for VANET networks
+ * URL:        https://doi.org/10.1145/3386723.3387829
+ */
+
+/* Specific to machine learning algorithms */
+Protection Goals {
+	/* No protection goals given */
+	/* Protection goals extracted from Section 3*/
+	Availability,
+	authenticity and identification,
+	confidentiality,
+	integrity and data trust
+
+},
+
+Attacks {
+	/* They list what they call attacks and give examples to each of them */
+	Attacks on Availability {
+		DOS
+	},
+	Attacks on authenticity and identification {
+		Node impersonation attack
+	},
+	Attacks on confidentiality, /* No example given */
+	Attacks on integrity and data trust {
+		Message tampering or suppressing or Fabrication or Alteration
+	},
+	Attacks on non repudiation and accountability {
+		Loss of event traceability
+	}
+},
+
+Attackers {
+	/* Attacker categories */
+	Attack Surface { /* review: introduced intermediate node for attacker class separation */
+	   Outsider,
+	   Insider
+    },	
+	Intention { /* review: introduced intermediate node for attacker class separation */
+	   Malicious,
+	   Rational	
+	},
+	Capability { /* review: introduced intermediate node for attacker class separation */
+		Active,
+		Passive
+	},
+	Scope { /* review: introduced intermediate node for attacker class separation */
+		Local,
+		Extended	
+	}
+},
+
+Mitigations {
+	/* No mitigations given */
+}

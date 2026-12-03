@@ -1,0 +1,30 @@
+/* BibTeX key: Phull2019
+ * ID:         S290
+ * Authors:    Nitika Phull, Parminder Singh
+ * Title:      A review on security issues in VANETs
+ * URL:        https://www.scopus.com/pages/publications/85080932511
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Denial Of Service Attack - DOS,
+	Sybil Attack,
+	Identity Disclosure,
+	Alteration Attack,
+	Black-Hole Attack,
+	Sink-Hole Attack,
+	Global Positioning System Spoofing,
+	Tunneling,
+	Masquerading,
+	Key Certification Replication
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

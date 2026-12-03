@@ -1,0 +1,63 @@
+/* BibTeX key: Yang2023
+ * ID:         S157
+ * Authors:    Shichun Yang, Zheng Zuo, Bin Ma, Yifan Zheng, Sida Zhou, Liu Mingyan, Lu Yu, Qiangwei Li, Xinan Zhou, Mengyue Zhang, Yang Hua, Fei Chen, Yaoguang Cao
+ * Title:      Essential Technics of Cybersecurity for Intelligent Connected Vehicles: Comprehensive Review and Perspective
+ * URL:        https://doi.org/10.1109/JIOT.2023.3299554
+ */
+   
+Protection Goals {
+	Authenticity, 
+	Integrity, 
+	Confidentiality, 
+	Availability, 
+	Timeliness, 
+	Anti-repudiation
+},
+
+Attacks {
+	Counterfeiting, 
+	Tampering, 
+	Repudiation, 
+	Information disclosure, 
+	Denial of service, 
+	Privilege promotion
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Identity authentication and privacy protection methods */
+	IoV security protection technology { /* Section V.A */
+		Identity authentication technology {
+			Static authentication {
+				Static account and password
+			},
+			Dynamic authentication {
+				PKI - digital certificate,
+				Certificateless public key cryptosystem,
+				Identity-based cryptography,
+				Block-chain methods {
+					Public blockchain,
+					Private blockchain,
+					Alliance blockchain
+
+				}
+			}
+		},
+		Privacy protection technology {
+			Security and privacy protection authentication {
+				Group signature technology or ring signature technology,
+				Pseudonym certificate technology
+			}
+		}
+	},
+	Secure and Encrypted Communication Technology { /* Section V.B */
+		Symmetric Encryption,
+		Asymmetric encryption,
+		Hash algorithm,
+		Block-chain-based encryption,
+		Hybrid encryption
+	}
+}

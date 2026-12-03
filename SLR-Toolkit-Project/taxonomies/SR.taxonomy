@@ -1,0 +1,28 @@
+/* BibTeX key: Salunke2019
+ * ID:         S323
+ * Authors:    Kiran Salunke, U. Ragavendran
+ * Title:      An Overview of Privacy Preserving Schemes for VANET
+ * URL:        https://doi.org/10.1007/978-3-030-03146-6_128
+ */
+   
+Protection Goals {
+	Non repudiation,
+	Integrity,
+	Anonymity,
+	Unlinkability,
+	Traceability,
+	Sturdy Privacy Preservation,
+	Oppose to DoS
+},
+
+Attacks {
+	/* No attacks classified */
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	/* No mitigations classified */
+}

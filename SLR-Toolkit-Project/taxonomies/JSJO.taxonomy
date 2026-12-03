@@ -1,0 +1,23 @@
+/* BibTeX key: Jeong2021
+ * ID:         S169
+ * Authors:    Hwanseok (Harrison) Jeong, Yiwen Chris Shen, Jaehoon (Paul) Jeong, Tae (Tom) Oh
+ * Title:      A comprehensive survey on vehicular networking for safe and efficient driving in smart transportation: A focus on systems, protocols, and applications
+ * URL:        https://doi.org/10.1016/j.vehcom.2021.100349
+ */
+
+   
+Protection Goals {
+	/* No protection goals specified */
+},
+
+Attacks {
+	/* No attacks classified */
+},
+
+Attackers {
+	/* No attackers specified */
+},
+
+Mitigations {
+	/* No mitigations classified */
+}

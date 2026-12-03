@@ -1,0 +1,58 @@
+/* BibTeX key: Hoomod2022
+ * ID:         S88
+ * Authors:    Haider K. Hoomod, Mohammed Mahdi
+ * Title:      VANET Security Attack Services on Traffic Management: Survey
+ * URL:        https://ijaem.net/issue_dcp/VANET
+ */
+   
+Protection Goals { /* Section III */
+	Availability,
+	Confidentiality,
+	Authentication,
+	Integrity of data,
+	Nonrepudiation
+},
+
+Attacks { /* Section IV */
+	Availability {
+		DOS,
+		Attack of the Jamming,
+		Malware Attack,
+		Broadcast tampering,
+		Blackhole Attack,
+		Grayhole Attack,
+		Greedy Behavior Attack,
+		Spamming Attack
+	},
+	Confidentiality {
+		Eavesdropping Attack,
+		Traffic Analysis Attack,
+		Attack on the Man-in-the-Middle,
+		Social Attack
+	},
+	Authentication {
+		Attack of Sybil,
+		An attack on the tunnels,
+		GPS spoofing,
+		Node Impersonation Attack,
+		Free-Riding Attack,
+		Replay Attack
+	},
+	Data Integrity {
+		Masquerading,
+		Replay Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	},
+	Nonrepudiation {
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* no attackers classified */
+},
+
+Mitigations {
+	/* given in the table on page 349, but no apparent classification */
+}

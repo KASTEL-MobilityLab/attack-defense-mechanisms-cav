@@ -1,0 +1,42 @@
+/* BibTeX key: Petit2015
+ * ID:         S183
+ * Authors:    Jonathan Petit, Florian Schaub, Michael Feiri, Frank Kargl
+ * Title:      Pseudonym Schemes in Vehicular Networks: A Survey
+ * URL:        https://doi.org/10.1109/COMST.2014.2345420
+ */
+   
+Protection Goals {
+	/* Not given */
+},
+
+Attacks {
+	/* Given, but no classification, also not focus */
+},
+
+Attackers {
+	/* Adversary model -> not focus of the paper*/
+	Range {
+		Global,
+		Local
+	},
+	Method {
+		Active,
+		Passive
+	},
+	Identity {
+		Internal,
+		External	
+	}
+},
+
+Mitigations {
+	/* Focus of the paper, they look into pseudonym schemes */
+	/* These are not really a taxonomy which is the reason that they are commented out.
+	Pseudonym schemes {
+		Asymmetric,
+		Identity-based,
+		Group sign,
+		Symmetric
+	}
+	*/
+}

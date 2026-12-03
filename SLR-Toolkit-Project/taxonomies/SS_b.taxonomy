@@ -1,0 +1,33 @@
+/* BibTeX key: Sharma2017a
+ * ID:         S109
+ * Authors:    Shikha Sharma, Shivani Sharma
+ * Title:      A Review: Analysis of Various Attacks in VANET
+ * URL:        https://ijarcs.info/index.php/Ijarcs/article/view/2693
+ */
+   
+Protection Goals {
+	Authentication, 
+	Message Integrity,
+	Message Non-Repudiation,
+	Access control,
+	Message confidentiality,
+	Privacy
+},
+
+Attacks {
+	Impersonate, /* Also classified as "multilayer attack which means attacker can utilize either network layer, application layer or transport layer unsafely."
+	 */
+	Denial of Service,
+	Routing attack,
+	Black Hole attack,
+	Gray Hole attack,
+	Worm Hole attack
+},
+
+Attackers {
+	/* No attackers classified explicitly, but impersonate attack is linked to active attackers, which may be insiders or outsiders. */
+},
+
+Mitigations {
+	/* Several mitigations discussed in the "Literature Survey" part, but no explicit classification */
+}

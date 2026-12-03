@@ -1,0 +1,30 @@
+/* BibTeX key: Kleberger2011
+ * ID:         S52
+ * Authors:    Pierre Kleberger, Tomas Olovsson, Erland Jonsson
+ * Title:      Security aspects of the in-vehicle network in the connected car
+ * URL:        https://doi.org/10.1109/IVS.2011.5940525
+ */
+ /* According to Table I */
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Authentication
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Intrusion Detection Systems {
+		Specification-based detection,
+		Anomaly-based detection,
+		Handling Intrusion Alerts,
+		Intrusion Prevention
+	},
+	Honeypots
+}

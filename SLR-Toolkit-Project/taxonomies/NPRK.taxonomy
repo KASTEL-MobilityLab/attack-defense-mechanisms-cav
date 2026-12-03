@@ -1,0 +1,40 @@
+/* BibTeX key: Nanda2019
+ * ID:         S255
+ * Authors:    Ashish Nanda, Deepak Puthal, Joel J. P. C. Rodrigues, Sergei A. Kozlov
+ * Title:      Internet of Autonomous Vehicles Communications Security: Overview, Issues, and Directions
+ * URL:        https://doi.org/10.1109/MWC.2019.1800503
+ */
+   
+Protection Goals {
+	availability,
+	authenticity,
+	integrity,
+	confidentiality,
+	non-repudiation
+},
+
+Attacks {
+	Application Layer {
+		Illusion attack,
+		GPS Spoofing
+	},
+	Network Layer {
+		Blackhole Attack,
+		Wormhole Attacks,
+		Replay  Attacks,
+		Sybil Attacks,
+		DoS Attacks
+	},
+	Data-Link and Physical Layer {
+		Passive Eavesdropping, /*aka. reconnaissance attack or stealth attack */
+		Jamming Attacks /* distinguished between "over-burdening" and "signal jamming" in the running text */
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

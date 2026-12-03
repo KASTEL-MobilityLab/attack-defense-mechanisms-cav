@@ -1,0 +1,99 @@
+/* BibTeX key: Khalid2023
+ * ID:         S123
+ * Authors:    Waqar Khalid, Naveed Ahmad, Suleman Khan, Zahid Ullah, Yasir Javed
+ * Title:      Simulative Survey of Flooding Attacks in Intermittently Connected Vehicular Delay Tolerant Networks
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3297439
+ */
+   
+Protection Goals {
+	/* Figure 1 (goals given under "Data Management") */
+	Authentication,
+	Confidentiality,
+	Integrity,
+	Non Repudiation
+},
+
+Attacks {
+	/* Figure 1 (attacks partially given under 4 different categories) */
+	Nodes Tracking {
+		Routing,
+		Position Tracking,
+		Position Falsification,
+		Replay Attack,
+		Route Hijacking
+	},
+	Reliability and Time Synchronization {
+		Packet Loss,
+		Fake Packet,
+		Bit Flipping,
+		Problems - if Alert Packets,
+		Replay Attack,
+		Worm Hole Attack
+	},
+	Packet Reassembling {
+		Packet Reassembling,
+		Security Attack not Detected,
+		False Data Injection Attack,
+		Fake Packet Attack
+	},
+	Resources Scarcity {
+		Buffer Consumption,
+		Energy Consumption,
+		Processing Power,
+		Delivery to Loss Ratio,
+		Flood or DOS Attacks
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Flood attacks mitigation schemes */
+	Centralized - single-node-based-mitigation - CNBM {
+		Network-node-based-detection - NNBD,
+		Designated-node-based-detection - DNBD {
+			Watcher-Node-Based-Detection - WNBD {
+				Watcher-Neighbor-Node-Based-Detection - WNNBD,
+				Network-Medium-Based-Detection - WMBD
+			},
+			Network-Guard-Node-Based-Detection - NGBD {
+				Static-Network-Guard-Node-Based-Detection - SNGNBD,
+				Mobile-Network-Guard-Node-Based-Detection - MNGNBD
+			}
+		}
+	},
+	Distributed - cooperative-nodes-based-mitigation - DNBM {
+		Preventive approach - PA {
+			Certificate-Based-Detection-Scheme - CBDS,
+			Intrusion-Prevention-Schemes - IPS {
+				Hardware-Based-IPS - HBIPS,
+				Software-Based-IPS - SBIPS {
+					Signature-Based-IPS - SGBIPS {
+						Single-Node-Signature-Scheme - SNSS,
+						Multiple-Nodes-Signature-Scheme - MNSS,
+						All-Nodes-Signature-Scheme - ANSS
+					},
+					Anomaly-Based-IPS - ABIPS
+				}
+			}
+		},
+		Detective approach - DA {
+			Encounter-Scheme-Based-Detection - ESBD {
+				Encounter-History-Based-Detection - EHBD {
+					Packet-Sequence-Number-Based-Detection - PSNBD,
+					Packet-Time-Based-Detection - PTBD
+				},
+				Encounter-Counter-Based-Detection - ECBD
+			},
+			Protocol-Based-Detection-Scheme - PBDS {
+				Architecture-Protocol-Based-Detection - APBD,
+				Existing-Routing-Protocol-Based-Detection - ERPBD,
+				New-Security-Protocol-Based-Detection - NSPBD
+			},
+			Reputation-Based-Detection-Scheme - RBDS
+		}
+	}
+
+}

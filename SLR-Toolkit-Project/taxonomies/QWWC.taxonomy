@@ -1,0 +1,53 @@
+/* BibTeX key: Qu2015
+ * ID:         S234
+ * Authors:    Fengzhong Qu, Zhihui Wu, Fei-Yue Wang, Woong Cho
+ * Title:      A Security and Privacy Review of VANETs
+ * URL:        https://doi.org/10.1109/TITS.2015.2439292
+ */
+   
+Protection Goals {
+	Integrated messages as well as efficiently authenticated sources,
+	Confidentiality and non-repudiation,
+	Availability and scalability
+},
+
+Attacks {
+	Bogus information,
+	Denial of service,
+	Impersonate,
+	Eavesdropping,
+	Message suspension,
+	Hardware tampering
+},
+
+Attackers {
+	authentication{
+		outsiders,
+		insiders
+	},
+	Scope { 
+		local,
+		extended
+	},
+	intention { 
+		malicious,
+		rational
+	},
+	behavior{
+		active,
+		passive
+	}
+	
+},
+
+Mitigations {
+	digital signature algorithms {
+		symmetric cryptography /*private key cryptography */,
+		asymmetric cryptography { /*public key cryptography */
+			RSA,
+			ECC,
+			ECDSA
+		}
+	}
+	
+}

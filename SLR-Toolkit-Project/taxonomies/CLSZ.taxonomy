@@ -1,0 +1,132 @@
+/* BibTeX key: Cui2019
+ * ID:         S256
+ * Authors:    Jin Cui, Lin Shen Liew, Giedre Sabaliauskaite, Fengjun Zhou
+ * Title:      A review on safety failures, security attacks, and available countermeasures for autonomous vehicles
+ * URL:        https://doi.org/10.1016/j.adhoc.2018.12.006
+ */
+   
+Protection Goals {
+	Authenticity and identification,
+	Availability,
+	Data integrity and data trust,
+	Confidentiality and privacy
+},
+
+Attacks {
+	attack on AV network {
+		Authenticity and Identification attacks {
+			Sybil attack,
+			Falsified entities attack,
+			Replication attack,
+			GNSS spoofing and injection attack,
+			Timing attack
+		},
+		Availability {
+			Jamming attack,
+			Flooding attack,
+			Malware attack,
+			Spamming attack,
+			Denial of Service attack, /*also DDoS, spamming and flooding are also DoS attacks */
+			Wormhole attack
+		},
+		data integrity and data trust {
+			Masquerading attack,
+			Replay attack /*playback attack */,
+			Data alteration attack,
+			Data tampering attack,
+			Map database poisoning attack
+		},
+	
+		confidentiality and privacy {
+			Eavesdropping attack,
+			Data interception attack
+		}
+	},
+	Attacks on AV {
+		Authenticity {
+			GPS Spoofing
+		},
+		Availability {
+			GPS jamming,
+			Radar or LiDAR jamming,
+			Malware injection
+		},
+		Data integrity {
+			Replay attack on Radar or LiDAR,
+			Radar or LiDAR confusion,
+			Inject CAN message,
+			Map server poisoning
+		},
+		Confidentiality and Privacy {
+			Eavesdropping
+		}
+	}
+	
+},
+
+Attackers {
+	activity { /*feature was not explicitly mentioned in the paper. */
+		active,
+		passive
+	},
+	side { /*feature was not explicitly mentioned in the paper. */
+		external,
+		internal
+	},
+	intention { /*feature was not explicitly mentioned in the paper. */
+		rational,
+		malicious
+	}
+},
+
+Mitigations {
+	attack on AV Network {
+		Authenticity and identification {
+			Cryptographic solutions,
+			Authentication,
+			Key management,
+			Authenticated timing
+		},
+	
+		Availability {
+			Authentication,
+			Detection,
+			Anti-malware_Firewall,
+			Filtering
+		},
+		Data Integrity and data trust {
+			Detection of malicious component,
+			Time stamping and secure communication,
+			Information authentication,
+			Information verification,
+			Remove location spoofing anomalies
+		},
+		Confidentiality and privacy {
+			Secure communication,
+			Privacy preserving
+		}
+	},
+	attacks on AV {
+		Authenticity {
+			Detection,
+			Anti-Spoofing methods
+		},
+		Availability {
+			Anti-jamming technique,
+			Filtering data or using other source of data,
+			Separate infotainment system,
+			Intrusion detection,
+			Installing anti and virus and firewall
+		},
+		Data integrity {
+			Filtering data or using other source of data,
+			Intrusion detection,
+			CAN security,
+			Authenticated map server
+		},
+		Confidentiality or Privacy {
+			In-vehicle security
+		}
+	}
+		
+}

@@ -1,0 +1,69 @@
+/* BibTeX key: Pham2021
+ * ID:         S13
+ * Authors:    Minh Pham, Kaiqi Xiong
+ * Title:      A survey on security attacks and defense techniques for connected and autonomous vehicles
+ * URL:        https://doi.org/10.1016/j.cose.2021.102269
+ */
+   
+Protection Goals {
+	/* Security requirements are named but no list or summary is done */
+},
+
+Attacks {
+	/* Section 3 */ 
+	Attacks on OBD {
+		Malicious OBD devices
+	},
+	Attacks on CAN {
+		CAN attacks through OBD {
+			Eavesdrop,
+			Replay attack and unauthorized data transmission,
+			Denial of Service attack
+		},
+		CAN attacks through telematics ECU
+	},
+	Attacks on electronic control units {
+		ECU attacks through CAN,
+		Attacks on telematics ECU
+	},
+	Attacks on LiDARs {
+		LiDAR spoofing,
+		LiDAR jamming
+	},
+	Attacks on radars {
+		Radar spoofing,
+		Radar jamming
+	},
+	Attacks on GPS {
+		GPS spoofing,
+		GPS jamming
+	},
+	Attacks on cameras {
+		Camera blinding,
+		Adversarial images
+	},
+	Attacks on communication mechanisms {
+		Falsified information on network,
+		Network denial of service
+	}
+},
+
+Attackers {
+	Access requirement {
+		Remote-access, 
+		Physical-access
+	},
+	Motivation {
+		Interrupting operations,
+		Gaining control over CAV,
+		Stealing information
+	}
+	
+},
+
+Mitigations {
+	/* Categories for defence techniques */
+	Anomaly-based Intrusion Detection System,
+	Abundance of information, /* I have no idea what they mean by this. */
+	Encryption methods
+}

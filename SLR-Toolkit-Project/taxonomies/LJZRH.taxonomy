@@ -1,0 +1,24 @@
+/* BibTeX key: Luo2021
+ * ID:         S192
+ * Authors:    Feng Luo, Yifan Jiang, Zhaojing Zhang, Yi Ren, Shuo Hou
+ * Title:      Threat Analysis and Risk Assessment for Connected Vehicles: A Survey
+ * URL:        https://doi.org/10.1155/2021/1263820
+ */
+
+
+/* This paper looks into threat modelling and classifies different threat models */ 
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* No attacks given */
+},
+
+Attackers {
+	/* No attackers given */
+},
+
+Mitigations {
+	/* No mitigations given */
+}

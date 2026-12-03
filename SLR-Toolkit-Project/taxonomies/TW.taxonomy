@@ -1,0 +1,83 @@
+/* BibTeX key: Thing2016
+ * ID:         S279
+ * Authors:    Vrizlynn L. L. Thing, Jiaxi Wu
+ * Title:      Autonomous Vehicle Security: A Taxonomy of Attacks and Defences
+ * URL:        https://doi.org/10.1109/iThings-GreenCom-CPSCom-SmartData.2016.52
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* From Figure 1. Branches with leaves that are not attacks are filtered out according to our methodology */
+	Attacks on AVs {
+		Physical Access {
+			Non-invasive attacks {
+				Side-channel attacks
+			},
+			Invasive attacks {
+				Code modification,
+				Code injection,
+				Packet sniffing,
+				Packet fuzzing,
+				In-vehicle spoofing
+			}
+		},
+		Remote access {
+			External signal spoofing,
+			Jamming,
+			Code modification,
+			Code injection,
+			Packet sniffing,
+			Packet fuzzing,
+			In-vehicle spoofing
+		}
+	}
+},
+
+Attackers { /* Figure 1 */
+	Attacker {
+		Hacktivists,
+		Thieves,
+		Terrorists,
+		Spies
+	},
+	Motive {
+		Information collection,
+		Deception,
+		Financial gain,
+		Challenge and thrill,
+		Inflict bodily harm
+	}
+},
+
+Mitigations {
+	AV Defences {
+		Preventive defence {
+			Secure communication,
+			In-vehicle device authentication,
+			User authentication,
+			Firewall
+		},
+		Passive defence {
+			Detection {
+				Intrusion detection,
+				Anti-malware
+			},
+			Response {
+				Nullification,
+				Isolation
+			},
+			Recovery {
+				Availability /* inclusion here debatable, not obvious why this is deemed a mitigation instead of a protection goal */
+			}
+		},
+		Active defence {
+			Continuous security monitoring,
+			Adaptive security
+		},
+		Collaborative defence {
+			Cloud computing
+		}
+	}
+}

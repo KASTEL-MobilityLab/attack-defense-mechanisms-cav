@@ -1,0 +1,85 @@
+/* BibTeX key: VasconcelosFilho2024
+ * ID:         S145
+ * Authors:    Ênio Vasconcelos Filho, Ricardo Severino, Pedro M. Salgueiro dos Santos, Anis Koubaa, Eduardo Tovar
+ * Title:      Cooperative vehicular platooning: a multi-dimensional survey towards enhanced safety, security and validation
+ * URL:        https://doi.org/10.1080/23335777.2023.2214584
+ */
+   
+Protection Goals {
+	Availability,
+	Integrity,
+	Confidentiality,
+	Authenticity
+},
+
+Attacks {
+	Attacks on Security Requirements {
+		Attacks on availability {
+			Blackhole and Greyhole,
+			Flooding,
+			Denial of Service - DoS -,
+			Jamming,
+			Coalition,
+			Malware,
+			Tampering,
+			Greedy Behaviour,
+			Spamming
+		},
+		Attacks on integrity {
+			Falsification,
+			Replay,
+			Spoofing
+		},
+		Attacks on confidentiality {
+			Eavesdropping,
+			Location Tracking
+		},
+		Attacks on authenticity {
+			Certificate replication,
+			Sybil,
+			Masquerading,
+			Tunneling,
+			Free-Riding 
+		}
+	},
+	Attacks on Network models { /*Table 6 */
+		Non Co-VP {
+			Physical Layer Attack,
+			Falsification, 
+			others
+		},
+		Generic Co-PV Network {
+			Falsification,
+			Key distribution,
+			DoS,
+			Replay
+		},
+		Zigbee{
+			Falsification
+		},
+		DSRC-WAVE {
+			Falsification,
+			Replay,
+			DoS,
+			Man in the Middle,
+			Jamming,
+			Spoofing
+		},
+		LTE {
+			Falsification,
+			DoS
+		},
+		C-V2V {
+			Man in the Middle
+		}
+	}
+	
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

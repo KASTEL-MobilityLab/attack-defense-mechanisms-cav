@@ -1,0 +1,34 @@
+/* BibTeX key: Greeshma2018
+ * ID:         S216
+ * Authors:    T.P. Greeshma, T.V. Roshini
+ * Title:      A Review on Privacy Preserving Authentication in VANETs
+ * URL:        https://doi.org/10.1109/ICCPCCT.2018.8574315
+ */
+
+   
+Protection Goals {
+
+	/* VANET "may not be secured when their requirements are not properly met" */
+
+	Data Origin Authentication,
+	Anonymous User Authentication,
+	Vehicle Anonymity,
+	Prevention of RSU Replication,
+	Efficiency
+},
+
+Attacks {
+	/*
+	 * Some attacks are mentioned, but not classified.
+	 * These are just attacks found in different papers, specific to the algorithm proposed to obtain privacy preserving authentication.
+	 * They do not really go into any detail, about who what the specific attacks are, who the attacker is or how they could be mitigated.  
+	 */
+},
+
+Attackers {
+	/* See attacks */
+},
+
+Mitigations {
+	/* See attacks */
+}

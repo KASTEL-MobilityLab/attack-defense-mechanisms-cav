@@ -1,0 +1,36 @@
+/* BibTeX key: Khan2024
+ * ID:         S159
+ * Authors:    Rabia Khan, Amjad Mehmood, Carsten Maple, Kevin Curran, Houbing Herbert Song
+ * Title:      Performance Analysis of Blockchain-Enabled Security and Privacy Algorithms in Connected and Autonomous Vehicles: A Comprehensive Review
+ * URL:        https://doi.org/10.1109/TITS.2023.3341358
+ */
+   
+Protection Goals { /* Table III (Security Objective) */
+	/* to be discussed if this is actually a taxonomy of protection goals, or just arbitrary remarks  */
+	Secure communication,
+	Data protection between ECUs,
+	Avoiding unauthorized access to the copies of content cached on intermediate nodes,
+	Privacy preserving, /* also referred to as "preserving privacy" */
+	Identity and location privacy
+},
+
+Attacks { /* Table II */
+	Attacks on wireless communication,
+	DoS attacks,
+	Attacks on ports,
+	Black-hole attacks,
+	Attacks on sensors,
+	Replay attacks,
+	Impersonation attacks,
+	Sybil attacks,
+	Malware attacks,
+	Timing and falsified attacks
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

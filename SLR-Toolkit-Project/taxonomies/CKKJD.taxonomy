@@ -1,0 +1,135 @@
+/* BibTeX key: Chowdhury2020
+ * ID:         S277
+ * Authors:    Abdullahi Chowdhury, Gour C. Karmakar, Joarder Kamruzzaman, Alireza Jolfaei, Rajkumar Das
+ * Title:      Attacks on Self-Driving Cars and Their Countermeasures: A Survey
+ * URL:        https://doi.org/10.1109/ACCESS.2020.3037705
+ */
+Protection Goals {
+	Authentication,
+	Data integrity,
+	Data confidentiality,
+	Privacy and anonymity,
+	Availability,
+	Traceability and revocation,
+	Authorization,
+	Non-repudiation,
+	Robustness against external attacks
+},
+
+Attacks {
+	Recent Attacks on Self-Driving Cars { /* Section 5 (A-F) */
+		MALWARE ATTACK,
+		MAN-IN-THE-MIDDLE ATTACK,
+		DENIAL OF SERVICE ATTACK,
+		RANSOMWARE ATTACKS,
+		SPOOFING ATTACK,
+		SYBIL,
+
+		ATTACK ON AU { /* Application Unit, Section 5 (6) */
+			dictionary,
+			brute force,
+			rainbow table attacks
+		}
+	},
+
+	Possible and current attacks{ /* Table 5 */
+		Bogus information,
+		Denial of Service,
+		Masquerading,
+		Black hole,
+		Malware,
+		Spamming,
+		Timing attack,
+		GPS Spoofing,
+		Man-in-the-Middle,
+		Sybil,
+		Wormhole Tunneling,
+		Illusion Attack,
+		Purposeful attack,
+		Impersonation
+	},
+
+	Possible and simulated attack of autonomous vehicles and ITS { /* Table 6 */
+		Infrastructure {
+			DOS attack,
+			Passcode attack,
+			Vehicle to infrastructure attacks
+		},
+		Vehicle {
+			Automated system hijack,
+			Automated car hijack,
+			Car spoofing,
+			Compromising the keyless lock system
+		},
+		Camera {
+			Information modification,
+			Physical integrity attack,
+			Camera Spoofing,
+			Man-in-the-middle
+		},
+		Radar {
+			Spoofing attack,
+			Physical integrity attack,
+			Replay attack
+		},
+		GPS System {
+			GPS spoofing,
+			GPS jamming,
+			GPS tracking,
+			Man-in-the-middle
+		},
+		In-Vehicle devices {
+			Passive attack,
+			Man-in-the-middle,
+			Spoofing
+		}	
+	},
+
+	Attacks on ITS { /* Section VI (A, 1-5) */
+		Availability {
+			Jamming attacks,
+			Flooding attacks,
+			Sybil attacks,
+			Malware attacks,
+			Spam attacks,
+			Blackhole attacks
+		},
+		Authenticity {
+			Falsified entities attacks,
+			Cryptographic replication attacks,
+			GNSS spoofing and injection attacks,
+			Timing attacks
+		},
+		Data Integrity {
+			Masquerading attacks,
+			Data playback attacks,
+			Data alteration attacks,
+			Map catalog poisoning attacks,
+			Data tampering attacks			
+		},
+		Confidentiality {
+			Eavesdropping attacks,
+			Data interception attacks
+		},
+		Nonrepudiation {
+			/* no explicit taxonomy */
+		},
+		Privacy {
+			/* no explicit taxonomy */
+		}
+	}
+},
+
+Attackers { /* Table 5 */
+	Insider,
+	Malicious,
+	Active,
+	Attack Network, /* also "network attack" */
+	Passive,
+	Outsider,
+	Attack Monitoring /* also "monitoring attack" */ 
+},
+
+Mitigations {
+	/* no mitigations were classified */
+}

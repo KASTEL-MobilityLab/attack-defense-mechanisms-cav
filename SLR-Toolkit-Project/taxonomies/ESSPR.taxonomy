@@ -1,0 +1,205 @@
+/* BibTeX key: El-Rewini2020
+ * ID:         S97
+ * Authors:    Zeinab El-Rewini, Karthikeyan Sadatsharan, Daisy Flora Selvaraj, Siby Jose Plathottam, Prakash Ranganathan
+ * Title:      Cybersecurity challenges in vehicular communications
+ * URL:        https://doi.org/10.1016/j.vehcom.2019.100214
+ */
+ 
+Protection Goals {
+	/* "common security requirements" (Section 2) */
+	Confidentiality,
+	Integrity,
+	Availability,
+	
+	/* "other vital properties" (Section 2), included here because they are also mapped to attacks in Table 4 */
+	Non-Repudiation,
+	Privacy,
+	Real-Time constraints,
+	Flexibility
+},
+
+Attacks {
+	In-vehicle security threats { /* Section 3 */
+		Automotive bus system exploitation { /* distinguished by protocol in Table 1 */ 
+			Controller Area Network {
+				Masquerading attack,
+				Eavesdropping attack,
+				Injection attack,
+				Replay attack,
+				Bus-off attack,
+				Denial of Service attack
+			},
+			Local Interconnect Network {
+				Message spoofing attacks,
+				Response collision attacks,
+				Header collision attacks
+			},
+			FlexRay {
+				Eavesdropping attacks,
+				Static segment attacks
+			},
+			Media Oriented Systems Transport {
+				Synchronization disruption attacks,
+				Jamming attacks
+			},
+			Ethernet {
+				Network access attacks,
+				Traffic confidentiality attacks,
+				Traffic integrity attacks,
+				Denial of Service attacks
+			}
+		},
+		Direct communication exploitation { /* distinguished by vehicular unit in Table 2 */
+			Infotainment and telematics {
+				Control override attack,
+				Injection attack
+			},
+			OBD-II ports {
+				In-vehicle network access attack,
+				Dongle exploitation attack
+			},
+			USB ports { 
+				/* Threats described in Section 3.3.2.1.
+				 * No explicit classification of attacks
+				 */
+			},
+			Electric vehicle charging { 
+				/* Threats described in Section 3.3.3.1.
+				 * No explicit classification of attacks
+				 */
+			}
+		}
+	},
+	V2X security threats { /* Section 4 */
+		
+		General { /* distinguished and mapped to protection goals in Table 4 */
+			Eavesdropping, /* also mentioned above as in-vehicle security threat for CAN */
+			GPS Spoofing,
+			Alteration or Replay, /* also included below for V2V */
+			Magnetic,
+			Identity tracking,
+			Sybil, /* also included below for V2V */
+			Denial of service,
+			Timing,
+			Bogus information,
+			Black hole,
+			Man-in-the-middle,
+			Injection, /* also included below for V2V */
+			Blinding,
+			Illusion, /* also included below for V2V */
+			Impersonation /* also included below for V2V */
+		}, 
+		
+		Specific { /* distinguished by type in Table 9 (excluding remote communication) */
+			Remote communication exploitation { /* Section 4.1, distinguished by communication technology in Table 3 */
+				Remote Keyless Entry system { /* Section 4.1.1 */
+					/* Threats described in Section 4.1.1.1.
+					 * No explicit classification of attacks
+					 */
+				},
+				Wireless access technologies { /* Section 4.1.2 - 4.1.8 */
+					DSRC and WAVE { 
+						/* Threats described in Section 4.1.2.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					Cellular { 
+						/* Threats described in Section 4.1.3.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					ZigBee { 
+						/* Threats described in Section 4.1.4.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					Bluetooth {
+						/* Threats described in Section 4.1.5.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					Wi-Fi and WiMAX { 
+						/* Threats described in Section 4.1.6.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					UWB { 
+						/* Threats described in Section 4.1.7.1.
+						 * No explicit classification of attacks
+						 */
+					},
+					RFID { 
+						/* Threats described in Section 4.1.8.1.
+						 * No explicit classification of attacks
+						 */
+					}
+				}
+			},
+			V2V { /* Section 4.2, referred to as "Message manipulation" in Table 9 */ 
+				Illusion attack,
+				Bogus information attack,
+				Sybil attack,
+				Timing attack,
+				Impersonation attack,
+				Alteration or Replay attack
+			},
+			V2I { /* Section 4.3 */
+				/* Threats described in Section 4.3.1.
+				 * No explicit classification of attacks
+				 */
+			},
+			Database { /* Section 4.4 */
+				/* Threats described in Section 4.4.1.
+				 * No explicit classification of attacks
+				 */
+			},
+			Infotainment and telematics { /* not covered in Section 4 but included in Table 9 for V2X */
+				/* introduced before as in-vehicle security threats (with different literature sources)
+			 	*/
+				Control override attack,
+				Injection attack
+			},
+			Clustering { 
+				/* Threats described in Section 4.5.1.
+				 * No explicit classification of attacks
+				 */
+			}
+		}
+	}
+},
+
+Attackers { 
+	/* No classification of attackers */
+},
+
+Mitigations {
+	V2X communications { /* Figure 5 */
+		Vehicular gateway firewalls,
+		Authentication,
+		Intrusion detection system,
+		Message authentication code - MAC,
+		Source Authentication Protocol - SAP,
+		Restricted access to hardware
+	},
+	Machine learning { /* Section 5.1, distinguished in Table 10, also categorized by "Learning method" and "ML models" in Figure 10 */
+		Network security {
+			Intrusion detection,
+			Malware classification,
+			Attack simulation
+		},
+		VANET situational awareness {
+			Channel estimation,
+			Topology estimation
+		},
+		Vehicle intelligence {
+			Visual perception,
+			Trajectory estimation
+		},
+		Others {
+			Resource allocation
+		}
+	},
+	Blockchain { /* Section 5.2 for "secure communication in VANETS" */
+		/* no explicit classification of mitigations */
+	}
+}

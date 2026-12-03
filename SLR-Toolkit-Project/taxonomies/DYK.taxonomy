@@ -1,0 +1,84 @@
+/* BibTeX key: Dak2012
+ * ID:         S301
+ * Authors:    Ahmad Yusri Dak, Saadiah Yahya, Murizah Kassim
+ * Title:      A Literature Survey on Security Challenges in VANETs
+ * URL:        https://doi.org/10.7763/ijcte.2012.v4.627
+ */
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Authentication,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	VANET {
+		Sybil Attacks,
+		Node Impersonation,
+		Sending False Information,
+		ID Disclosure,
+		DoS and DDos Attack
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Availability {
+		Group Signature
+	},
+	Authenticity {
+		Threshold value and CA,
+		Outlier detection algorithm,
+		CA and PKC,
+		PKC,
+		CA w Symmetric crypto,
+		CA w digital signature,
+		digital signature - secret signing key,
+		digital certificates
+	},
+	Confidentiality and Privacy {
+		Pseudonyms,
+		Session keys,
+		Session keys with pairwise and group keys,
+		Group signature - private key,
+		Group public key,
+		Timestamp		
+	},
+	Integrity {
+		Digital signature with password
+	},
+	Non-repudiation {
+		Digital Signature with sequence number,
+		ID based signature
+	},
+	Secure Routing Protocol {
+		Availability {
+			Interruption {
+				Group Signature
+			}
+		},
+		Authenticity {
+			Fabrication {
+				Certificate Authority
+			}
+		},
+		Integrity {
+			Modification {
+				Digital Signature with password
+			}
+		},
+		Confidentiality {
+			Interception {
+				Encryption and decryption
+			}
+		},
+		Non-repudiation {
+			Sequence Number,
+			Digital Signature
+		}
+	}
+}

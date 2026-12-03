@@ -1,0 +1,205 @@
+/* BibTeX key: Arif2019
+ * ID:         S64
+ * Authors:    Muhammad Arif, Guojun Wang, Md. Zakirul Alam Bhuiyan, Tian Wang, Jianer Chen
+ * Title:      A survey on security attacks in VANETs: Communication, applications and challenges
+ * URL:        https://doi.org/10.1016/j.vehcom.2019.100179
+ */
+   
+Protection Goals { /* multiple different taxonomies presented, interrelations unclear */
+
+	Data Driven Intelligent Transportation System { /* Section 2.1.1 */
+		User query privacy,
+		User trajectory privacy,
+		User personal information privacy
+	},
+
+	Privacy { /* Fig. 30, Section 5.1 */
+		Goals {
+			Reliability, /* refers to 'Authentication' */ 
+			Location Privacy, /* refers to 'Location Privavcy' */ 
+			Non Repudiation /* refers to 'Non Repudiation' */ 
+		},
+		Achieved { /* sic! */
+			Authentication, /* refers to 'Integrity' */  
+			Unlinkability, /* refers to 'Anonymity' */ 
+			Traceability /* refers to 'Revocation' */ 
+		},
+		Ensures {
+			Integrity,
+			Anonymity,
+			Revocation
+		}
+	},
+	
+	Security division { /* Table 4, meaning unclear */
+		Confidentiality,
+		Integrity and Data Trust,
+		Authentication and Identification,
+		Nonrepudiation and Accountability,
+		Availability
+	}
+
+},
+
+Attacks { /* multiple different, partially overlapping taxonomies presented in Figure 13, Section 4, and Section 6_2 */
+	
+	Figure 13 { /* distinguished by 'VANET Assets' */
+		Vehicular system {
+			Social engineering attack, /* not included in Section 4 */
+			Malware integration to vehicle remotely, /* not included in Section 4 */
+			Jamming attack at vehicle level, /* -> Section 4.14 related to 'Jamming' in general */
+			Sensor impersonation attack, /* -> Section 4.11, related to 'Impersonation' in general */
+			Bogus information attack, /* -> Section 4.5 */
+			Illegal remote firmware attack, /* not included in Section 4 */
+			Physical damage to vehicle, /* not included in Section 4 */
+			User private credential revelation /* not included in Section 4 */
+		},
+		Information {
+			Eavesdropping of sensitive information, /* -> Section 4.9, related to 'Passive eavesdropping' */
+			Jamming attacks, /* -> Section 4.14 */
+			Impersonation attack, /* -> Section 4.11 */
+			Man in the middle attack, /* -> Section 4.10 */
+			Spoofing attack, /* -> Section 4.7, related to GPS spoofing */
+			Message tempering attack, /* -> Section 4.12, sic! */
+			Fake information attack, /* not included in Section 4 */
+			False position attack /* -> Section 4.6, referred to as 'False position information' */
+		},
+		Infrastructure { /* grouping of attacks below is unclear */
+			Back end or Network attacks, /* not included in Section 4 */
+			
+			DoS or DDoS attack, /* Section 4.3 */
+			
+			Sybil attack, /* -> Section 4.2 */
+			
+			Worm hole attack, /* -> Section 4.13 */
+			
+			Eavesdropping at back end channel, /* -> Section 4.9, related to 'Passive eavesdropping' */
+			Bogus information addition between RSU and central entity, /* -> Section 4.5, related on 'Bogus information' in general  */
+			Man in the middle attack at back end channel, /* -> Section 4.10 */
+			GPS tracking attack /* -> Section 4.7, referred to as 'GPS spoofing' */
+		}
+	},
+	
+	
+	Section 4 { /* partially summarized in Figure 2 */
+		Location-based quasi-identifiers, /* Section 4.1, not classified in Fig. 13 */
+		Sybil attack { /* Section 4.2 */
+				Communication {
+					Direct, Indirect
+				},
+				Identity {
+					Fabricated, Stolen
+				},
+				Participation {
+					Simultaneous, Non simultaneous
+				}
+			},	
+		Denial of the service attack { /* Section 4.3, distinguished by level */
+			Basic level, Base level, Extended level jamming the channel
+		},
+			Denial of Distributed Services, /* Section 4.3.4, sic! */
+		Inferring work and home locations, /* Section 4.4, not classified in Fig. 13 */
+		Bogus information attack, /* Section 4.5, referred to as 'Bogus information attack' in Fig. 13 */
+		False position information, /* Section 4.6, referred to as 'False position attack' in Fig. 13 */
+		GPS spoofing, /* Section 4.7, generalized as 'Spoofing attack' in Fig. 13 */
+		Replay attack, /* Section 4.8,  */
+		Passive eavesdropping attack, /* Section 4.9, distinguished between 'Eavesdropping of sensitive information' and 'Eavesdropping at back end channel' in Fig. 13 */
+		Man-in-the-middle attack, /* Section 4.10 */
+		Impersonation attack, /* Section 4.11 */
+		Massage tempering, /* Section 4.12, sic!  */
+		Wormhole attack, /* Section 4.13 */
+		Jamming attack, /* Section 4.14 */
+		Hidden vehicle attack, /* Section 4.15, not classified in Fig. 13 */
+		Black hole attack, /* Section 4.16, not classified in Fig. 13 */
+		Timing attack /* Section 4.17, not classified in Fig. 13 */
+	},
+
+	Table 4 {
+		Eavesdropping,
+		Information gathering,
+		Traffic analysis,
+		Message suppression, 
+		Message alteration,
+		Message fabrication,
+		Masquerade,
+		Replay,
+		GPS spoofing,
+		Position faking,
+		Tunneling attack,
+		Key-certificate replication,
+		Message tempering,
+		Loss of event traceability,
+		Worm hole attack,
+		Denial of service,
+		Jamming,
+		Broadcast tempering,
+		Malware,
+		Spamming,
+		Black hole attack
+	},
+
+	Table 5 {
+		Location Tracking,
+		DoS,
+		DDoS,
+		Sybil,
+		Malware and spam,
+		Tunneling,
+		Black hole,
+		Grey hole, 
+		MiM, 
+		Brute force,
+		Spoofing and forgery, 
+		Cheating with position information - GPS spoofing, 
+		Message suppression or fabrication or alteration, 
+		Replay, 
+		Masquerade, 
+		Injection of erroneous messages - bogus info, 
+		Tampering hardware, 
+		Routing, 
+		wormhole and Grey hole, 
+		Timing, 
+		Illusion attack, 
+		Jamming, 
+		Session hijacking, 
+		Unauthorized access, 
+		Repudiation, 
+		Spoofing, 
+		impersonation or masquerade
+	},
+	
+	Section 6_2 { /* Cloud computing */
+		Denial of Service, /* Section 6.2.1 -> Section 4.3 */
+		Identity Spoofing, /* Section 6.2.2 -> Section 4.7 related to 'Spoofing' in general */
+		Rejection,
+		Cyber-Attack,
+		Disclosure of Information, /* Section 6.2.6 */
+		Sybil Attack /* Section 6.2.5 -> Section 4.2 and Fig. 13 */
+		
+		/* running text introduces 'Tampering' and 'Fault' as additional types */
+	}
+},
+
+Attackers { /* Table 2 */
+	Roadside attacker,
+	Vehicle driver,
+	Infrastructure based attacker 
+},
+
+Mitigations { /* Table 4 */
+	Encryption of data and the corresponding positioning and vehicle identification,
+	Variable MC and IP addresses,
+	Group key management,
+	Zero knowledge techniques,
+	Digital certification and zero knowledge,
+	Trusted hardware,
+	Central validation authority,
+	time stamping mechanism,
+	Bit commitment and signature with positioning system,
+	digital signature of software and sensors,
+	Trusted hardwares by the authorized parties,
+	Bit commitment and signature,
+	Frequency hoping techniques,
+	Authentication and non repudiation,
+	digital signature of software and sensors
+}

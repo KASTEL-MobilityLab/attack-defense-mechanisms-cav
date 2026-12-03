@@ -1,0 +1,31 @@
+/* BibTeX key: Kaur2016a
+ * ID:         S102
+ * Authors:    Navjot Kaur, Sandeep Kad
+ * Title:      A Review on Security Related Aspects in Vehicular Adhoc Networks
+ * URL:        https://doi.org/10.1016/j.procs.2016.02.079
+ */
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Privacy,
+	Data Verification
+},
+
+Attacks {
+	/* No attacks classified */
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations { /* referred to as "Techniques for securing VANETs" in Section 1.4 */
+	Hardware Security,
+	Authentication,
+	Detection and Correction of Malicious Data,
+	Public Key Infrastructure,
+	Group Signatures,
+	Certificate Revocation
+}

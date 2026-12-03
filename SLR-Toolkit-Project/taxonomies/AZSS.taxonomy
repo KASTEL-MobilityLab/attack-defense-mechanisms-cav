@@ -1,0 +1,48 @@
+/* BibTeX key: Al-Ani2018
+ * ID:         S77
+ * Authors:    Ruqayah Al-Ani, Bo Zhou, Qi Shi, Ali M. Sagheer
+ * Title:      A Survey on Secure Safety Applications in VANET
+ * URL:        https://doi.org/10.1109/HPCC/SmartCity/DSS.2018.00245
+ */
+   
+Protection Goals {
+	Security Requirements { /* Section II.B */
+		Sender validity,
+		Message integrity,
+		Non-repudiation
+	},
+	Privacy Requirements { /* Section II.C */
+		Minimum disclosure,
+		Conditional anonymity,
+		Unlinkability,
+		Distributed resolution authority,
+		Perfect forward privacy
+	}
+},
+
+Attacks {
+	/* no classification of attacks */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section III */
+	Pseudonym schemes {
+		Public key Based cryptography - PBC,
+		Identity based cryptography - IBC,
+		Group based cryptography - GBC,
+		Symmetric based cryptography - SBC - schemes
+	},
+	Privacy Preserving Strategies {
+		/* "some strategies" discussed in Section III.B, but no further classification */
+	},
+	Enhancing Scalability in Safety applications {
+		/* applicable to PBC scheme mentioned above */
+		Probabilistic verification schemes,
+		Hybrid verification schemes,
+		Prediction Based schemes,
+		Trusted authentication Schemes
+	}	
+}

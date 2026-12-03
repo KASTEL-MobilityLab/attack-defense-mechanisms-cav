@@ -1,0 +1,64 @@
+/* BibTeX key: Ju2022
+ * ID:         S122
+ * Authors:    Zhiyang Ju, Hui Zhang, Xiang Li, Xiaoguang Chen, Jinpeng Han, Manzhi Yang
+ * Title:      A Survey on Attack Detection and Resilience for Connected and Automated Vehicles: From Vehicle Dynamics and Control Perspective
+ * URL:        https://doi.org/10.1109/TIV.2022.3186897
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Tables I-V include attacks, however they are partly specific attacks (e.g., replay against  
+	 * different physical variables) rather than classes of attack mechanisms as such.
+	 */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Classes extracted from Sections III-V while Tables I-V mainly include specific approaches */
+
+	Intra-vehicle network attack detection and resilience { /* Section III */
+		Intra-Vehicle Network Attack Detection,
+		Resilience Strategies Against Intra-Vehicle Network Attacks {
+			Resilient Control Methods,
+			Attack Recovery Methods
+		}
+	},
+	Sensor attack detection and resilience { /* Section IV */
+		Sensor Attack Detection {
+			Canonical Filter-Based Methods,
+			Improved Filter-Based Methods,
+			Observer-Based Methods
+		},
+		Resilience Strategies Against Sensor Attacks {
+			Detection-Based Estimation,
+			Secure Estimation,
+			Resilient Estimation
+		}
+	},
+	Inter-vehicle network attack detection and resilience { /* Section V */
+		Inter-Vehicle Network Attack Detection {
+			Observer-Based Attack Detection and Estimation,
+			Filter-Based Attack Detection,
+			Secure Estimation Based Attack Detection
+		},
+		Resilience Strategies Against Inter-Vehicle Network Attacks {
+			Attack-Tolerant Methods,
+			Attack-Compensation Methods,
+			Proactive Resilience Methods,
+			Empirical Methods
+		},
+		Security of CAVs Containing Malicious Vehicles {
+			Dynamic watermarking methods,
+			Game Theoretic Methods,
+			Partial differential equation Based Methods,
+			System Identification Based Methods
+		}
+
+	} 
+}

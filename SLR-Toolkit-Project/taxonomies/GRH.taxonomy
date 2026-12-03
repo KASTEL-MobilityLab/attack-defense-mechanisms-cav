@@ -1,0 +1,86 @@
+/* BibTeX key: Goumiri2022
+ * ID:         S304
+ * Authors:    Sihem Goumiri, Mohamed Amine Riahla, M'hamed Hamadouche
+ * Title:      Security Issues in Self-organized Ad-Hoc Networks (MANET, VANET, and FANET): A Survey
+ * URL:        https://doi.org/10.1007/978-3-030-96311-8_29
+ */
+
+Protection Goals { /* mapped to attack types and attacker characteristics in Table 2 */
+	Availability,
+	Authentication,
+	Data integrity,
+	Service integrity,
+	Data trust,
+	Confidentiality,
+	Non-repudiation
+},
+
+/* Note: Attacks on VANETs are a special case of Attacks on Ad-Hoc-Networks and could also be modelled hierarchically below the latter.
+ * The survey however does not link these and lists them separately.
+ */
+Attacks {
+	Attacks on Ad-Hoc-Networks { /* Section 4 */
+		Sniffing Attacks,
+		Modification Attacks,
+		Fabrication Attacks,
+		Selfish Behavior Attacks,
+		Routing Attacks
+	},
+
+	Attacks on MANETs { /* Table 2*/
+		Eavesdropping,
+		Jamming attack,
+		Collision attack,
+		Wormhole,
+		Blackhole,
+		Greyhole,
+		Routing,
+		Sybil,
+		IP spoofing,
+		State pollution,
+		SYN Flooding
+	},
+
+	Attacks on VANETs { /* Table 3 */
+		Denial of Service {
+			DoS,
+			Distributed DoS
+		},
+		Blackhole,
+		GPS Spoofing,
+		Sybil attack,
+		Illusion Attack,
+		Greedy drivers,
+		Timing,
+		Wormhole
+	},
+
+	Attacks on FANETs { /* Table 4 */
+		Denial of service,
+		GPS jamming,
+		Worm hole,
+		Sinkhole,
+		Power-consuming,
+		Man in the middle,
+		Routing loop,
+		Malware Software
+	}
+},
+
+Attackers { /* mapped to attack types and protection goals in Table 2,3,4, no explicit distinction of complementary characteristics */
+	Passive,
+	Outsider,
+	Insider,
+	Independent,
+	Active,
+	Local,
+	Malicious,
+	Rational,
+	Extended,
+	External,
+	Colluding	
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

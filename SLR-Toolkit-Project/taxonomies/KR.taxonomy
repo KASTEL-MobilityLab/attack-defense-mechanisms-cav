@@ -1,0 +1,165 @@
+/* BibTeX key: Krishna2022
+ * ID:         S43
+ * Authors:    K Vamshi Krishna, K Ganesh Reddy
+ * Title:      VANET Vulnerabilities Classification and Countermeasures: A Review
+ * URL:        https://doi.org/10.52547/mjee.16.3.63
+ */
+   
+Protection Goals {
+	Authenticity,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Non-Repudiation
+},
+
+Attacks {
+	General { /*Table 1*/
+		Application Layer {
+			Sybilattack,
+	  		Denial of Service Attack,
+			Bogus Information Attack,
+			Illusion Attack,
+			Replay Attack,
+			Broadcast Tampering,
+			Remote Firmware,
+			Cryptographic Replication,
+			Masquerading,
+			Modification Attack,
+			ON-OFF Attack,
+			Control Override Attack,
+			Remote Access,
+			Malware Attack,
+			Repudiation Attack,
+			Impersonation Attack,
+			Distributed Denial of Service Attack,
+			Free Riding Attack,
+			Huge Volumetric Attacks,
+			Hit and Run Attacks,
+			Bots Injection Attacks,
+			Spoofing User OBUs,
+			Botnet Zombies Attack,
+			Multi Combos Attacks 
+		},
+		Transport Layer {
+			Sybilattack,
+		    Denial of Service Attack,
+		    Tampering Attack,
+		    Replay Attack,
+		    Masquerading,
+		    Poisoning Attack,
+	   		Injection Attack,
+			Tunneling Attack,
+			Distributed Denial of Service Attack,
+			Dual SYN flood,
+			Hit and Run Attacks
+		},
+		Network Layer {
+			Sybilattack,
+			Denial of Service Attack,
+			Black hole Attack,
+			Wormhole Attack,
+			Tampering Attack,
+			Replay Attack,
+			Greedy Drivers,
+			Poisoning Attack,
+			Ransomware Attack,
+			Zombies Attack,
+			Grey hole Attack,
+			Sink hole Attack,
+			Rushing Attack,
+			Timing Attack,
+			Fabrication Attack,
+			Traffic Analysis,
+			Social Attack,
+			Distributed Denial of Service Attack,
+			Spamming Attack,
+			Traffic Monitoring,
+			Dual SYN flood,
+			Hit and Run Attacks,
+			Multi Combos Attacks 
+		},
+		Data Link Layer {
+			Sybilattack,
+			Denial of Service Attack,
+			Illusion Attack,
+			Replay Attack,
+			Impersonation Attack,
+			Fabrication Attack,
+			Distributed Denial of Service Attack,
+			Hit and Run Attacks
+		},
+		Physical Layer {
+			Denial of Service Attack,
+			Tampering Attack,
+			GPS Spoofing,
+			Passive Eavesdropping Attack,
+			Fabrication Attack,
+			Distributed Denial of Service Attack,
+			Hit and Run Attacks
+		}
+	},
+	Real-time attacks on Manufacturing hubs { /*Table 2 */
+		Malware Attack,
+		Social Attack,
+		Sensor impersonation,
+		Remote Firmware,
+		Man-in middle attack,
+		Jamming Attack,
+		Eavesdropping,
+		Spoofing Attack,
+		Privacy Attack
+	}
+},
+
+Attackers {
+	Identity {/* Distinguishing feature is not explicitly named in the paper */
+		Inside the Network, 
+		Outside the Network
+	},
+	Method {/* Distinguishing feature is not explicitly named in the paper */
+		Active,
+		Passive
+	}, 
+	Intention { /* Distinguishing feature is not explicitly named in the paper */
+		Malicious,
+		Rational
+	}
+	
+},
+
+Mitigations {
+	Prevention Schemes{
+		Authentication Schemes {
+			Cryptography {
+				ID based cryptography,
+				Symmetric cryptography,
+				Asymmetric cryptography
+			},
+			Signature {
+				Group Signature,
+				Single user Signature
+			},
+			Verification {
+				Cooperative Verification,
+				Batch Verification
+			}
+		}
+	}, Detection Techniques, /*concrete works were discussed*/
+	Artificial Intelligence Approaches {
+		Basic Machine Learning {
+				Reinforcement Learning, 
+				Supervised Learning,
+				Unsupervised Learning,
+				Semi-supervised Learning
+		},
+		Deep Learning {
+				Auto-Encoders,
+				Restricted Boltzmann Machines,
+				Deep Belief Networks,
+				Generative Adversarial Network,
+				Ensemble of DL Networks,
+				Deep Reinforcement Learning
+		}
+	}
+}

@@ -1,0 +1,36 @@
+/* BibTeX key: Abuarqoub2022
+ * ID:         S79
+ * Authors:    Abdelrahman Abuarqoub, Ahmad AlZu'bi, Mohammad Hammoudeh, Arslan Ahmad, Bassam Al-Shargabi
+ * Title:      A Survey on Vehicular Ad hoc Networks Security Attacks and Countermeasures
+ * URL:        https://doi.org/10.1145/3584202.3584309
+ */
+   
+Protection Goals { /* Section 1 */
+	Confidentiality, /* examples: man-in-the-middle attacks, eavesdropping, home attack, social attack */
+	Integrity, /* examples: nonrepudiation, replay attack, masquerade attack, sybil attack */
+	Availability /* examples: black hole, denial of service, spam attacks */
+},
+
+Attacks { /* Section 3 and Figure 2 */
+	Botnets Attacks {
+		DDOS
+	},
+	Fabrication Attacks {
+		Sybil,
+		Node Impersonation
+	},
+	Routing Attacks {
+		Black Hole,
+		Grey Hole,
+		Worm Hole
+	}
+	
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	/* mitigations discussed in Section 3 for different attacks, but no classification */
+}

@@ -1,0 +1,47 @@
+/* BibTeX key: Hamdi2021b
+ * ID:         S211
+ * Authors:    Mustafa Maad Hamdi, Yuser Anas Yussen, Ahmed Shamil Mustafa
+ * Title:      Integrity and Authentications for service security in vehicular ad hoc networks (VANETs): A Review
+ * URL:        https://doi.org/10.1109/HORA52670.2021.9461327
+ */
+ 
+Protection Goals {
+	Availability,
+	Authenticity,
+	Confidentiality,
+	Integrity,
+	Non-Repudiation
+},
+
+
+
+Attacks {
+	/* This paper gives attacks on Authenticity and Integrity */
+	Authentication {
+		Masquerading,
+		Replay Attack,
+		GPS Spoofing,
+		Tunneling,
+		Position Faking,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration,
+		Key or Certificate Replication
+	},
+	Integrity {
+		Message Alteration Attack,
+		Message Fabrication Attack,
+		Incorrect Data Injecting Attack,
+		Masquerading Attack,
+		Replay Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	}
+},
+
+Attackers {
+	/* No attackers are specified */
+},
+
+Mitigations {
+	/* Specific mitigations are given, but they are not classified */
+}

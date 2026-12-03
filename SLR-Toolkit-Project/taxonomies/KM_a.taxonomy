@@ -1,0 +1,45 @@
+/* BibTeX key: Kaibalina2018
+ * ID:         S292
+ * Authors:    Nazira Kaibalina, A.E. Mona Rizvi
+ * Title:      Security and Privacy in VANETs
+ * URL:        https://doi.org/10.1109/ICAICT.2018.8747100
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Passive Attacks,
+	Active Attacks {
+		MAC Layer {
+			Jamming
+		},
+		Network Layer {
+			Impersonate,
+			Sybil,
+			Routing attack,
+			Wormhole,
+			Gray hole
+		},
+		Transport Layer {
+			Session Hijacking
+		},
+		Multi Layer {
+			Denial of Service,
+			Jamming,
+			SYN Flooding,
+			DDOS Attack
+		},
+		Application Layer {
+			Repudiation
+		}
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

@@ -1,0 +1,39 @@
+/* BibTeX key: Kaur2023
+ * ID:         S154
+ * Authors:    Manmeet Kaur, Farnaz Farid
+ * Title:      A Taxonomy of Secure Data Transmission Techniques: Preventing Sybil Attacks in Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1007/978-3-031-33743-7_24
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Blackhole Sybil,
+	Distributed Sybil,
+	Greyhole Sybil,
+	Timing attack,
+	Sinkhole,
+	DoS Sybil	 
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Authorization Technique {
+		Encryption,
+		Cryptographic,
+		Elliptic curve,
+		Digital Signature,
+		Password-based
+	},
+	/* Restricted to sybil attacks */
+	Attack detection {
+		Cooperative technique, 
+		Machine learning, 
+		Drone collision avoidance techniques	
+	}
+}

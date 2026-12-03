@@ -1,0 +1,56 @@
+/* BibTeX key: Saulaiman2021
+ * ID:         S185
+ * Authors:    Mera Nizam-Edden Saulaiman, Miklos Kozlovszky, Akos Csilling
+ * Title:      A Survey on Vulnerabilities and Classification of Cyber-Attacks on 5G-V2X
+ * URL:        https://doi.org/10.1109/CINTI53070.2021.9668440
+ */
+  
+/* Cyber-Attacks on 5G-V2X */
+Protection Goals {
+	/* Security Requirements VI. A. */
+	Confidentiality,
+	Authenticity,
+	Integrity,
+	Availability,
+	Non-repudiation,
+	
+	/* From TABLE I */
+	Authentication,
+	Privacy,
+	Integrity,
+	Availability,
+	Non-Repudiation,
+	Confidentiality
+},
+
+Attacks {
+	/* Attacks on infrastructure (Present in TABLE I but not in list of attack classification) */
+	Eavesdropping,
+	Messages forgery,
+	Jamming,
+	Impersonation,
+	Replay attacks,
+	MITM attacks,
+	Black Hole,
+	Sybil attacks,
+	Location spoofing,
+	DOS attacks,
+	Session Hijacking attacks,
+	Unauthorized slice access,
+	Malware attacks,
+	Packet analysis attack,
+	Movement tracking attacks,
+	Identity revealing Attacks,
+	Packet Tracing Attacks
+},
+
+Attackers {
+	Attacks based on behavioral patterns {
+		Selfish attacks,
+		Malicious attacks
+	}
+},
+
+Mitigations {
+	/* No mitigations specified */
+}

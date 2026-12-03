@@ -1,0 +1,157 @@
+/* BibTeX key: Ahmad2016
+ * ID:         S98
+ * Authors:    Farhan Ahmad, Asma Adnane, Virginia N. L. Franqueira
+ * Title:      A Systematic Approach for Cyber Security in Vehicular Networks
+ * URL:        https://doi.org/10.4236/jcc.2016.416004
+ */
+ 
+ /* The paper also classifies assets, vulnerabilities, threats, and factors for carrying out an attack 
+  * The taxonomy of assets below is reused to classify attacks, vulnerabilities, and threats.
+  */
+
+Assets {
+	Infrastructure {
+		Central Entity,
+		Roadside Unit,
+		Third Party
+	},
+	Information {
+		Exchanged Messages /* introduced as "Exchanged data" in Section 2.1  */
+	},
+	Vehicular System {
+		Vehicle,
+		Communication Network, /* introduced as "Network communication protocols" in Section 2.1  */
+		Vehicular User /* introduced as "VANET user" in Section 2.1  */
+	}
+},
+
+
+Protection Goals { /* classified implicitly in Table 2 as "Violated Security Requirement" */
+	Availability,
+	Authentication,
+	Integrity,
+	Privacy,
+	Confidentiality
+	
+	/* Threats to Information are distinguished by protection goals in Section 4.2. including "Non-Repudiation" in addition. */
+},
+
+Attacks { /* inconsistent notation taken over from paper */
+	Vehicular System {
+		Social Engineering Attack, /* refered to as "Social Ethical Attacks" in Section 5.4.1 */
+		Malware Integration to vehicles remotely,
+		Jamming attacks at vehicle level,
+		Sensor impersonation attacks,
+		Bogus information attack,
+		Illegal remote firmware updates, /* not mentioned in Section 5.4.1 */
+		Physical damage to vehicles, /* refered to as "Physical Damage to Vehicular Components" in Section 5.4.1 */
+		User private credential revelation /* not mentioned in Section 5.4.1, also classified as threat below */
+		
+		/* Section 5.4.1 also mentions two other types of attacks:
+		 * 
+		 * Cheating Sensor Information Attack,
+		 * Network Monitoring Attack
+		 * 
+		 * There is no obvious relation to the two types not mentioned in Section 5.4.1.
+		 * */
+	},
+	Information {
+		Eavesdropping of sensitive information,
+		Jamming attacks,
+		Impersonation Attacks,
+		Man-in-the-middle attacks,
+		Spoofing attacks
+	},
+	Infrastructure {
+		Back-end Network attacks { /* referred to as "Network Attacks" in Section 5.4.3 (including MITM in addition) */
+			DoS Attacks,
+			Sybil Attacks,
+			Worm hole Attacks
+		},
+		Eavesdropping at back-end channel,  /* refered to as "Message Alteration at Back-end Channel" in Section 5.4.3 */
+		Bogus information addition between RSU and central entity, /* described implicitly in Section 5.4.3 */
+		MITM attacks at back-end channel /* included under "Network Attacks" in Section 5.4.3 */
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	/* Solutions given in Table 2, but no explicit classification */
+},
+
+
+Vulnerabilities {
+	Vehicular System {
+		Vulnerable wireless communication,
+		Software flaws - eg buffer overflow,
+		Insecure algorithms for message exchange,
+		Physical access to vehicle,
+		Non-availability of wireless channel during message transfer
+	},
+	Information {
+		No or weak integrity checks,
+		No or weak encryption protocols,
+		Non-availability of messages,
+		Non reliability of messages,
+		Using expired or revoked keys
+	},
+	Infrastructure {
+		Hardware malfunctions,
+		No or weak encryption between RSU and Central Entity,
+		Software and operating system vulnerabilities
+	}
+	
+},
+
+Threats {
+	Vehicular System { /* Section 4.1 also includes a distinction between Vehicle, User Privacy, and Communication Network, which was not mapped to the taxonomy of threats below */
+		Message transmission with no or weak encryption,
+		Unauthorised routing table manipulation,
+		Illegal software updates in vehicle,
+		Sensors malfunctions in vehicle,
+		Natural disasters,
+		Users lack of education and awareness of security,
+		Exposing sensitive information,
+		User private credential revelation,
+		Denial of Service making users messages unavailable,
+		Message intercepted by malicious vehicles	
+	},
+	Information {
+		Threats to information availability {
+			Hardware damage - eg sudden fire in OBU
+		},
+		Threat to information confidentiality {
+			Illegal monitoring of private communication
+		},
+		Threat to information Authenticity { /* inconsistent notation taken over from paper */
+			Non verification of encrypted messages
+		},
+		Threat to information integrity {
+			Message modification and tempering
+		},
+		Information Non-Repudiation {
+			Message denial
+		}
+		
+	},
+	Infrastructure { /* Section 4.1 also includes a distinction between Road Side Unit and Central Entity, which was not mapped to the taxonomy of threats below. */
+		Privacy leakage of user on back-end channel,
+		Rouge RSU,
+		Message alterations via RSU and central identity,
+		Malicious data forwarding,
+		Malware introduction at RSU and central entity,
+		Hardware damage due to natural disasters,
+		Denial of service due to unavailability of server
+	}
+},
+
+Factors { /* ... for Carrying Out an Attack in VANET */
+	Attacker Motivation,
+	Target of Attack,
+	Budget for an Attack,
+	Time for an Attack,
+	Personal Reputation
+}

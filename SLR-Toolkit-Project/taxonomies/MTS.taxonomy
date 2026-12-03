@@ -1,0 +1,159 @@
+/* BibTeX key: Mudhivarthi2023
+ * ID:         S310
+ * Authors:    Bhavesh Raju Mudhivarthi, Prabhat Thakur, Ghanshyam Singh
+ * Title:      Aspects of Cyber Security in Autonomous and Connected Vehicles
+ * URL:        https://doi.org/10.3390/app13053014
+ */
+Protection Goals {
+	/* No Protection Goals were classified */
+},
+
+Attacks {
+	Autonomous and connected vehicle {
+		Safety systems {
+			Active systems {
+				FMCW radar {
+					Spoofing of radar					
+				},
+				Wheel speed sensor of ABS {
+					Disruptive attack and spoofing attack
+				},
+				TPMS {
+					Eavesdropping attack
+				},
+				GPS {
+					Location spoofing
+				},
+				Lidar {
+					Replay attack,
+					relay attack,
+					binding attack,
+					DoS attack
+				},
+				Ultrasonic sensor {
+					Blind spot exploitation attacks,
+					sensor interference attacks
+				},
+				Camera {
+					Blinding attack,
+					Phantom attack
+				}
+			}
+		},
+		Connectivity {
+			V2X {
+				Communication Channel {
+					DoS attack,
+					Sybil attack,
+					Impersonation attack
+				},
+				Network or transport layer {
+					Replay attack,
+					data falsification attack,
+					eavesdropping attacks
+				},
+				Routing protocols {
+					Black hole attack,
+					grey hole attack,
+					wormhole attack
+				}
+			},
+			Smart features {
+				Key less entry system {
+					Password attack,
+					keyless entry attacks,
+					key fob attacks
+				}
+			},
+			In-vehicle {
+				CAN bus {
+					Frame sniffing attack,
+					frame falsifying attack
+				},
+				Ethernet {
+					CAM attack
+				},
+				LIN bus {
+					False frame attack
+				},
+				FlexRay {
+					Full and target DoS attack
+				}
+			}
+		},
+		Diagnostics {
+			OBD port {
+				In-vehicle buses {
+					In-vehicle access attack
+				},
+				CAN bus {
+					frame sniffing,
+					frame injection
+				}
+			},
+			FOTA {
+				Firmware {
+					Control override attacks,
+					Spoofing attack
+				}
+			}
+		}
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Safety systems {
+			Active systems {
+				Filter method,
+				STCR,
+				PyCRA,
+				anonymity encryption,
+				signal encryption,
+				side channel approach,
+				increasing objects,
+				camera integration,
+				inferred light filters,
+				photochromic lenses
+			}
+	},
+	Connectivity {
+		V2X {
+			TWOFLIP,
+			SAKMP,
+			GSIS,
+			novel IDS,
+			TACKs,
+			AECFV,
+			PACP,
+			domain aware IDS,
+			ECDSA,
+			PPGCV,
+			TARI		
+		},
+		Smart features {
+			Multifactor authentication,
+			cryptography
+		},
+		In-Vehicle {
+			AES encryption,
+			domain aware IDS,
+			CNN IDS,
+			secure ECU, 
+			gateway firewall
+		}
+	},
+	Diagnostics {
+		OBD port {
+			RBAC,
+			balanced approach
+		},
+		FOTA {
+			secure protocol,
+			ECU self-verification
+		}
+	}
+}

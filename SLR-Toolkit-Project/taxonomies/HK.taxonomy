@@ -1,0 +1,28 @@
+/* BibTeX key: Harvey2020
+ * ID:         S128
+ * Authors:    Julie L. Harvey, Sathish A. P. Kumar
+ * Title:      A Survey of Intelligent Transportation Systems Security: Challenges and Solutions
+ * URL:        https://doi.org/10.1109/BigDataSecurity-HPSC-IDS49724.2020.00055
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	DDoS Attacks,
+	Revenge and terrorism,
+	System gaming and theft,
+	Physical Attacks,
+	Wireless Network Attacks,
+	Wired Network Attacks,
+	VANET attacks
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

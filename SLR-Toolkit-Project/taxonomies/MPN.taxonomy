@@ -1,0 +1,51 @@
+/* BibTeX key: Malik2017
+ * ID:         S210
+ * Authors:    Nisha Malik, Deepak Puthal, Priyadarsi Nanda
+ * Title:      An Overview of Security Challenges in Vehicular Ad-Hoc Networks
+ * URL:        https://doi.org/10.1109/ICIT.2017.14
+ */
+   
+Protection Goals {
+	/* Security Requirements */
+	Confidentiality and Access Control,
+	Integrity,
+	Availability,
+	Authentication,
+	Conditional Privacy preservation,
+	Non-Repudiation,
+	Trust
+},
+
+Attacks {
+	Application Layer Attacks {
+		Message Falsification or Tampering,
+		Repudiation,
+		Malware Attack,
+		Location Tracking,
+		GPS Spoofing Attack
+	},
+	
+	Network and Transport Layer {
+		Impersonation Attack,
+		Sybil Attack,
+		Black Hole Attack,
+		Grey Hole Attack,
+		Worm Hole Attack,
+		Replay Attack
+	},
+	
+	PHY and MAC Layer {
+		Denial of Service Attack,
+		Distributed Denial of Service Attack,
+		Spamming
+	}
+},
+
+Attackers {
+	Rapacious or impatient Drivers,
+	Malicious Attackers
+},
+
+Mitigations {
+	/* They give existing security solutions, but do not categorize them */
+}

@@ -1,0 +1,54 @@
+/* BibTeX key: Kim2021
+ * ID:         S219
+ * Authors:    Kyounggon Kim, Jun Seok Kim, Seonghoon Jeong, Jo-Hee Park, Huy Kang Kim
+ * Title:      Cybersecurity for autonomous vehicles: Review of attacks and defense
+ * URL:        https://doi.org/10.1016/j.cose.2020.102150
+ */
+ 
+   /* Taxonomies that were not entirely presented in the paper were not extracted */
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks { /* Table 1, Figure 3 */
+	automotive control system { /* Table 3 */
+		ECU attacks,
+		In-vehicle network attacks,
+		Automotive key related attacks
+	},
+	autonomous driving systems components { /* Table 5 */
+		Sensor attacks,
+		Mobile app attacks
+	},
+	vehicle-to-everything communications technologies { /* Table 6 */
+		VANET attacks,
+		Infotainment and bluetooth attacks
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations { /* Figure 6 */
+	security architecture for autonomous defense { /* Table 8 */
+		CAN-ECU security,
+		VANET security,
+		Security design-process-and framework 
+	},
+	intrusion detection system { /* Table 9 */
+		IDS for CAN,
+		IDS for VANET
+	},
+	Artificial Intelligence using Big Data { /* Table 10 */
+		ML and DL,
+			/* anomaly detection methods (Tomlinson et al.) given in the running text:
+				{ 
+					signature-based,
+					statistical-based, 
+					knowledge-based, 
+					modeling algorithms /* including clustering, support vector machines, neural networks, and the hidden Markov model.
+				}*/
+		Cloud and big data
+	}
+}

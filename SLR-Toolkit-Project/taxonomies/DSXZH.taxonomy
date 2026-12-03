@@ -1,0 +1,132 @@
+/* BibTeX key: Dong2023
+ * ID:         S44
+ * Authors:    Shi Dong, Huadong Su, Yuanjun Xia, Fei Zhu, Xinrong Hu, Bangchao Wang
+ * Title:      A Comprehensive Survey on Authentication and Attack Detection Schemes That Threaten It in Vehicular Ad-Hoc Networks
+ * URL:        https://doi.org/10.1109/TITS.2023.3297527
+ */
+   
+Protection Goals { /* Section III.B */
+	Node authenticity,
+	Message authenticity,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Non-repudiation
+	
+	/* Section V uses 'Revocation', 'Non-repudiation', and 'Unlink-Ability' as criteria for autentication schemes */
+},
+
+Attacks { /* Fig. 6 */
+	Authenticity {
+		Sybil,
+		Falsification,
+		Tunneling,
+		GPS spoofing,
+		Node impersonation,
+		Free riding,
+		Replay,
+		Malware,
+		Message tampering
+	},
+	Availability {
+		Denial of service { /* Section IV.C */
+			Attack resources {
+				Centralized DoS attack,
+				Distributed DoS attack
+			},
+			Attack means {
+				Resource-encroaching attack,
+				Channel-jamming attack
+			}
+		},
+		Jamming, 
+		Malware,
+		Broadcast tampering,
+		Black hole and Gray hole,
+		Greedy behavior,
+		Spamming
+	},
+	Integrity {
+		Replay,
+		Masquerading,
+		Message tampering,
+		Fabrication,
+		Malware
+	},
+	Confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		Malware,
+		ID disclosure
+	},
+	Non-repudiation {
+		Non-repudiation /* attack should be referred to as 'Repudiation' */
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* distint classifications of Attack Detection Schemes and Authentication Schemes */
+	
+	Detection Schemes { /* Section IV, classified per attack (but not all of them included in the taxonomy of attacks above) */
+		
+		Sybil Attack { /* Section IV.A */
+			Authentication-Based Detection Schemes,
+			Location Verification-Based Detection Schemes,
+			Trajectory Verification-Based Detection Schemes,
+			Resource Testing-Based Detection Schemes,
+			Neighbor List-Based Detection Schemes	
+		},
+		Position Falsification Attack { /* Section IV.B, included as 'Falsification' in the taxonomy of attacks */
+			/* mitigations discussed, but not explicitly classified */
+		},
+		DoS Attack { /* Section IV.C */
+			Attacked Packet Detection Algorithm - APDA,
+			Enhanced Attacked Packet Detection Algorithm - EAPDA,
+			Malicious and Irrelevant Packet Detection Algorithm - MIPDA,
+			Multiple Malicious Node Packet Detection Algorithm - MMNPDA,
+			Signature-Based Authentication Method - SAM,
+			Machine Learning-Based Anomaly Detection Method - MLADM,
+			Hack Detection With Big Data-Based Technology,
+			IP-Chock Filter-Based Detection Schemes
+		},
+		Replay Attack { /* Section IV.D */
+			/* mitigations discussed, but not explicitly classified */
+		},
+		Eavesdropping Attack { /* Section IV.E */
+			/* mitigations discussed, but not explicitly classified */
+		},
+		Repudiation Attack { /* Section IV.F */
+			/* mitigations discussed, but not explicitly classified */
+		},
+		Malicious Credential Issuance Attack { /* Section IV.G, not included in the taxonomy of attacks */
+			/* mitigations discussed, but not explicitly classified */
+		}
+		
+	},
+	
+	Authentication and Privacy-preserving Schemes { /* Section V and Fig. 12 */
+		Encryption-based Schemes {
+			Asymmetric Cryptography {
+				PKI certificate,
+				ECDSA
+			},
+			ID-based Cryptography,
+			Symmetric Cryptography {
+				MAC,
+				Hash Function,
+				TESLA
+			}
+		},
+		Digital Signature-based Schemes {
+			Single-user Signature,
+			Group Signature
+		},
+		Verification-based Schemes {
+			Cooperative Verification,
+			Batch Verification
+		}
+	}
+}

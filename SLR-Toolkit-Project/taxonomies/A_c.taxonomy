@@ -1,0 +1,61 @@
+/* BibTeX key: Asra2022
+ * ID:         S262
+ * Authors:    Sahabdeen Aysha Asra
+ * Title:      Security issues of Vehicular Ad Hoc Networks (VANET): A Systematic Review
+ * URL:        https://doi.org/10.38043/tiers.v3i1.3520
+ */
+   
+Protection Goals {
+	/* no protection goals classification */
+},
+
+Attacks {
+	Attacks on Physical Layer {
+		Eavesdropping Attack,
+		Denial of Service attack,
+		Distributed Denial of Service Attack,
+		Illusion Attack,
+		Message tampering attack,
+		Jamming Attack
+	},
+	
+	Other Attacks { /*did not consider routing attack as a class as it is not guaranteed to be complete */
+		GPS and Tunneling attack, /*position faking attack */
+		GPS Spoofing, /*position faking attack */
+		Replay Attack,
+		Black Hole Attack,/*routing attack */
+		Grey Hole Attack,/*routing attack */
+		Wormhole attack,/*routing attack */
+		Sink Hole Attack,
+		False position information,
+		Inferring work and home location,
+		Bogus Information attack,
+		Spamming Attack,
+		Passive Eavesdropping attack, /*a.k.a. traffic attacks or reptile attack*/
+		Timing attack,
+		Man in Middle attack,
+		Social attack,
+		Malware attack,
+		Masquerading attack,
+		Identity Disclosure attack,
+		Sybil attack,
+		Impersonation attack,
+		Message tampering,
+		Free-Riding Attack,
+		Hidden vehicle attack,
+		Node Impersonation attack, /* according to authors a.k.a. message tampering attack */
+		Illusion attack,
+		Snooping attack,
+		Brute force attack,
+		Prank attack,
+		Application attack on safety and non safety messages
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

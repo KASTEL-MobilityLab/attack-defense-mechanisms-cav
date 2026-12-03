@@ -1,0 +1,40 @@
+/* BibTeX key: Meryem2019
+ * ID:         S190
+ * Authors:    Sghiri Meryem, Tomader Mazri
+ * Title:      Security study and challenges of connected autonomous vehicles
+ * URL:        https://doi.org/10.1145/3368756.3368979
+ */
+   
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	Attacks with Taking Control {
+		In-Vehicle Spoofing,
+		Injection code,
+		Modification code,
+		Risk Attacks {
+			Jamming,
+			Attack Target, /* Target -> Sensor */
+			Reason for Attack, /* This and the next point do not really fit... */
+			Potential consequence,
+			Packet Fuzzing
+		},
+		Risk-Free Attacks {
+			External Signal spoofing
+		}
+	},
+	Passive Attacks {
+		Side-channel attack,
+		Packet Sniffing
+	}
+},
+
+Attackers {
+	/* No specific attackers given */
+},
+
+Mitigations {
+	/* No mitigations given */
+}

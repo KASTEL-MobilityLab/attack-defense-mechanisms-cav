@@ -1,0 +1,47 @@
+/* BibTeX key: Mahima2021
+ * ID:         S27
+ * Authors:    K. T. Yasas Mahima, Mohamed Ayoob, Guhanathan Poravi
+ * Title:      Adversarial Attacks and Defense Technologies on Autonomous Vehicles: A Review
+ * URL:        https://doi.org/10.2478/acss-2021-0012
+ */
+   
+Protection Goals {
+	/* No specific protection goals given */
+},
+
+Attacks {
+	Adversarial Machine Learning Attacks {
+		Testing and Validation Phase Attacks {
+			Black-Box Attacks,
+			Grey-Box Attacks,
+			White-Box Attacks
+		},
+		
+		Training Phase Attacks {
+			Data Injection,
+			Data Modification,
+			Logic Corruption
+		},
+		
+		/* Not given in the concept map */
+		Exploratory Attacks{
+			Model Extraction Attack,
+			Model Inversion Attack
+		}
+	}
+},
+
+Attackers {
+	/* No specific attackers given */
+},
+
+Mitigations {
+	/* No specific mitigations given */
+	Adversarial Attack Defense Methods {
+		Defense Category {
+			Updating the data,
+			Updating the model,
+			Auxiliary tool-based defense
+		}
+	}
+}

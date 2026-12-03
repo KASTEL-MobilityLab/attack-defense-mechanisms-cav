@@ -1,0 +1,35 @@
+/* BibTeX key: Vidhya2022
+ * ID:         S227
+ * Authors:    S. Vidhya, R. Pradeep, R. Ramya, K. Vinothini
+ * Title:      Securing the Vehicular Communication Against Malicious Node Using Various Types of Security/Privacy Algorithms: A Survey
+ * URL:        https://doi.org/10.1109/ICECA55336.2022.10009624
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	Session Attack,
+	Web -Internet- based Transportation Attack {
+		control of programming -OBD-,
+		control of sensor of the client vehicle,
+		control of equipment -CUE- of the client vehicle
+	},
+	Analysis of Congestion,
+	Flooding of data to Legitimate vehicle,
+	Break the cryptographic or secret re-cipher key logic,
+	Identity Misuse,
+	Intruder capturing the vehicles privacy information,
+	Spam injection attack,
+	Collapse the transmission message,
+	Modify or Adjust the transmission message /*based on timing*/
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

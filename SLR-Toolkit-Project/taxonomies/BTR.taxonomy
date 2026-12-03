@@ -1,0 +1,36 @@
+/* BibTeX key: Badukale2021
+ * ID:         S72
+ * Authors:    Pooja Badukale, Samrat Thorat, Dinesh Rojatkar
+ * Title:      Sum up Work on Intrusion Detection System in Vehicular Ad-hoc Networks
+ * URL:        https://doi.org/10.1109/ICOEI51242.2021.9452961
+ */
+   
+Protection Goals {
+	/* no classification of protectiom goals */
+},
+
+Attacks {
+	Normal,
+	DoS - Denial of Service,
+	U2R - User to Root,
+	R2L - Remote to Local,
+	Probe - Probing Attacks 
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Intrusion Detection {
+		Machine Learning Techniques { /* Section V */
+			Dee Belief Network - DBN,
+			K-Means Algorithm,
+			Support Vector Machine - SVM,
+			Convolutional Neural Network - CNN,
+			Long short term memory - LSTM
+		}
+		
+		/* specific intrusion detection techniques compared in Table II, but no explicit classification */
+	}
+}

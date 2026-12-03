@@ -1,0 +1,67 @@
+/* BibTeX key: Nath2023
+ * ID:         S11
+ * Authors:    Himun Jyoti Nath, Hiten Choudhury
+ * Title:      Privacy-Preserving Authentication Protocols in Vanet
+ * URL:        https://doi.org/10.1007/s42979-023-02122-3
+ */
+   
+Protection Goals {
+	Privacy { /* high level goals */
+		User Data Privacy,
+		Location Privacy,
+		Route Privacy
+	},
+	Requirements of Privacy-Preserving Authentication Schemes {
+		Message authentication,
+		Conditional Privacy-Preservation,
+		Confidentiality and Integrity and Availability,
+		Traceability,
+		Unlinkability,
+		Non-repudiation,
+		Key Freshness
+	}
+},
+
+Attacks {
+	Attacks against Privacy-Preserving Authentication in VANET {
+		Impersonation Attack,
+		Modification Attack,
+		Sybil Attack,
+		ID Disclosure Attack,
+		Location Tracking,
+		Replay Attack,
+		Bogus Information Attack,
+		DoS Attack,
+		Collusion Attack
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+/* Paper shows the link between schemes and security requirements / protection goals */
+Mitigations {
+	Privacy-Preserving Authentication Schemes {
+		Cryptography {
+			Symmetric,
+			Asymmetric,
+			Hash and XOR,
+			ID based,
+			Homomorphic {
+				Partial,
+				Somewhat,
+				Fully
+			}
+		},
+		Blockchain,
+		Signature {
+			Single Entity,
+			Group
+		},
+		Verification {
+			Batch,
+			Co-operative
+		}
+	}
+}

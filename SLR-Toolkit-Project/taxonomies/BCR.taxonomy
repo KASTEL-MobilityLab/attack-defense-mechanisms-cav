@@ -1,0 +1,32 @@
+/* BibTeX key: Berlato2022
+ * ID:         S236
+ * Authors:    Stefano Berlato, Marco Centenaro, Silvio Ranise
+ * Title:      Smart Card-Based Identity Management Protocols for V2V and V2I Communications in CCAM: A Systematic Literature Review
+ * URL:        https://doi.org/10.1109/TITS.2021.3118721
+ */
+   
+Protection Goals {
+	confidentiality,
+	non-repudiation, 
+	availability,
+	scalability,
+	conditional privacy,
+	authentication
+},
+
+Attacks {
+	 /* mentioned in the running text only: 
+	  * Denial of Service, 
+	  * replay attack, 
+	  * tampering, 
+	  * Sybil attack
+	  */
+},
+
+Attackers {
+	/* external vs. internal mentioned in the running text only */
+},
+
+Mitigations {
+	/* paper explicitly addresses Smart Card-Based Identity Management Protocols, further categorized based on used cryptographic primitives, symmetric key generation, communication technology, etc. but no explicit classification */
+}

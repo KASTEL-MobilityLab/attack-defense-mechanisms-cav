@@ -1,0 +1,121 @@
+/* BibTeX key: VamshiKrishna2023
+ * ID:         S205 (retracted)
+ * Authors:    K. Vamshi Krishna, K. Ganesh Reddy
+ * Title:      Classification of Distributed Denial of Service Attacks in VANET: A Survey
+ * URL:        https://doi.org/10.1007/s11277-023-10643-6
+ */
+   
+Protection Goals {
+	/* No specific Protection goals are given */
+},
+
+Attacks {
+	/* Classification of DDoS Attacks in VANET */
+	Application Layer Attacks {
+		DOS Attack,
+		DDOS Attack,
+		Data Tampering,
+		Impersonation Attack,
+		Repudiation Attack,
+		Replay Attack,
+		Illusion Attack,
+		False Forging Attack,
+		Sybil Attack,
+		BGP Hijacking,
+		Slow Post Attack,
+		Large Payload Post,
+		Mimicked User Browsing
+	},
+	
+	Transport Layer Attacks {
+		DOS Attack,
+		DDOS Attack,
+		TCP SYN Attack,
+		Land Attack,
+		Man in the Middle Attack,
+		Teardrop Attack,
+		Session Hijacking,
+		Sink Hole Attack,
+		Secure Socket Layer {
+			Protocol misuse attacks,
+			Floods of SSL Traffic
+		},
+		Telnet Attack
+	},
+	
+	Network Layer Attacks  {
+		Location Attack,
+		Packet Dropping Attack,
+		Flooding Attack,
+		Replay Attack,
+		DOS Attack,
+		DDOS Attack,
+		Message Tampering,
+		Sybil Attack,
+		Wormhole Attack,
+		Black Hole Attack,
+		Routing Attack,
+		IPV4 and IPV6nAttacks { 
+			Sniffing Attacks,
+			Flooding Attacks,
+			Reconnaissance Attacks,
+			Security Threats,
+			Fragmentation-Related Security Threats
+		},
+		ICMP Flooding Attack,
+		Ping of Death Attack,
+		Rushing Attack
+	},
+	
+	Data Link Layer Attacks {
+		DOS Attack,
+		DDOS Attack,
+		Jamming Attack {
+			Constant Jammer,
+			Deceptive Jammer,
+			Random Jammer,
+			Reactive Jammer
+		},
+		Sybil Attack,
+		Collision Attack,
+		Sleep Deprivation Attack,
+		Channel Access Deny,
+		Slot Reservation Attack,
+		Frame Information Poisoning
+	},
+	
+	Physical Layer Attacks {
+		DOS Attack,
+		DDOS Attack,
+		GPS Spoofing,
+		Jamming Attack,
+		Tampering,
+		Eavesdropping Attack
+	},
+	/* the following categories are additional to the layer-wise taxonomy above*/
+	MAC sublayer {
+		Masquerading Attack,
+		Resource Depletion,
+		PCF Attack
+	},
+	PHY 11p {
+		Single Adversary Attack,
+		Colluding Adversary Attack,
+		Vampire Attack
+	},
+	Logical link sub-layer 2 {
+		Spanning Tree Protocol Attack,
+		Cisco Discovery Protocol Attack,
+		Content-Addressable Memory Overflow Attack,
+		DHCP Starvation
+	}
+	
+},
+
+Attackers {
+	/* No Specific Attackeres are given */
+},
+
+Mitigations {
+	/* Only specific mitigations are given, but not grouped or anything */
+}

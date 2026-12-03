@@ -1,0 +1,30 @@
+/* BibTeX key: Kim2014
+ * ID:         S288
+ * Authors:    Yeongkwun Kim, Injoo Kim, Charlie Y. Shim
+ * Title:      A taxonomy for DOS attacks in VANET
+ * URL:        https://doi.org/10.1109/ISCIT.2014.7011862
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	Based on capacity and motive {
+		Vandal,
+		Hacker,
+		Malicious Hacker,
+		Terrorist
+	},
+	Based on capacity {
+		Insider,
+		Outsider
+	}
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

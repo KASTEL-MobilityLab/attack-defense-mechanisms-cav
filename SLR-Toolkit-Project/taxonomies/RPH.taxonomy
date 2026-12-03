@@ -1,0 +1,39 @@
+/* BibTeX key: Raya2006
+ * ID:         S133
+ * Authors:    Maxim Raya, Panos Papadimitratos, Jean-Pierre Hubaux
+ * Title:      Securing Vehicular Communications
+ * URL:        https://doi.org/10.1109/WC-M.2006.250352
+ */
+   
+Protection Goals {
+	/* no specific classification, only Authentication and Privacy addressed by the proposed security architecture */ 
+},
+
+Attacks {
+	/* paper defines vehicular communications vulnerabilities */
+	Jamming,
+	Forgery,
+	In-transit Traffic Tampering,
+	Impersonation,
+	Privacy Violation,
+	On-board Tampering
+},
+
+Attackers { /* Section "VULNERABILITIES", distinctive features not explicitly named */
+	Identity { /* name reused from #1195 */
+		Internal, External
+	},
+	Intention { /* name reused from #1195 */
+		Rational, Malicious
+	},
+	Dependency {
+		Independent, Colluding
+	},
+	Persistence {
+		Persistent, Random
+	}
+},
+
+Mitigations {
+	/* none defined, only a specific security architecture  */
+}

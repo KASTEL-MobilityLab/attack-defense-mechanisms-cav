@@ -1,0 +1,39 @@
+/* BibTeX key: Luo2020
+ * ID:         S282
+ * Authors:    Xuewen Luo, Yiliang Liu, Hsiao-Hwa Chen, Qing Guo
+ * Title:      Physical Layer Security in Intelligently Connected Vehicle Networks
+ * URL:        https://doi.org/10.1109/MNET.011.1900628
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Eavesdropping on V2V and V2P and V2I links,
+	Eavesdropping on V2S links,
+	Eavesdropping in UAV Aided Communications,
+	Eavesdropping in Vehicular Cloud Networks	
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	PHY-Layer security {
+		/* Table 1 */
+		Radio resource management {
+			Centralized,
+			Distributed
+		},
+		Cooperative jamming,
+		Multi-antenna technologies {
+			Beamforming and precoding,
+			Artificial noise,
+			Antenna selection
+		},
+		Physical layer key generation
+	},
+	Cryptography,
+	Cross-layer Schemes
+}

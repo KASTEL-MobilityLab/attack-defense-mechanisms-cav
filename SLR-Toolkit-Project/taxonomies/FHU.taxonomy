@@ -1,0 +1,50 @@
+/* BibTeX key: Farooq2021
+ * ID:         S284
+ * Authors:    Shaik Mullapathi Farooq, S. M. Suhail Hussain, Taha Selim Ustun
+ * Title:      A Survey of Authentication Techniques in Vehicular Ad-Hoc Networks
+ * URL:        https://doi.org/10.1109/MITS.2020.2985024
+ */
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Confidentiality
+},
+
+Attacks {
+	Bogus information,
+	DoS,
+	DDoS,
+	Masquerade,
+	Blackhole,
+	Timing,
+	Platooning,
+	Coalition,
+	Sybil,
+	GPS spoofing,
+	Man in the middle,
+	Illusion,
+	Purposeful,
+	Impersonation,
+	Certificate replication
+},
+
+Attackers {
+	Insider,
+	Outsider,
+	Active,
+	Passive,
+	Rational,
+	Network
+},
+
+Mitigations {
+	Authentication Scheme {
+		Peer certificate mechanism,
+		Physically unclonable function,
+		pseudonymous scheme,
+		cooperative scheme,
+		ID-based authentication,
+		CL scheme
+	}
+}

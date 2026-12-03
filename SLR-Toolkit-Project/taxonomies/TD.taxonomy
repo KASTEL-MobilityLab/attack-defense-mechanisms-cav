@@ -1,0 +1,67 @@
+/* BibTeX key: Tyagi2014
+ * ID:         S24
+ * Authors:    Parul Tyagi, Deepak Dembla
+ * Title:      A Taxonomy of Security Attacks and Issues in Vehicular Ad-Hoc Networks (VANETs)
+ * URL:        https://doi.org/10.5120/15893-5040
+ */
+Protection Goals {
+	/* Table I */
+	Data Integrity,
+	Authentication,
+	Availability,
+	Privacy,
+	Confidentiality,
+	
+	/* Section 3 */
+	Non-repudiation,
+	Data verification
+},
+
+Attacks {
+	/* Figure 3 */
+	Passive {
+		Eavesdropping,
+		Location Disclosure,
+		Traffic Analysis
+	},
+	Active {
+		Routing {
+			Sleep Deprivation,
+			Black Hole,
+			Grey Hole,
+			Rushing,
+			Sybil
+		},
+		Malicious Packet Dropping
+	},
+	
+	/* Table I */
+	Bogus Information,
+	Denial of Service,
+	Masquerading,
+	Black Hole,
+	Malware,
+	Spamming,
+	Timing Attack,
+	GPS Spoofing,
+	Man-in-the-middle,
+	Sybil, /* Repeat */
+	Wormhole or Tunneling,
+	Illusion attack,
+	Impersonation attack
+},
+
+Attackers {
+	/* Table I */
+	Insider,
+	Malicious,
+	Active,
+	Network Attack,
+	Passive,
+	Outsider,
+	Monitoring attack
+},
+
+Mitigations {
+	/* No Mitigations were classified */
+}

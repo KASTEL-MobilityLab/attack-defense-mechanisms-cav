@@ -1,0 +1,78 @@
+/* BibTeX key: Jan2021
+ * ID:         S75
+ * Authors:    Sagheer Ahmed Jan, Noor Ul Amin, Mohamed Othman, Mazhar Ali, Arif Iqbal Umar, Abdul Basir
+ * Title:      A Survey on Privacy-Preserving Authentication Schemes in VANETs: Attacks, Challenges and Open Issues
+ * URL:        https://doi.org/10.1109/ACCESS.2021.3125521
+ */
+   
+Protection Goals { /* Section II.D and Figure 3 */
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Non-repudiation,
+	Privacy,
+	Aliability, /* sic! */
+	Access control,
+	Physical security,
+	Farward Secrecy, /* sic! */
+	Backward Secrecy,
+	Perfect Forward Secrecy,
+	Key independance, /* sic! */
+	Unforgeability,
+	Unlinkability,
+	Traceability and revocation,
+	Transparency
+},
+
+Attacks { /* Section III and Figure 5 */
+	Availability {
+		Denial of Service Attacks,
+		Jamming Attack,
+		Malware Attack,
+		Broadcast Tampering Attack,
+		Black Hole Attack,
+		Gray Hole Attack,
+		Greedy Behavior Attack,
+		Spamming Attack
+	},
+	Confidentiality {
+		Eavesdropping Attack,
+		Traffic Analysis Attack,
+		Man-in-the-Middle Attack,
+		Timing Attacks,
+		Social Attack
+	},
+	Authentication {
+		Sybil Attack,
+		Tunneling Attack,
+		GPS Spoofing,
+		Node Impersonation Attack,
+		Replay Attack,
+		Message Tampering,
+		Masquerading Attack,
+		Known Session-Specific Temporary Information Attack,
+		Key Compromise Impersonation Attacks
+	},
+	Data Integrity {
+		Masquerading Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	},
+	Non-repudiation {
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section VI */
+	Authentication and Privacy Schemes {
+		Pseudonym based,
+		Identity based,
+		Hash Function based,
+		Group Signature based,
+		Blockchain based
+	}
+}

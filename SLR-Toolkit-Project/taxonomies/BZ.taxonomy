@@ -1,0 +1,67 @@
+/* BibTeX key: Boukerche2019
+ * ID:         S141
+ * Authors:    Azzedine Boukerche, Qi Zhang
+ * Title:      Countermeasures against Worm Spreading: A New Challenge for Vehicular Networks
+ * URL:        https://doi.org/10.1145/3284748
+ */
+
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Worms { /* Table 1 */
+		Target Discovery {
+			Scanning,
+			Pre-generated Target Lists,
+			Externally Generated Target Lists,
+			Internal Target Lists,
+			Passive,
+			Application-dependent Worm
+		},
+		Propagation Carriers {
+			Self-Carried,
+			Second Channel,
+			Embedded
+		},
+		Approach of Activation {
+			Human Activation,
+			Human Activity-based Activation,
+			Scheduled Process Activation,
+			Self Activation
+		},
+		Effective Payload {
+			None - nonfunctional,
+			Internet Remote Control,
+			Spam-Relays,
+			HTML-Proxies,
+			Internet DOS,
+			Data Collection,
+			Access for Sale,
+			Data Damage,
+			Physical-world Remote Control,
+			Worm Maintenance
+		}
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Table 7 */
+	Counter Strategies {
+		Preemptive patching, 
+		Interactive patching,
+		Smart cellular patching,
+		Broadcast - BL - PIV -
+	},
+	/* Table 8 */
+	Worm Containment Strategies {
+		Preemptive Immunization,
+		Interactive Immunization,
+		Blacklist Isolation
+	}
+}

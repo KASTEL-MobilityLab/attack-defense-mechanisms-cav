@@ -1,0 +1,27 @@
+/* BibTeX key: Girdhar2023
+ * ID:         S177
+ * Authors:    Mansi Girdhar, Junho Hong, John Moore
+ * Title:      Cybersecurity of Autonomous Vehicles: A Systematic Literature Review of Adversarial Attacks and Defense Models
+ * URL:        https://doi.org/10.1109/OJVT.2023.3265363
+ */
+   
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* Adversarial Attacks are given, but no classification performed */
+	/* Section 4 gives security issues and vulnerabilities associated with the sensors, controls and connections mechanis in AVs */
+	Sensor Jamming or Spoofing Attacks,
+	Denial of Service or Distributed Denial of Service Attacks,
+	Manipulating Vehicle Communications,
+	Information Disclosure
+},
+
+Attackers {
+	/* No attackers are given */
+},
+
+Mitigations {
+	/* State of the ARt adversarial defence approaches are given, but not classification is performed */
+}

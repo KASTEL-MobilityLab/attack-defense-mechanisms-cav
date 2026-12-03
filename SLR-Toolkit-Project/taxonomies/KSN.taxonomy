@@ -1,0 +1,77 @@
+/* BibTeX key: Khatri2021
+ * ID:         S99
+ * Authors:    Narayan Khatri, Rakesh Shrestha, Seung Yeob Nam
+ * Title:      Security issues with in-vehicle networks, and enhanced countermeasures based on blockchain
+ * URL:        https://doi.org/10.3390/electronics10080893
+ */
+
+/* Focus of the paper on countermeasures based on blockchain */
+
+Protection Goals {
+	/* No classification of protection goals */
+},
+
+Attacks {
+	CAN networks attack types {
+		DoS attack,
+		Fuzzy attack,
+		Replay attack,
+		Spoofing attack,
+		Impersonation attack
+	},
+	Automotive Ethernet networks attack types {
+		DoS attack,
+		ARP cache poisoning,
+		Frame injection,
+		Replay attack,
+		TCP hijacking,
+		Spoofing attack,
+		Impersonation attack
+	},
+	FlexRay networks attack types {
+		Flooding attack,
+		drop attack,
+		Eavesdropping attack,
+		Replay attack,
+		Spoofing attack,
+		modify attack,
+		Injection attack
+	}
+	
+},
+
+Attackers {
+	/* No classification of attackers */
+},
+
+Mitigations {
+	Anomaly-based IDS systems for CAN networks {
+		Timing or Frequency analysis based,
+		Machine Learning based IDS {
+			Supervised learning,
+			Unsupervised learning,
+			Deep learning
+		},
+		Entropy analysis based IDS
+	},
+	Security of Automotive Ethernet Protocol {
+		Anomaly detection,
+		Encapsulation and Authentication,
+		Encryption
+		
+		/* In addition, a list of recommendations for securing AE-based in-vehicle networks is given:
+		 * 
+		 * Implementation of firewalls to prevent unauthorized ECUs from sending safety-critical messages,
+		 * Intrusion detection systems that can provide prompt feedback to administrators,
+		 * Secured on-board communications using authentication and integrity of critical frames based on message authentication code with efficient key initialization and management techniques,
+		 * Digital signatures and public key infrastructures
+		 * 
+		 */
+	},
+	Security solution for FlexRay protocol {
+		Network design,
+		Message Authentication,
+		Intrusion detection system
+	}
+	
+}

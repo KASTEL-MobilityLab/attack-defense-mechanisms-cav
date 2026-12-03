@@ -1,0 +1,35 @@
+/* BibTeX key: Raghuwanshi2015
+ * ID:         S302
+ * Authors:    Varsha Raghuwanshi, Simmi Jain
+ * Title:      Denial of Service Attack in VANET: A Survey
+ * URL:        https://doi.org/10.14445/22315381/ijett-v28p204
+ */
+ 
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Denial of Service Attack { /* Section III */
+		Make Node Resource Useless,
+		Physical Layer attack - Channel Jamming,
+		Distributed Denial of Services - DDoS
+	},
+	Hybrid DoS Attack {/* Section IV */ 
+		Sybil Attack,
+		Message Suspension Attack,
+		Alteration Attack,
+		Fabrication Attack,
+		Replay Attack,
+		Black Hole Attack,
+		Jamming Attack
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No Mitigations were classified */
+}

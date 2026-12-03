@@ -1,0 +1,28 @@
+/* BibTeX key: Subhash2020
+ * ID:         S148
+ * Authors:    Mr B. Subhash
+ * Title:      A Survey on Intelligent Transportation Security Systems
+ * URL:        https://www.ijcstjournal.org/volume-8/issue-4/IJCST-V8I4P7.pdf
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	DDoS Attacks,
+	Revenge and Terrorism,
+	System gaming and theft,
+	Physical Attacks,
+	Wireless Network Attacks,
+	Wired Network Attacks,
+	VANET Attack
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

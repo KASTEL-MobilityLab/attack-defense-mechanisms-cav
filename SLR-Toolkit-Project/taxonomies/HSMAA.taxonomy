@@ -1,0 +1,142 @@
+/* BibTeX key: Hataba2022
+ * ID:         S71
+ * Authors:    Muhammad Hataba, Ahmed B. T. Sherif, Mohamed Mahmoud, Mohamed Abdallah, Waleed Alasmary
+ * Title:      Security and Privacy Issues in Autonomous Vehicles: A Layer-Based Survey
+ * URL:        https://doi.org/10.1109/OJCOMS.2022.3169500
+ */
+   
+Protection Goals { /* Table 8 and Section IV */
+	Availability,
+	Confidentiality,
+	Authentication,
+	Integrity,
+	Non-Repudiation
+},
+
+Attacks { /* Table 8, classified per protection goal */
+	Availability {
+		Malware,
+		Spamming,
+		Greedy Behavior,
+		Blackhole and Grayhole,
+		Broadcast tampering,
+		Jamming,
+		Denial of service		
+	},
+	Confidentiality {
+		Man In The Middle,
+		Traffic Analysis,
+		Social,
+		Eavesdropping
+	},
+	Authenticity {
+		Sybil,
+		Tunneling,
+		GPS Spoofing,
+		Free-riding,
+		Key or Certificate Replication
+	},
+	Integrity {
+		Masquerading,
+		Reply,
+		Illusion,
+		Message Tampering
+	},
+	Non-Repudiation {
+		Repudiation
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Table 8, classified per protection goal and attack type,
+ * therefore including duplicates like e.g. 'Digital Signature', 'Signature authentication', or 'Digital Certificates'
+ */
+	Availability {
+		Malware {
+			Digital Signature of Software,
+			Reliable Hardware
+		},
+		Spamming {
+			Digital Signature of Software,
+			Reliable Hardware
+		},
+		Greedy Behavior {
+			Intrusion Detection Systems
+		},
+		Blackhole and Grayhole {
+			Digital Signature of Software,
+			Reliable Hardware
+		},
+		Broadcast tampering {
+			Cryptographic Primitives
+		},
+		Jamming {
+			Frequency Hopping,
+			Direct Sequence Spread Spectrum
+		},
+		Denial of service {
+			Signature Based Authentication /* probably equivalent to 'signature authentication' given for GPS Spoofing below */
+		}		
+	},
+	Confidentiality {
+		Man In The Middle {
+			Digital Certificates
+		},
+		Traffic Analysis {
+			Encryption Techniques
+		},
+		Social {
+			Digital Signature
+		},
+		Eavesdropping {
+			Physical Layer security Protocols
+		}
+	},
+	Authenticity {
+		Sybil {
+			Central Validation Authority,
+			location and Position Verification
+		},
+		Tunneling {
+			Digital Signature of Software,
+			Reliable Hardware
+		},
+		GPS Spoofing {
+			Signature authentication, /* probably equivalent to 'Signature Based Authentication' given for DoS above */
+			trusted positioning systems,
+			bit commitment 
+		},
+		Free-riding {
+			Strong authentication
+		},
+		Key or Certificate Replication {
+			Certified Keys,
+			Validate Certificates in Real Time
+		}
+	},
+	Integrity {
+		Masquerading {
+			Digital Signature of Software,
+			Reliable Hardware
+		},
+		Reply {
+			Digital Signature
+		},
+		Illusion {
+			Digital Signature of Software,
+			Plausible Validation Network
+		},
+		Message Tampering {
+			Zero-Knowledge Schemes
+		}
+	},
+	Non-Repudiation {
+		Repudiation {
+			Identity Based Signature,
+			Digital Certificates
+		}
+	}
+}

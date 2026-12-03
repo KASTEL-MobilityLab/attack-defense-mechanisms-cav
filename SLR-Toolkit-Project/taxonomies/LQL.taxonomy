@@ -1,0 +1,80 @@
+/* BibTeX key: Lu2019
+ * ID:         S47
+ * Authors:    Zhaojun Lu, Gang Qu, Zhenglin Liu
+ * Title:      A Survey on Recent Advances in Vehicular Network Security, Trust, and Privacy
+ * URL:        https://doi.org/10.1109/TITS.2018.2818888
+ */
+    
+Protection Goals {
+	/* Security Services */
+	Availability,
+	Confidentiality,
+	Authenticity,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	Security {
+		Availability {
+			Denial of service attack,
+			Jamming attack,
+			Malware attack,
+			Broadcast tampering attack,
+			Blackhole and grayhole attack,
+			Greedy behavior attack,
+			Spamming attack
+		},
+		Confidentiality{
+			Eavesdropping attack,
+			Traffic analysis attack
+		},
+		Authenticity {
+			Sybil attack,
+			Tunneling attack,
+			GPS spoofing,
+			Free-riding attack
+		},
+		Integrity {
+			Message suppression or fabrication or alteration attack,
+			Masquerading attack,
+			Replay attack
+		},
+		Non-repudiation {
+			Repudiation attack
+		}
+	},
+	
+	Location Privacy {
+		/* Not sorted into another category and mentioned later */
+		Tracking Attack
+	}
+	
+	
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Privacy-Preserving Authentication {
+		Schemes Based on Symmetric Cryptography,
+		Schemes Based on Public Key Infrastructure,
+		Schemes Based on Identity-Based Signature,
+		Schemes Based on Certificateless Signature,
+		Schemes Based on Group Signature
+	},
+
+	Location Privacy {
+		Pass and Run,
+		Mix-Zones,
+		Obfuscation-Based Approaches
+	},
+
+	Trust Management Models {
+		Entity-Centric Trust Models,
+		Data-Centric Trust Models,
+		Combined Trust Models
+	}
+}

@@ -1,0 +1,55 @@
+/* BibTeX key: Alotaibi2021
+ * ID:         S83
+ * Authors:    Noura Alotaibi, Sabah M. Alzahrani
+ * Title:      Security Threats in Vehicular Ad Hoc Networks: survey
+ * URL:        https://journals.mejsp.com/public/assets/uploads/journals-researches/1612586721-Security
+ */
+   
+Protection Goals {
+	/* No explicit classification of protection goals, but goals are used to classify attacks below. */
+},
+
+Attacks {
+	Authentications {
+		Message tempering,
+		Sybil,
+		Message spoofing,
+		Free riding,
+		Impersonation,
+		Message reply,
+		Masquerading
+	},
+	Confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		Man-in Middle,
+		Social attack
+	},
+	Availability {
+		Denial of Service,
+		Jamming,
+		Malware,
+		Black hole,
+		Gray hole,
+		Greedy behavior,
+		Spamming
+	}
+	
+},
+
+Attackers {
+	/* Distinguished between
+	 * Relationship, Motive, Style, Range
+	 * resulting in the following distinction (no fixed terms/classes, through):
+	 */
+	
+	/* The member _a legal member_ and the intruder _the intruder with many restrictions_,
+	 * A bad attacker has no special gain _like scammers_ and a logical attacker follower a rewarding just may be more expected than a bad attacker _such as an avid driver_, 
+	 * Live attacker for creating packages and inactive attacker for eavesdrop,
+	 * The Localized attackers have constricted powerfulness through the structures, while the extended attackers can power the different structures around VANETs to a greater level
+	 */
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

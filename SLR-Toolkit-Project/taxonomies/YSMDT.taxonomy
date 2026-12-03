@@ -1,0 +1,50 @@
+/* BibTeX key: Yoshizawa2023
+ * ID:         S16
+ * Authors:    Takahito Yoshizawa, Dave Singelée, Jan Tobias Mühlberg, Stéphane Delbruel, Amir Taherkordi, Danny Hughes, Bart Preneel
+ * Title:      A Survey of Security and Privacy Issues in V2X Communication Systems
+ * URL:        https://doi.org/10.1145/3558052
+ */
+   
+Protection Goals { /* Section 5 */
+	Confidentiality,
+	System integrity,
+	System availability
+},
+
+Attacks {
+	/* root causes of security issues classified in Table 3, no explicit classification of attacks */
+},
+
+Attackers { /* Table 2 */
+	Activity {
+		Passive, 
+		Active
+	},
+	Scope {
+		Local, 
+		Remote
+	},
+	View {
+		Local, 
+		Global
+	},
+	Side {
+		Insider, 
+		Outsider
+	},
+	Organization {
+		Individual, 
+		Organised
+	}
+},
+
+Mitigations {
+	/* no general classification of mitigations */
+		
+	Misbehavior Detection { /* Section 9.1.2, based on two dimensions: node-centric vs. data-centric, autonomous vs. collaborative */
+		Behavioral, /* node-centric and autonomous */ 
+		Trust-based, /* node-centric and collaborative */
+		Plausibility, /* data-centric and autonomous */ 
+		Consistency /* data-centric and collaborative */ 
+	}
+}

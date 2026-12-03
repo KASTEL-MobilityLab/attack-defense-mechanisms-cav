@@ -1,0 +1,60 @@
+/* BibTeX key: Hankins2023
+ * ID:         S226
+ * Authors:    Amber Hankins, Tapadhir Das, Shamik Sengupta, David Feil-Seifer
+ * Title:      Eyes on the Road: A Survey on Cyber Attacks and Defense Solutions for Vehicular Ad-Hoc Networks
+ * URL:        https://doi.org/10.1109/CCWC57344.2023.10099187
+ */
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Authenticity,
+	Data Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	Availability {
+		Denial of Service,
+		Black hole,
+		Jamming
+	},
+	Authenticity {
+		Sybil,
+		Masquerading
+	},
+	Confidentiality {
+		Eavesdropping
+	},
+	Data Integrity {
+		Replay,
+		Man-in-the-Middle
+	},
+	Non-Repudiation {
+		Repudiation
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Trust Based Systems {
+		Node Reputation,
+		Node Trustworthiness
+	},
+	Machine Learning {
+		Supervised learning ,
+		Unsupervised Learning
+	},
+	Blockchain {
+		Transparency and Trust Management,
+		Authentication and Privacy
+	},
+	Public Key Infrastructure {
+		Certificate Authentication,
+		Encrypted Communication,
+		Overhead Reduction
+	} 
+}

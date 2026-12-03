@@ -1,0 +1,94 @@
+/* BibTeX key: Abdo2024
+ * ID:         S1
+ * Authors:    Ahmed Abdo, Hanlin Chen, Xuanpeng Zhao, Guoyuan Wu, Yiheng Feng
+ * Title:      Cybersecurity on Connected and Automated Transportation Systems: A Survey
+ * URL:        https://doi.org/10.1109/TIV.2023.3326736
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Attack on Camera {
+		Light influence,
+		Adversarial Attack
+	},
+	Attack on Radar {
+		Replay,
+		spoofing
+	},
+	Attack on LiDAR {
+		Adversarial attack,
+		spoofing
+	},
+	Attack on GPS {
+		Man-in-the-middle,
+		GPS spoofing
+	},
+	Attack on Multi Sensor Fusion - MSF {
+		Adversarial Attack
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+
+	Single automated vehicle sensors {
+		Camera {
+			Adversarial Attack {
+				Adversarial training,
+				defensive distillation,
+				Iterative Targeted Fast Gradient Sign Method,
+				Optimization-based method,
+				AdvGAN,
+				universal adversarial perturbation,
+				AdvGAN universal adversarial perturbation
+			}
+		},
+		Radar {
+			Signal Interference {
+				Generative Adversarial Network based signal recovery
+			}
+		},
+		LiDAR {
+			Spoofing Attack {
+				Physics-informed anomaly detection
+			},
+			Spoofing attack and Adversarial attack {
+				Unsafe region identification with cross-validation from other agents
+			}
+		},
+		GPS {
+			Man-in-the-middle {
+				Encryption and authentication
+			},
+			GPS spoofing {
+				Misbehavior detection
+			}
+		}
+	},
+
+	CAV applications {
+		Semi-analytical expression,
+		Physics-based trust propagation scheme,
+		Computing similarity,
+		Classification and mapping,
+		Traffic flow model,
+		Physical layer plausibility checks,
+		Physical signal tracking and RSSI validation,
+		Extended Kalman Filter,
+		Classifying,
+		KNN and SVM,
+		Natural language processing and hierarchical clustering,
+		Game theory,
+		Deep reinforcement learning,
+		Plausibility check Interacting Multiple Model and reinforcement learning,
+		Blockchain and unsupervised learning,
+		Blockchain
+	}
+
+}

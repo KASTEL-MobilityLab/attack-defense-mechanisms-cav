@@ -1,0 +1,122 @@
+/* BibTeX key: Khalid2023
+ * ID:         S123
+ * Authors:    Waqar Khalid, Naveed Ahmad, Suleman Khan, Zahid Ullah, Yasir Javed
+ * Title:      Simulative Survey of Flooding Attacks in Intermittently Connected Vehicular Delay Tolerant Networks
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3297439
+ */
+  
+Protection Goals {
+	/* Figure 1 (goals given under "Fragmentation") */
+	Authentication,
+	Confidentiality,
+	Integrity,
+	Non Repudiation
+},
+
+Attacks { 
+
+	/* Figure 4, distinguishing features not explicitly named in the paper */
+
+	Multiplicity {
+		DOS Attack - Single-Source-Flood, DDOS Attack - Multiple-Source-Flood
+	},
+	Source {
+		Static-Source-Flood, Dynamic-Source-Flood
+	},
+	Destination {
+		Single-Destination-Flood, Multiple-Destination-Flood
+	},
+	Target {
+		Static-Target-Flood, Dynamic-Target-Flood
+	},
+	Packet {
+		Genuine-Packet-Flood {
+			Packet-Flood,
+			Replica-Flood
+		},
+		Bogus-Packet-Flood {
+			Blank-Packet-Flood,
+			Large-Size-Packet-Flood,
+			Malicious-Packet-Flood,
+			Bogus-Identity-Packet-Flood {
+				Identity-Less-Flood {
+					Source-Identity-Less-Packet-Flood,
+					Destination-Identity-Less-Packet-Flood
+				},
+				Spoof-Identity-Flood
+			}
+		}
+	}
+},
+
+Attackers {
+
+	/* Figure 4 */
+	
+	Misbehavior-Nodes {
+		Malicious Nodes {
+			Insider-Malicious,
+			OutSider-Malicious
+		},
+		Selfish Nodes
+	}
+},
+
+Mitigations {
+
+	/* Flood attacks mitigation schemes, Figure 3 */
+	
+	Centralized or Single-Node-Based Mitigation {
+		Network-Node-Based-Detection,
+		Designated-Node-Based-Detection {
+			Watcher-Node-Based-Detection {
+				Watcher-Neighbor-Node-Detection,
+				Watcher-Medium-Based-Detection
+			},
+			Network-Guard-Based-Detection {
+				Static-Network-Guard-Node-Based-Detection,
+				Mobile-Network-Guard-Node-Based-Detection
+			}
+		}
+	},
+	Distributed-Nodes- or Cooperative-Based-Mitigation {
+		Preventative-Approach {
+			Certificate-Based-Detection-Scheme,
+			Intrusion-Prevention-Schemes {
+				Realization { /* distinguishing feature not explicitly named in the paper */
+					Hardware-Based-IPS,
+					Software-Based-IPS
+				},
+				Method { /* distinguishing feature not explicitly named in the paper */
+					Signature-Based-IPS {
+						Single-Node-Signature-Scheme,
+						Multiple-Nodes-Signature-Scheme,
+						All-Nodes-Signature-Scheme
+					},
+					Anomaly-Based-IPS
+				}
+			}
+		},
+		Detective-Approach {
+			Encounter-Schemes-based-Detection {
+				Encounter-History-Based-Detection {
+					Packet-Sequence-Number-Based-Detection,
+					Packet-Time-Based-Detection
+				},
+				Encounter-Counter-Based-Detection
+			},
+			Protocol-Based-Detection-Scheme {
+				Protocol { /* distinguishing feature not explicitly named in the paper */
+					Architecture-Protocol-Based-Detection,
+					Existing-Routing-Protocol-Based-Detection,
+					New-Security-Protocol-Based-Detection
+				},
+				Side { /* distinguishing feature not explicitly named in the paper */
+					Insider-Node-Detection-Scheme,
+					OutSider-Node-Detection-Scheme
+				}
+			},
+			Reputation-Based-Detection-Scheme
+		}
+	}
+}

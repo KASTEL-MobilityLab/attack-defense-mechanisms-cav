@@ -1,0 +1,37 @@
+/* BibTeX key: Nayak2022
+ * ID:         S181
+ * Authors:    Biraja Prasad Nayak, Lopamudra Hota, Arun Kumar, Ashok Kumar Turuk, Peter H. J. Chong
+ * Title:      Autonomous Vehicles: Resource Allocation, Security, and Data Privacy
+ * URL:        https://doi.org/10.1109/TGCN.2021.3110822
+ */
+
+/* Autonomous Vehicles: Resource Allocation, Security, and Data Privacy */
+Protection Goals {
+	/* No protection goals are named */
+},
+
+Attacks {
+	/* Section III including __some__ of the threats in VANET 
+	 * So this list is NOT complete */
+	GPS Spoofing,
+	Denial of Service Attack,
+	Sybil Attack,
+	Man-in-the-middle Attack,
+	Impersonate Attack,
+	Replay Attack,
+	Eavesdropping
+},
+
+Attackers {
+	/* No attacker types are named */
+},
+
+Mitigations { 
+	
+	/* Figure 8 and "categories" according to Table II */
+	
+	Security, /* in the sense of securing communication channels in V2V and V2I */
+	Privacy, /* in the sense of hiding the identity and location of a vehicle from unauthorized agents */
+	Reputation Based Security and Privacy,
+	Trustworthy Based Security and Privacy
+}

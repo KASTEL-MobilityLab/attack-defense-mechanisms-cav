@@ -1,0 +1,27 @@
+/* BibTeX key: Sateesh2020
+ * ID:         S239
+ * Authors:    Hritik Sateesh, Pavol Zavarsky
+ * Title:      State-of-The-Art VANET Trust Models: Challenges and Recommendations
+ * URL:        https://doi.org/10.1109/IEMCON51383.2020.9284953
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Trust management models {
+		entity-centric,
+		data-centric,
+		combined trust,
+		blockchain-based trust models 
+	}
+}

@@ -1,0 +1,96 @@
+/* BibTeX key: Nampally2017
+ * ID:         S306
+ * Authors:    Venkatamangarao Nampally, M. Raghavender Sharma
+ * Title:      A Survey on Security Attacks for VANET
+ * URL:        https://www.ijcsma.com/articles/a-survey-on-security-attacks-for-vanet.pdf
+ */
+
+Protection Goals {
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Non-Repudiation,
+	Pseudonymity,
+	Privacy,
+	Scalability,
+	Mobility,
+	Key-Management,
+	Location-verification,
+	Data Encryption,
+
+	/* additionally from Fig. 3 */
+	Availability,
+	Authentication and Identification
+},
+
+Attackers {
+	Basis of membership {
+		Internal,
+		External
+	},
+	Basis of activity {
+		Active,
+		Passive
+	},
+	Basis of intensions {
+		Rational,
+		Malicious
+	}
+},
+
+Attacks {
+
+	/* Section 1.4 (mostly included in Figure 3) */
+
+	Confidentiality {		
+		Eavesdropping,
+		Information gathering attack,
+		Traffic Analysis,
+
+		/* added from Figure 17 */
+		Brute Force Attacks
+	},
+	Integrity {
+		Message suppression,
+		Message alteration,
+		Fabrication,
+		Masquerade,
+		Replay,
+
+		/* added from Figure 17 */
+		Message Modification
+	},
+	Authentication and Identification {
+		GPS spoofing,
+		Position faking,
+		Tunnelling,
+
+		/* added from Figure 17 */
+		Illusion,
+		Impersonation
+	},
+	Availability {
+		DOS attack,
+		Jamming attack,
+		Malware and Spamming,
+		Black hole,
+		Sybil attack /* not included in Figure 3 */
+	},
+	
+	/* added from Figure 17 */
+	Privacy {
+		Illegal Tracking
+	}
+},
+
+Mitigations {
+	Pseudorandom Frequency Hopping,
+	Encryption on Sensitive Messages,
+	Randomizing Traffic Patterns,
+	Signature-based Authentication and Access-Control,
+	Integrity Metrics for Content-Delivery,
+	Public Key Schemes,
+	Trusted Hardware Module,
+	Active Detection Systems,
+	ID-based System for User Privacy
+}

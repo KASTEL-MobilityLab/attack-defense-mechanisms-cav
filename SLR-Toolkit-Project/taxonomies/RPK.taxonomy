@@ -1,0 +1,48 @@
+/* BibTeX key: Rampaul2016
+ * ID:         S108
+ * Authors:    Deepak Rampaul, Rajeev Kumar Patial, Dilip Kumar
+ * Title:      Detection of DoS Attack in VANETs
+ * URL:        https://doi.org/10.17485/ijst/2016/v9i47/106865
+ */
+ 
+Protection Goals {
+	Authentication,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Privacy,
+	Data verification,
+	Non-repudiation
+},
+
+Attacks {
+	DoS attacks { /* Focus of the paper restricted to DoS attacks */
+		Basic Level - Overwhelm the Node Resources,
+		Extended Level and Jamming the Channel
+
+		/* distinction between different cases of the above classes are not considered as taxonomy, as there are no fixed terms */
+	}
+},
+
+Attackers {
+	Side { /* Distinguishing feature not explicitly named in the paper */
+		Insider,
+		Outsider
+	},
+	Intention { /* Distinguishing feature not explicitly named in the paper */
+		Malicious, 
+		Rational
+	},
+	Activity { /* Distinguishing feature not explicitly named in the paper */
+		Active,
+		Passive
+	},
+	Scope { /* Distinguishing feature not explicitly named in the paper */
+		Local,
+		Extended
+	}
+},
+
+Mitigations { 
+	/* 7 individual mitigations enumerated, but no explicit classification with distinct names */
+}

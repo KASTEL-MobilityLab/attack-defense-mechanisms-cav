@@ -1,0 +1,62 @@
+/* BibTeX key: Mathew2018
+ * ID:         S237
+ * Authors:    Nice Mathew, V. Uma
+ * Title:      VANET security -Analysis and survey
+ * URL:        https://doi.org/10.1109/ICCPCCT.2018.8574224
+ */
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Confidentiality,
+	Non-repudiation
+},
+
+Attacks {
+	Attacks on availability {
+		Denial-of-Service,
+		Jamming,
+		Greedy behavior,
+		Broadcast tampering,
+		Malware,
+		Spamming,
+		Black hole attack
+	},
+	Attacks on authenticity {
+		Sybil attack,
+		Replay attack,
+		GPS spoofing,
+		Position faking,
+		Tunneling,
+		Key and certificate replication,
+		Message tampering or suppression or fabrication or alteration
+	},
+	Attacks on confidentiality {
+		Eavesdropping attack,
+		Information gathering,
+		Traffic analysis attack
+	},
+	Attacks on integrity {
+		Message Suppression or Fabrication or Alteration,
+		Masquerading,
+		Replay
+	},
+	Attacks on non-repudiation {
+		Loss of events traceability
+	},
+	Other attacks {
+		Bogus information,
+		Malicious node attack,
+		Selective forwarding,
+		Flooding of RREQ messages
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification except for assigning concrete mechanisms to attack types */
+}

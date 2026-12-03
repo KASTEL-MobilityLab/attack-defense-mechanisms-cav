@@ -1,0 +1,118 @@
+/* BibTeX key: Boualouache2023
+ * ID:         S56
+ * Authors:    Abdelwahab Boualouache, Thomas Engel
+ * Title:      A Survey on Machine Learning-Based Misbehavior Detection Systems for 5G and Beyond Vehicular Networks
+ * URL:        https://doi.org/10.1109/COMST.2023.3236448
+ */
+   
+   /*SLR */
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Confidentiality,
+	Non-repudiation,
+	Access control,
+	Privacy
+},
+
+Attacks {
+	Attacks on 5G-V2X {
+		Authentication {
+			Impersonation or masquerading,
+			Sybil attack,
+			Certificate replication
+		},
+		Integrity {
+			Inject or alter false messages,
+			Replay,
+			GPS spoofing,
+			Tunneling
+		},
+		Availability {
+			Denial of Service or Distributed Denial of Service,
+			Blackhole and Greyhole,
+			Timing,
+			Jamming attack,
+			Wormhole
+		},
+		Confidentiality {
+			Man-in-the-middle
+		},
+		Non-repudiation {
+			Loss of events traceability
+		},
+		Privacy {
+			Eavesdropping,
+			Location tracking
+		}
+	}
+},
+
+Attackers {
+	Coverage {
+		Global,
+		Local
+	},
+	Method { /*Feature not explicitly mentioned in the paper. */
+		Active,
+		Passive
+	},
+	Identity{ /*Feature not explicitly mentioned in the paper. */
+		Internal,
+		External
+	},
+	Intention { /*Feature not explicitly mentioned in the paper. */
+		Malicious,
+		Rational
+	}
+},
+
+Mitigations {
+	Misbehavior Detection Systems { /* Section II-C */
+		Node-Centric {
+			behavior-based,
+			trust-based
+		},
+		Data-centric {
+			Plausibility based,
+			Consistency based
+		},
+		Hybrid
+	},
+	Machine learning algorithms { /* Figure 7 */
+		Traditional learning {
+			Supervised learning {
+				Regression,
+				Classification
+			},
+			Unsupervised learning {
+				Clustering,
+				Dimensionality reduction,
+				Anomaly detection
+			}
+		},
+		Deep learning {
+			Supervised learning {
+				CNN, RNN
+			},
+			Unsupervised learning {
+				Autoencoder
+			}
+		},
+		Advanced concepts {
+			Federated learning,
+			Reinforcement learning,
+			Transfer learning,
+			Semi-supervised learning,
+			Generative Adversarial Networks,
+			N-shot learning,
+			Online learning
+		}
+	},
+	ML-based Misbehavior Detection Systems { /* Section III */
+		ML-based MDSs for Non-IP-based - safety - application,
+		ML-based MDSs for IP-based - non-safety - applications,
+		ML-based MDSs that can be used for both
+	}
+}

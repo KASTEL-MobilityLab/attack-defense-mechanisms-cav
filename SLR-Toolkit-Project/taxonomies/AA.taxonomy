@@ -1,0 +1,35 @@
+/* BibTeX key: Arif2018
+ * ID:         S198
+ * Authors:    Mohammad Arif, Shish Ahmad
+ * Title:      Security issues in vehicular ad hoc network: A critical survey
+ * URL:        https://doi.org/10.1007/978-981-10-5903-2_53
+ */
+   
+Protection Goals {
+	/* Security Requirements */
+	Authentication and Integrity,
+	Confidentiality,
+	Privacy and Anonymity,
+	Access Control,
+	Non-Repudiation,
+	Vehicle Traceability,
+	Scalability,
+	Availability
+},
+
+Attacks {
+	/* Types of Attacks */
+	Message Spoofing,
+	Message Replay Attack,
+	Integrity Attack,
+	Impersonation Attack,
+	DoS Attack
+},
+
+Attackers {
+	/* No classification of attackers is given */
+},
+
+Mitigations {
+	/* Only specific mitigations are given, that are not further classified */
+}

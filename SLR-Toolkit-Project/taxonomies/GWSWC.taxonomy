@@ -1,0 +1,123 @@
+/* BibTeX key: Gao2022
+ * ID:         S21
+ * Authors:    Cong Gao, Geng Wang, Weisong Shi, Zhongmin Wang, Yanping Chen
+ * Title:      Autonomous Driving Security: State of the Art and Challenges
+ * URL:        https://doi.org/10.1109/JIOT.2021.3130054
+ */
+   
+Protection Goals {
+	/* implicitly given as distinctive features of the V2X attacks in Section V */
+	Authenticity and Identification,
+	Availability,
+	Data Integrity,
+	Confidentiality
+},
+
+Attacks {
+	
+	/* four different dimensions of autonomous vehicle security introduced in Section I.A */
+	
+	/*Sensor Security {
+		 Section III, but no explicit classification of attacks */
+	/* },
+	Operating System Security {*/
+		/* Section IV,
+		 * ROS2 security plugins identified in Section IV.D, but no explicit classification of attacks
+		 */
+	/* },
+	Control System Security {*/
+		/* Section V,
+		 * invasions of CAN bus distinguished in Section V.A, but distinction is only based on the invaded attack path
+		 */
+	/* },*/
+	V2X Communication Security {
+		/* Section VI,
+		 * attacks distinguished in Table I and Section V.B
+		 */
+		Authenticity and Identification {
+			Sybil,
+			Key or Certificate Replication,
+			GNSS Spoofing,
+			Timing
+		},
+		Availability {
+			DoS,
+			DDoS,
+			Spamming,
+			Flooding,
+			Wormhole,
+			Blackhole,
+			Malware,
+			Jamming,
+			Broadcast Tampering
+		},
+		Data Integrity {
+			Masquerading,
+			Replay,
+			Illusion,
+			Message Alteration
+		},
+		Confidentiality {
+			Traffic Analysis,
+			Eavesdropping
+		}
+	},
+
+	Attack Defense of Blockchain-Based Measures /* Table III */ {
+		Message spoofing attack,
+		Bad mouthing attack,
+		Ballot stuffing attack,
+		Data tempering,
+		Simple attack,
+		Bad mouth attack,
+		Zigzag attack,
+		Identity masquerading,
+		Free-riding attack,
+		Double-claim attack,
+		Repudiation attack,
+		Forgeability attack,
+		DDoS attack - SPoF - C,
+		High guessing attack,
+		Transaction modification,
+		Observe-act attack,
+		Eavesdropping attack,
+		Public key tampering attack,
+		DoS attack,
+		Collusion attack,
+		Man-in-the-middle attack,
+		Packet-dropping attack,
+		Decryption failure attack,
+		Replay attack,
+		Impersonation attack
+	}
+		
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+
+	/* Blockchain-based measures (Table III) */
+	 Trust management,
+	 Access control,
+	 Fairness and anonymity,
+	 Miner selection,
+	 Key management,
+	 Key negotiation,
+	 Authentication
+	
+	/* Mitigations for V2X security discussed in Section VI, but no explicit classification */
+	
+	/* Reference architecture based on multiple defense layers proposed in Section VII.B (Fig. 6):
+	 * 
+	 * External communication layer,
+	 * Access gateway layer, 
+	 * Network defense layer, 
+	 * In-car application layer, 
+	 * System defense layer, 
+	 * Control defense layer 
+	 * 
+	 */
+}

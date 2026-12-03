@@ -1,0 +1,243 @@
+/* BibTeX key: Affia2019
+ * ID:         S80
+ * Authors:    Abasi-Amefon O. Affia, Raimundas Matulevicius, Alexander Nolte
+ * Title:      Security Risk Management in Cooperative Intelligent Transportation Systems: A Systematic Literature Review
+ * URL:        https://doi.org/10.1007/978-3-030-33246-4_18
+ */
+   
+Protection Goals { /* Section 4.3 */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authentication,
+	Authorization,
+	Non-repudiation
+},
+
+Attacks { /* Section 4.2 */
+	
+	Perception Layer { /* Table 4 */
+		Spoofing {
+			Spoofing,
+			Node Impersonation,
+			Illusion,
+			Replay,
+			Sending deceptive messages,
+			Masquerading
+		},
+		Tampering {
+			Forgery,
+			Data manipulation,
+			Tampering,
+			Falsification of readings,
+			Message Injection
+		},
+		Repudiation {
+			Bogus message
+		},
+		Information Disclosure {
+			Stored attacks,
+			Eavesdropping
+		},
+		Denial of Service {
+			Message saturation,
+			Jamming,
+			DoS,
+			Disruption of system
+		},
+		Elevation of Privilege {
+			Backdoor,
+			Unauthorised access,
+			Malware,
+			Elevation of privilege,
+			Remote update of ECU
+		}
+	},
+	
+	Network Layer { /* Table 5 */
+		Spoofing {
+			Sybil,
+			Spoofing - GPS,
+			Replay attack,
+			Masquerading,
+			RF Fingerprinting,
+			Wormhole,
+			Camouflage attack,
+			Impersonation attack,
+			Illusion attack,
+			Key and Certificate Replication,
+			Tunneling,
+			Position Faking
+		},
+		Tampering {
+			Timing attacks,
+			Injection - message - command - code - packet -,
+			Manipulation or Alteration or Fabrication or Modification,
+			Routing modification or manipulation,
+			Tampering - broadcast - message transaction - hardware -,
+			Forgery,
+			Malicious update - software - firmware -
+		},
+		Repudiation {
+			Bogus messages,
+			Rogue Repudiation,
+			Loss of event trace-ability
+		},
+		Information Disclosure {
+			Eavesdropping,
+			Man-in-the-middle,
+			ID disclosure,
+			Location tracking,
+			Data sniffing,
+			Message interception,
+			Information disclosure,
+			Traffic analysis,
+			Information gathering,
+			TPMS tracking,
+			Secrecy attacks
+		},
+		Denial of Service {
+			DoS or DDoS,
+			Spam,
+			Jamming,
+			Flooding,
+			Message suppression,
+			Channel interference,
+			Black hole
+		},
+		Elevation of Privilege {
+			Malware,
+			Brute Force,
+			Gaining control,
+			Social engineering,
+			Logical attacks,
+			Unauthorised access,
+			Session Hijack
+		}
+	},
+	
+	Application Layer { /* Table 6 */
+		Spoofing {
+			Spoofing,
+			Sybil,
+			Illusion attack
+		},
+		Tampering {
+			Malicious Update
+		},
+		Information Disclosure {
+			Eavesdropping,
+			Location tracking,
+			Privacy leakage
+		},
+		Denial of Service {
+			DoS
+		},
+		Elevation of Privilege {
+			Jail-breaking OS,
+			Social engineering,
+			Rogue Data-center,
+			Malware
+		}		
+	}
+	
+	
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section 4.3 and Table 7 */
+
+	Perception Layer {		
+		Authentication {
+			Spoofing resistant positioning system,
+			Device level user authentication,
+			Digital certificates,
+			Digital signature of software and sensors,
+			Challenge and response mechanism,
+			Encrypted Precise Positioning System - PPS
+		},
+		Integrity {
+			Restricted physical access,
+			Challenge and response mechanism,
+			Use trusted hardware piratically impossible to alter existing values unless authorised
+		},
+		Non-repudiation {
+			Use trusted hardware piratically impossible to alter existing values unless authorised
+		},
+		Confidentiality {
+			Encryption 
+		},
+		Authorization {
+			Authorization Threat modelling,
+			Hardware and software access control,
+			Upgrading on-board diagnostics - OBD-II port
+		}
+	},
+	
+	Network Layer {
+		Authentication {
+			ID authentication,
+			Radio-frequency identification - RFID - tokens,
+			Public key infrastructure,
+			WAVE security standard, 
+			Secure routing protocol,
+			Reputation scoring,
+			Central validation authority - CVA,
+			Secure location verification,
+			Digital certificates and digital signatures,
+			Bit commitment and zero-knowledge mechanisms,
+			Variable MAC and IP addresses,
+			challenge and response mechanism
+		},
+		Integrity {
+			Public key infrastructure - PKI,
+			Hashing function,
+			Cryptographic primitives,
+			Security protocol,
+			Plausibility validation network
+		},
+		Confidentiality {
+			Vision integrated pseudorange error removal - VIPER - algorithm,
+			Encryption,
+			Secure routing protocol,
+			Key management,
+			Digital signatures,
+			WAVE security standard,
+			Firewall
+		},
+		Availability {
+			Availability Frequency hopping spread spectrum - FHSS - technique,
+			Secure routing protocol,
+			Time stamping mechanism,
+			Bit commitment and signature based authentication mechanisms,
+			WAVE security standard,
+			Firewall
+		},
+		Authorization {
+			Variable MAC and IP addresses,
+			WAVE security standard,
+			Intrusion detection system,
+			Honeypot system
+		}	
+	},
+	
+	Application Layer {
+		Authentication {
+			Digital certificates and digital signatures 
+		},
+		Integrity {
+			Plausibility Validation
+		},
+		Confidentiality {
+			Firewall,
+			Cryptography services
+		},
+		Authorization {
+			Firewall
+		}	
+	}
+	
+}

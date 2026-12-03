@@ -1,0 +1,62 @@
+/* BibTeX key: Kumar2018
+ * ID:         S89
+ * Authors:    Ajay Kumar, Raj Shree
+ * Title:      A Systematic Survey on VANET: Routing Protocols, Harmful Attacks, and Security
+ * URL:        https://doi.org/10.26438/ijcse/v6i7.11531168
+ */
+   
+Protection Goals { /* mapped to attacks and attackers in Table 4 */
+	Authentication,
+	Privacy,
+	Data Authentication,
+	Confidentiality,
+	Data Integrity,
+	Availability,
+	Trust
+},
+
+Attacks { /* Section IV and Table 4 */
+	Sybil attacks,
+	Bogus information attack,
+	Impersonation attacks,
+	Timing attack,
+	Illusion Attacks,
+	ID disclosure,
+	Denial of Service and Distributed Denial of Service,
+	Virus Attack,
+	Worm attacks,	
+	Trojan attacks,
+	Spyware attacks, /* not included in Table 4 */
+	Spam attacks,
+	
+	/* Table 4 includes the following attacks in addition */
+	
+	Black Hole,
+	Malware,
+	Man-in-the-Middle,
+	Social Attack
+},
+
+Attackers { /* mapped to attacks and protection goals in Table 4 without a clear classification, */
+	Malicious,
+	Insider,
+	Outsider,
+	Network attack,
+	Active,
+	Monitoring attack,
+	Passive
+},
+
+Mitigations { /* Section V */
+	Authentication {
+		Password-based authentication,
+		Privacy question-based authentication,
+		Mobile and E-mail authentication,
+		Efficient Privacy-preserving Authentication,
+		Dual Authentication and Key Management Techniques,
+		Cooperative Message Authentication,
+		The TESLA Broadcast Authentication,
+		On Joint Privacy and Reputation Assurance,
+		Privacy-Preservation and Non-Repudiation Authentication
+	}
+}

@@ -1,0 +1,74 @@
+/* BibTeX key: Giannaros2023
+ * ID:         S158
+ * Authors:    Anastasios Giannaros, Aristeidis Karras, Leonidas Theodorakopoulos, Christos N. Karras, Panagiotis Kranias, Nikolaos Schizas, Gerasimos Kalogeratos, Dimitrios Tsolis
+ * Title:      Autonomous Vehicles: Sophisticated Attacks, Safety Issues, Challenges, Open Topics, Blockchain, and Future Directions
+ * URL:        https://doi.org/10.3390/jcp3030025
+ */
+   
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability
+},
+
+Attacks {
+	Security Attacks on AV Sensors {
+		Spoofing Attacks,
+		Jamming Attacks,
+		Meaconing Attacks,
+		Replay Attacks
+	},
+	Cyber Security Attacks in Vehicular Ad Hoc Networks - VANETs,
+	Autonomous Vehicle Vulnerabilities {
+		Key fob hacking,
+		Control area network - CAN - bus attacks,
+		Entertainment system hacking,
+		Adversarial machine learning techniques,
+		User data theft,
+		Remote vehicle hijacking,
+		Denial-of-service - DoS - attacks
+	},
+	Vulnerabilities of Deep Neural Networks in the Face of Adversarial Machine Learning
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Data Security {
+		Data Authenticity attack {
+			Signal strength monitoring,
+			Military-grade cryptography,
+			Antispoofing methods
+		},
+		Man-In-The-Middle attack {
+			Cryptography on CAN,
+			Secondary measurement source 
+		},
+		Data Availability {
+			GPS jamming,
+			Antijamming methods,
+			LiDAR jamming,
+			Use of alternate data sources,
+			Camera blinding,
+			Malware attack,
+			DoS and DDoS attack
+		},
+		Data Integrity {
+			Replay attack on LiDAR,
+			Auto control confusion,
+			OBD port tampering,
+			Exploitation and injection in CAN bus,
+			Masquerading attack,
+			Replay attack - outsider adversary,
+			Replay attack - insider adversary 
+		}
+	},
+	Data Confidentiality {
+		Eavesdropping {
+			Cryptographic solution - group signatures,
+			Cryptographic solution - short-term certificates
+		}
+	}
+}

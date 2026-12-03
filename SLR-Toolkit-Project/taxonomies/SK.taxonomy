@@ -1,0 +1,31 @@
+/* BibTeX key: Sandhya2014
+ * ID:         S201
+ * Authors:    Er Sandhya, Ravinder Khanna
+ * Title:      A Survey on Privacy Preserving Schemes in Vehicular Ad-hoc Networks
+ * URL:        https://ijircst.org/DOC/17_a_survey_on_privacy_preserving_schemes_in_vehicular_ad-hoc_networks.pdf
+ */
+ 
+Protection Goals {
+	
+	Authentication and Integrity,
+	Privacy and Confidentiality,
+	Data Consistency,
+	Information Availability,
+	Traceability and Revocation,
+	Efficiency
+},
+
+Attacks {
+	Attacks on Privacy {
+		Identity Revealing,
+		Location tracking 
+	}
+},
+
+Attackers {
+	/* No specific attackers are given */
+},
+
+Mitigations {
+	/* Only specific schemes are given, no real classification happens */
+}

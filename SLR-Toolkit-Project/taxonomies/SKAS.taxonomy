@@ -1,0 +1,80 @@
+/* BibTeX key: Sharma2021
+ * ID:         S36
+ * Authors:    Sparsh Sharma, Ajay Kaul, Suhaib Ahmed, Surbhi Sharma
+ * Title:      A detailed tutorial survey on VANETs: Emerging architectures, applications, security issues, and solutions
+ * URL:        https://doi.org/10.1002/dac.4905
+ */
+   
+Protection Goals { /* Section 2.3 */
+	Authentication,
+	Availability,
+	Integrity,
+	Privacy,
+	Nonrepudiation
+	
+	/* Confidentiality not included, but used in Table 8 (which omits Privacy and Nonrepudiation */
+},
+
+Attacks { /* mapped to protection goals and attackers in Table 8 */
+	Bush Telegraph attack,
+	Tunnel attack,
+	ID Disclosure,
+	Cheating with Sensor Information,
+	Privilege Escalation attack,
+	DHCP Starvation attack,
+	Default and Misconfiguration attack,
+	Virus or Worm Spreading,
+	Rogue Access Point,
+	Brute Force Attack,
+	Sleep Deprivation,
+	Man in the Middle attack,
+	Greedy Driver,
+	Social Attack,
+	Session Hijacking,
+	Hidden Vehicle attack,
+	Denial of Service { /* Section 5.1 */
+		Communication channel is attacked,
+		Nodes are attacked and overwhelmed,
+		Dropping of traffic
+	},
+	Distributed Denial of Service,
+	Black Hole Attack,
+	Worm Hole Attack,
+	Timing Attack { /* Section 5.15 */
+		Node to node timing attack,
+		Node to infrastructure timing attack
+	},
+	Sybil Attack { /* Figure 13 */
+		Sybil Identity Theft type {
+			Random Identity Theft,
+			Legitimate Node Identity Stealing
+		},
+		Communication type {
+			Direct, Indirect
+		},
+		Participation type {
+			Parallel, Individual
+		}
+	},
+	GPS or Location Spoofing,
+	
+	/* Section 5 additionally refers to the following types of attacks */
+	Spoofing attack, Alteration attack, Message suppression attack, Malware attack,
+		
+	/* Figure 11 additionally includes the following types of attacks */
+	Rogue RSU attack, Eavesdropping, Traffic analysis, Location Disclosure
+	
+},
+
+Attackers { /* distinguished in Table 8 */
+	Side {
+		Insider, Outsider
+	},
+	Activity {
+		Active, Passive
+	}
+},
+
+Mitigations {
+	/* security solutions reviewed per attack type in Section 6, but no systematic classification */
+}

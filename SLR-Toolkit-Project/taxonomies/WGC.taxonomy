@@ -1,0 +1,27 @@
+/* BibTeX key: Wang2020b
+ * ID:         S286
+ * Authors:    Qianpeng Wang, Deyun Gao, Du Chen
+ * Title:      Certificate Revocation Schemes in Vehicular Networks: A Survey
+ * URL:        https://doi.org/10.1109/ACCESS.2020.2970460
+ */
+Protection Goals {
+	Authenticity,
+	Anonymity,
+	Traceability
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Revocation Schemes {
+		Intermediate Authority-based revocation approach,
+		Vehicle-based revocation approach,
+		Other revocation approaches
+	}
+}

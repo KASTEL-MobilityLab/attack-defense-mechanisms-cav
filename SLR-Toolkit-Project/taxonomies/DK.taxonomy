@@ -1,0 +1,51 @@
+/* BibTeX key: Datta2019
+ * ID:         S318
+ * Authors:    Dipta Datta, Chavi Kapoor
+ * Title:      Security Constraints, Solutions and IDS In Vehicular Network: A Review
+ * URL:        https://thinkindiaquarterly.org/index.php/think-india/article/view/17130
+ */
+
+Protection Goals {
+	/* No Protection Goals were classified */
+},
+
+Attacks {
+
+	/* Section 4 */
+	Sybil attack {
+		Identity theft category {
+			Random identity theft,
+			Legitimate identity theft
+		},
+		Communication category,
+		Participation category
+	},
+	DoS attack,
+	Blackhole attack,
+	Wormhole attack,
+	Fake information attack,
+	Sensor tempering, /* sic! */
+
+
+	/* Table 1 refers to additional attacks (relation unclear) */
+
+	False alert,
+	Fake congestion, /* probably refers to "Sybil" (according to the description in the paper) */
+	False information, /* probably refers to "Fake information"*/
+	Packet drop	
+},
+
+Attackers {
+	/* No Attackers were classified */
+},
+
+Mitigations {
+	IDS {
+		Signature-based,
+		Watchdog-based,
+		Anomaly-based,
+		Cross-layer based,
+		Hybrid,
+		Honeypot based
+	}
+}

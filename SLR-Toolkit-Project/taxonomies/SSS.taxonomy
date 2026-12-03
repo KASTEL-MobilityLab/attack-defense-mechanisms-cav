@@ -1,0 +1,39 @@
+/* BibTeX key: Singh2015
+ * ID:         S153
+ * Authors:    Monika Singh, R. K. Singh, Shruti Saxena
+ * Title:      Routing Protocol and Security Issues for VANET (Vehicular Ad-Hoc Network): A Survey
+ * URL:        https://iopscience.iop.org/article/10.1088/1742-6596/2325/1/012042
+ */
+
+   
+Protection Goals {
+	Authentication,
+	Privacy,
+	Confidentiality,
+	Data integrity,
+	Availability,
+	Non repudiation 
+
+},
+
+Attacks {
+	General Attacks {
+		Denial of Service - DoS -,
+		Black hole,
+		Bogus Information attack
+	},
+	Position Based Attacks {
+		Location falsification,
+		Position Spoofing Attack,
+		Sybil Attack,
+		Masquerading
+	}
+},
+
+Attackers {
+	/* no classification */
+},
+
+Mitigations {
+	/* no classification */
+}

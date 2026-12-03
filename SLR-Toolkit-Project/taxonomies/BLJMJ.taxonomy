@@ -1,0 +1,143 @@
+/* BibTeX key: Bouchouia2023
+ * ID:         S168
+ * Authors:    Mohammed Lamine Bouchouia, Houda Labiod, Ons Jelassi, Jean-Philippe Monteuuis, Wafa Ben Jaballah, Jonathan Petit, Zonghua Zhang
+ * Title:      A survey on misbehavior detection for connected and autonomous vehicles
+ * URL:        https://doi.org/10.1016/j.vehcom.2023.100586
+ */
+
+/* A survey on misbehavior detection for connected and autonomous vehicles */  
+Protection Goals {
+	
+	/* Table 3-4 (misbehavior model) */	
+	Authenticity,
+	Integrity,
+	Non-Repudiation,
+	Confidentiality,
+	Availability,
+	Authorization,
+	Unlinkability,
+	Trustworthy 
+},
+
+Attacks {
+},
+/* Figure 2 */
+Intentional Misbehavior {
+	Physical {
+		Inside {
+			Hardware {
+				ECU,
+				Sensor,
+				Actuator,
+				Physical link,
+				OBD
+			}
+		},
+		Outside {
+			Surface components {
+				Sensor,
+				Entity parts
+			},
+			Environment {
+				Infrastructures
+			}
+		}
+	},
+	Non-Physic {
+		Inside {
+			Wireless connectivity {
+				Application,
+				Facility,
+				Network,
+				Access
+			}
+		},
+		Outside {
+			Ports and Software {
+				ECU,
+				Sensor,
+				Actuator
+			}
+		}
+	}
+},
+
+/* Figure 3 */
+Unintentional Misbehavior {
+	Item Fault {
+		Component Fault {
+			Software Fault {
+				Perception,
+				Calibration,
+				Bug
+			},
+			Tx fault,
+			Hardware Fault {
+				Residual,
+				Single Point,
+				Dual Point,
+				Multi Point
+			}
+		},
+		Misconfiguration
+	},
+	Design Fault {
+		Software,
+		Hardware
+	},
+	External Environment Fault {
+		Weather,
+		Human {
+			Neighboring vehicles,
+			VRUs,
+			Passengers,
+			Driver
+		},
+		Infrastructure {
+			Road infrastructure,
+			RSU
+		}
+	}
+},
+
+Attackers {
+	/* Table 3 (misbehavior model) */	
+	Motivation {
+		Thrill, Political gain, Financial gain, Damage
+	}
+},
+
+Mitigations {
+	/* Table 2 (Focused Detection methods) */
+	Node and data-centric techniques,
+	All detection mechanisms,
+	Local or cooperative non-ML detection,
+	Anomaly detection,
+	Security countermeasures,
+	Model of threats attacks vulnerability and their countermeasures,
+	Machine Learning,
+
+	
+	/* Figure 4 */
+	Misbehavior Detection {
+		Unsupervised {
+			Statistical,
+			Ensemble,
+			Reconstruction projection,
+			Domain,
+			Time series Regression,
+			CLustering,
+			Neighbor
+		},
+		Supervised {
+			Statistical,
+			Neural networks,
+			TreeEnsemble,
+			Neighbor
+		},
+		Reinforcement learning {
+			Model-free,
+			Model-based
+		}
+	}
+}

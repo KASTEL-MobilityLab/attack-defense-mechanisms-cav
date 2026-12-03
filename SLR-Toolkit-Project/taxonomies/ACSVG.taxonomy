@@ -1,0 +1,94 @@
+/* BibTeX key: Alladi2022
+ * ID:         S132
+ * Authors:    Tejasvi Alladi, Vinay Chamola, Nishad Sahu, Vishnu Venkatesh, Adit Goyal, Mohsen Guizani
+ * Title:      A Comprehensive Survey on the Applications of Blockchain for Securing Vehicular Networks
+ * URL:        https://doi.org/10.1109/COMST.2022.3160925
+ */
+   
+Protection Goals {
+	Blockchain-specific {
+		Decentralization,
+		Traceability via transparency,
+		Tamper proof,
+		Unforgeability,
+		Consensus mechanism
+	},
+	Network-specific {
+		Non-repudiation,
+		Privacy preservation {
+			Anonymity,
+			Unlinkability
+		},
+		Traceability via conditional privacy,
+		Wallet security,
+		Scalability,
+		Low latency and high throughput
+	},
+
+	Security Concerns { /* Table V */
+		Authenticity,
+		Confidentiality,
+		Physical security of IoV network resources,
+		Data loss,
+		Network stability,
+		Resource depletion
+	}
+	
+},
+
+Attacks {
+
+	/* Section IV-B */
+	Replay attack,
+	Man-in-the-Middle - MITM - attack,
+	Impersonation attack,
+	Privileged insider attack,
+	Spoofing attack,
+	Malicious Third Party - MTP - or bad-mouthing attack,
+	Ephemeral Secret-Key Leakage - ESL - or background analysis attack,
+	Sybil attack,
+	Denial of Service - DoS - attack,
+	Distributed Denial of Service - DDoS - attack,
+	Repudiation attack,
+	Eavesdropping attack,
+	Collusion attack {
+		Miner voting collusion,
+		Block verification collusion,
+		Collusion authentication fraud
+	},
+	Forgery attack,
+
+	/* Table IV */
+	SPoF - Single Point of Failure,
+	Repudiation attack,
+	Data tampering or modification attack,
+	MITM,
+	Block tampering attack,
+	Forgery attack,
+	Masquerade or impersonation attack,
+	Tracking attack,
+	Background analysis attack,
+	Ephemeral Secret Leakage - ESL,
+	Double claim attack
+
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* List of authentication techniques */
+	Mutual or Two-way authentication,
+	Anonymous authentication {
+		 Schemes based on symmetric cryptography,
+		 Scheme based on Public Key Infrastructure - PKI,
+		 Schemes based on identity-based signature,
+		 Schemes based on certificate-less signature,
+		 Schemes based on group signature
+	},
+	Certificate-based authentication,
+	Batch verification,
+	Zero Knowledge Proof - ZKP,
+	Threshold authentication
+}

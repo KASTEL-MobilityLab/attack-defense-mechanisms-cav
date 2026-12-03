@@ -1,0 +1,88 @@
+/* BibTeX key: Dibaei2020
+ * ID:         S114
+ * Authors:    Mahdi Dibaei, Xi Zheng, Kun Jiang, Robert Abbas, Shigang Liu, Yuexin Zhang, Yang Xiang, Shui Yu
+ * Title:      Attacks and defences on intelligent connected vehicles: a survey
+ * URL:        https://doi.org/10.1016/j.dcan.2020.04.007
+ */
+
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Privacy,
+	Availability
+},
+
+Attacks {
+
+	/* Section 3.2 */
+	Denial-of-Service - DoS attacks,
+	Black-hole attacks,
+	Replay attacks,
+	Sybil attacks,
+	Impersonation attacks,
+	Malware,
+	Falsified-information attack,
+	Timing attacks,
+
+	/* Table 4 */
+	DoS,
+	Eavesdropping,
+	Replay,
+	Impersonation,
+	Jamming,
+	Sybil,
+	Correlation,
+	Collusion,
+	Black-hole,
+	Falsified information,
+	Masquerade,
+	Selective forwarding,
+	Message injection,
+	Fuzzy,
+	Worm hole,
+	Probing,
+	Unauthorized access,
+	Control-flow,
+	XSS, 
+	Remote code execution,
+	Buffer overflow,
+	Malware - Bug,
+	Overwrite,
+	Data-flow,
+	Injection,
+	File inclusion
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+
+	/* Table 2 */
+	Blocking IP,
+	Adding sequence number,
+	Cryptography,
+	Firewall,
+	Reputation-based schemes,
+	Fixed data rate,
+
+	/* Section 4 */
+	Cryptography {
+		Symmetric encryption,
+		Asymmetric encryption,
+		Attribute-based encryption
+	},
+	Network security {
+		Signature-based detection,
+		Anomaly-based detection
+	},
+	Software vulnerability detection {
+		Static analysis,
+		Dynamic analysis,
+		Software testing,
+		Machine learning
+	},
+	Malware detection
+}

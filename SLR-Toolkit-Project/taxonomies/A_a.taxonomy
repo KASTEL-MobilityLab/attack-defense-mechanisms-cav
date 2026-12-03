@@ -1,0 +1,54 @@
+/* BibTeX key: Al-kahtani2012
+ * ID:         S125
+ * Authors:    Mohammed Saeed Al-kahtani
+ * Title:      Survey on security attacks in Vehicular Ad hoc Networks (VANETs)
+ * URL:        https://doi.org/10.1109/ICSPCS.2012.6507953
+ */
+   
+Protection Goals {
+	Authentication,
+	Data Verification,
+	Availability,
+	Data Integrity,
+	Non-repudiation,
+	Privacy,
+	Real-time constraints
+},
+
+Attacks {
+	Bogus Information,
+	Denial of Service - DoS,
+	Masquerade,
+	Black Hole Attack,
+	Malware and Spam,
+	Timing Attack,
+	Global Positioning System - GPS Spoofing,
+	Man in the Middle Attack - MiMA,
+	Sybil Attack,
+	Wormhole Attack,
+	Illusion Attack,
+	Purposeful and Intentional Attack,
+	Impersonation Attack
+},
+
+Attackers {
+	Identity {
+		Insiders,
+		Outsiders
+	},
+	Intention {
+		Malicious,
+		Rational
+	},
+	Method {
+		Active,
+		Passive
+	}
+},
+
+Mitigations {
+	Public Key Approaches,
+	Symmetric and Hybrid Approaches,
+	Certificate Revocation Approaches,
+	ID-based Cryptography
+}

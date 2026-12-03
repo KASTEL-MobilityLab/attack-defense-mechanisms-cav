@@ -1,0 +1,40 @@
+/* BibTeX key: Azam2022
+ * ID:         S165
+ * Authors:    Farooque Azam, Sunil Kumar, Neeraj Priyadarshi
+ * Title:      Privacy and Authentication Schemes in VANETS Using Blockchain: A Review and a Framework to Mitigate Security and Privacy Issues
+ * URL:        https://doi.org/10.1007/978-981-19-2184-1_6
+ */
+
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Focus on VANET */
+	Sybil attack,
+	Denial of Service - DoS,
+	Replay attack,
+	Modification attack,
+	Location tracking
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+
+	Authentication Schemes in VANET { /* Section 3.3 */
+		Public Key Infrastructure-based Authentication,
+		Group Signature-Based Authentication,
+		Identity-Based Authentication
+
+	},
+	Blockchain { /* Section 4.4 about blockchain in general */
+		Public,
+		Private,
+		Consortium,
+		Hybrid
+		/* Consensus protocols are further classified in Fig. 7 */
+	}
+}

@@ -1,0 +1,42 @@
+/* BibTeX key: Abdulkader2017
+ * ID:         S197
+ * Authors:    Zaid A. Abdulkader, Azizol Abdullah, Mohd Taufik Abdullah, Zuriati Ahmad Zukarnain
+ * Title:      Vehicular Ad Hoc Networks and Security Issues: Survey
+ * URL:        https://doi.org/10.5539/mas.v11n5p30
+ */
+   
+Protection Goals {
+	/* Security prerequisites */
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Availability,
+	Access Control
+},
+
+Attacks {
+	/* VANET Security Attacks */
+	Sybil Attacks,
+	Node Impersonation Attacks,
+	Messaging Suppression,
+	Black Hole Attacks,
+	Malware Attack,
+	Eavesdropping,
+	Machine-in-the-Middle Attacks,
+	Misleading Information,
+	DoS Attacks,
+	DDoS Attacks,
+	Wormhole Attacks,
+	Timing Attacks,
+	Masquerades,
+	GPS Spoofing,
+	Illusion Attacks
+},
+
+Attackers {
+	/* No attackers given */
+},
+
+Mitigations {
+	/* No mitigations given */
+}

@@ -1,0 +1,50 @@
+/* BibTeX key: Islam2023
+ * ID:         S31
+ * Authors:    Taminul Islam, Md. Alif Sheakh, Anjuman Naher Jui, Omar Sharif, Md Zobaer Hasan
+ * Title:      A review of cyber attacks on sensors and perception systems in autonomous vehicle
+ * URL:        https://doi.org/10.1016/j.ject.2024.01.002
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	Security Threats towards machine learning { /* Figure 6 */
+		In the perspective of the influence on classifiers {
+			Causative attack,
+			Exploratory attack 
+		},
+		In the perspective of the security violation {
+			Integrity attack,
+			Availability attack,
+			Privacy violation attack
+		},
+		In the perspective of the attack specificity {
+			Targeted attack,
+			Indiscriminate attack
+		}
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations { /* Table 4 and Section 3, to be discussed if these are classes or specific approaches (such as RONI?) */
+	Reject on Negative impact - RONI,
+	Adversarial training,
+	Defence distillation,
+	Ensemble method,
+	Differential privacy,
+	Homomorphic encryption
+	/* Section 3.3 also refers to CAN intrusion detection systems but does not integrate them into any classification */
+
+	/* Section 3.4 and Figure 5 also refer to defensive techniques employed in machine learning, again without any integration into a classification:
+	 * 
+	 * Data Sanitization, 
+	 * Algorithm Robustness Enhancement,
+	 * Security Assessment Mechanism,
+	 * Privacy Preserving Techniques
+	 * 
+	 */
+}

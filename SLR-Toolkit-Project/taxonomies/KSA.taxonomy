@@ -1,0 +1,29 @@
+/* BibTeX key: Kalaiarasy2019
+ * ID:         S74
+ * Authors:    C. Kalaiarasy, N. Sreenath, A. Amuthan
+ * Title:      Location Privacy Preservation in VANET using Mix Zones - A survey
+ * URL:        https://doi.org/10.1109/ICCCI.2019.8822028
+ */
+
+/* Focus of the paper on Location Privacy Preservation in VANET */
+ 
+Protection Goals { /* separated in Section II */
+	Privacy,
+	Location Privacy
+},
+
+Attacks {
+	/* no classification of attacks */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* against location privacy issues, distinguished in Section II.B */
+	Pseudonyms,
+	K-anonymity,
+	Group signature,
+	Silent period,
+	Mix-zone
+}

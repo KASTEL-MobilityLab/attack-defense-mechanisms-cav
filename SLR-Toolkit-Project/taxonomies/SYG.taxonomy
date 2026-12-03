@@ -1,0 +1,135 @@
+/* BibTeX key: Sharma2020
+ * ID:         S19
+ * Authors:    Vishal Sharma, Ilsun You, Nadra Guizani
+ * Title:      Security of 5G-V2X: Technologies, Standardization, and Research Directions
+ * URL:        https://doi.org/10.1109/MNET.001.1900662
+ */
+ 
+ /* They do not give protection goals, but Use Cases for Security in V2X
+  * They go into detail about the V2X architecture.  
+  * 
+  * A list of research challenges is given, which do not really match into any of our categories.
+  */
+   
+Protection Goals {
+	/* No protection goals extracted */
+},
+
+Attacks {
+	/* Given as attacks and threats, they also give subtypes for some attacks 
+	 * The types are sometimes more broad and sometimes relatively specific attack types 
+	 * If we go by the notion of types I think it should be in here, however some of the "types" are pretty specific.
+	 * 
+	 * There are also different other places where attacks are mentioned 
+	 * - Figure 5 has research directions and security issues, which do not match with the attacks form the table
+	 */
+	Authentication and Authorization Attacks {
+		Brute Force,
+		Weak Validation,
+		Access Violation,
+		Session Control,
+		Broken Authentication,
+		ACL Modification /* Access control list */
+	},
+	Malicious Node Attacks {
+		Black Hole,
+		Grey Hole,
+		Sink Hole
+	},
+	Certificate Forgery {
+		Replication,
+		Duplication,
+		Modification,
+		Alteration
+	},
+	Channel Interference {
+		Noise,
+		Jamming,
+		Signal Storming,
+		Covert Channels,
+		Overt Channels
+	},
+	Cipher or Plain Text Attacks {
+		Known,
+		Chosen
+	},
+	Data Deletion or Disclosing or Forgery or Distribution {
+		Replication,
+		Duplication,
+		Modification,
+		Alteration
+	},
+	De-Synchronization Attacks {
+		TCP De-Synchronization,
+		DNS poisoning,
+		Port identification,
+		ICMP attacks
+	},
+	D-Dos Attacks {
+		UDP Flood,
+		SYN Flood,
+		Ping of Death
+	},
+	Fabrication Attacks {
+		Falsified Information Injection,
+		Falsified Sensor readings and Misinterpretations
+	},
+	Terminal Attacks {
+		Hidden,
+		Exposed
+	},
+	Key Exploitation,
+	Message Modification and Tampering {
+		Content Modification and Header Modification,
+		SQL Injections,
+		Code obfuscation
+	},
+	Network Stalking and Penetration Attacks {
+		Sniffing,
+		Forensics,
+		Spoofing,
+		Spamming
+	},
+	Reprogramming Attacks {
+		Cloning Attacks,
+		Code Obfuscation,
+		XXS scripting
+	},
+	Resource Depletion Attacks,
+	Routing Attacks {
+		Topology-based,
+		Resources-based,
+		Traffic-based
+	},
+	Service based network Prevention and Session Hijacking,
+	Side Channel Attacks {
+		Cache Attack,
+		Timing Attack,
+		Power-monitoring Attack and Electromagnetic Attack,
+		Acoustic Attack
+	},
+	Zero-day {
+		Exterior,
+		Interior
+	},
+	Timing Attacks {
+		Message Connect,
+		Services-Access based,
+		Ranged-based,
+		Replay Attacks
+	},
+	Tunneling Attacks {
+		ICMP,
+		DNS,
+		Port,
+		HTTP
+	}
+},
+
+Attackers {
+	/* No attacker categories mentioned */
+},
+
+Mitigations {
+	/* No mitigation categories mentioned. */
+}

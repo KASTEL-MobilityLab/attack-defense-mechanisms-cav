@@ -1,0 +1,99 @@
+/* BibTeX key: Murugesan2022
+ * ID:         S207
+ * Authors:    Pandiyanathan Murugesan, Udayabalan Balasingam, P. Dhavakumar, S. Ashwini, Nanda Ashwin, R. Swetha
+ * Title:      A Comprehensive Survey of the Security Issues, Attacks and Trust & Reputation Based Solutions towards VANET
+ * URL:        https://www.proquest.com/openview/b71f14331c261620d692106d0a241f79/1?cbl=2035897 pq-origsite=gscholar parentSessionId=u3BZPDvp7bM7ixf5z8KtNp
+ */
+ 
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authenticity,
+	Non-Repudiation,
+	Authentication
+},
+
+Attacks {
+	/* VANET Attacks */
+	False Identity Based {
+		Sybil Attack,
+		Denial of Service,
+		Distributed Denial of Service,
+		GPS Spoofing,
+		Spamming,
+		Impersonation,
+		Certificate Replication,
+		False Message Injection, /* -> from Graphic/Text but not in Table */ 
+		Message Tampering Attack /* Only in table */,
+		Bogus Information Attack /* Only in table */,
+		Session Hijacking Attack /* Only in table, perhaps represents false message injection which refers to session hijacking */,
+		Repudiation Attack /* Only in table */,
+		Illusion Attack,
+		Key or Certificate Revocation Attack
+	},
+	Message Disruption Based {
+		Blackhole Attack,
+		Greyhole Attack,
+		Wormhole Attack,
+		Sinkhole Attack,
+		Replay Attack,
+		Social Attack,
+		Timing Attack
+	},
+	Monitoring Based {
+		Snooping,
+		Eavesdropping,
+		Man in the Middle Attack,
+		Home Attack,
+		Disclosure Attack
+	},
+	Trust Exploitation Based {
+		Whitewash Attack,
+		On-Off Attack,
+		Good or Bad Mouthing Attack
+	}
+},
+
+Attackers {
+	/* No attackers given */
+},
+
+Mitigations {
+	Trust Management Schemes {
+		Entity centric {
+			Individual {
+				Misbehavior Detection
+			},
+			Collective {
+				Reputation System
+			}
+		},
+		Data centric {
+			Individual {
+				Plausibility
+			},
+			Collective {
+				Consistency
+			} 
+		}
+	},
+	/* Different Trust and Reputation Systems are given*/
+	Trust and Reputation System {
+		Statistical,
+		Subjective Model,
+		Collaborative,
+		Behavior-Based,
+		Game Theory-Based,
+		Clustering Based,
+		Probability-Based,
+		Soft Computing Based,
+		Routing Based,
+		Entity Based,
+		Data-Centric,
+		Heuristic-Based,
+		Pervasive Based,
+		RSU and Beacon Based,
+		Intrusion Aware Based
+	}
+}

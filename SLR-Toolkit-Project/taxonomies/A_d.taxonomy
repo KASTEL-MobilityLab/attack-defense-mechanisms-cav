@@ -1,0 +1,114 @@
+/* BibTeX key: Abassi2019
+ * ID:         S320
+ * Authors:    Ryma Abassi
+ * Title:      VANET security and forensics: Challenges and opportunities
+ * URL:        https://doi.org/10.1002/wfs2.1324
+ */
+Protection Goals {
+	 Data {
+	 	Authentication,
+	 	Confidentiality,
+	 	Nonrepudiation,
+	 	Forgery,
+	 	Resistance against tempering,
+	 	Data verification and integrity
+	 },
+	 Vehicle {
+	 	Privacy and anonymity,
+	 	Access control,
+	 	ID traceability,
+	 	Impersonation,
+	 	Revocability,
+	 	Liability identification
+	 },
+	 Network {
+	 	Scalability,
+	 	Availability,
+	 	Anti-jamming,
+	 	Flexibility
+	 }
+},
+
+Attacks {
+	Confidentiality {
+		Eavesdropping
+	},
+	Integrity {
+		Injection of erroneous messages,
+		Message suppression or alteration,
+		Message tampering,
+		Illusion attack,
+		Timing attack
+	},
+	Authentication and privacy {
+		Message spoofing,
+		Message replay attack,
+		Replay,
+		Impersonation attack,
+		Movement tracking,
+		Sybil attack,
+		Cheating with position info,
+		ID disclosure,
+		Usurpation of the identity of a node
+	},
+	Availability and privacy {
+		DoS,
+		Malware,
+		Spamming,
+		Black hole attack,
+		Gray hole attack,
+		Greedy attack,
+		Tracking
+	}
+},
+
+Attackers {
+	Method {
+		Passive,
+		Active
+	},
+	Membership {
+		Internal,
+		External
+	},
+	Motivation {
+		Rational,
+		Malicious
+	},
+	Scope {
+		Local,
+		Extended
+	}
+},
+
+Mitigations {
+	Eavesdropping and tracking {
+		Anonymous keys exchanging,
+		Pseudonyms,
+		Group signatures
+	},
+	Timing and replay attacks {
+		Time Stamping mechanism
+	},
+	Message tampering {
+		Similarity algorithm,
+		challenge-response algorithm
+	},
+	Illusion attack {
+		Plausibility Validation Network
+	},
+	Sybil attack {
+		Position verification through the estimation of the signal strength
+	},
+	Node impersonation {
+		Authentication using digital certificates, 
+		Authentication using variable MAC and IP addresses for communications
+	},
+	DoS {
+		Digital signature,
+		trust
+	},
+	Malware and spamming {
+		Digital signature and trusted hardware
+	}
+}

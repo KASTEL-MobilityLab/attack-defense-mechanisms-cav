@@ -1,0 +1,43 @@
+/* BibTeX key: Saxena2017
+ * ID:         S105
+ * Authors:    Chirag Saxena, Danish Ather
+ * Title:      Security Challenges and Issues in Vehicular Ad-Hoc Network (VANET): A Review
+ * URL:        http://icac.tmu.ac.in/wp-content/uploads/2021/01/A117.pdf
+ */
+   
+Protection Goals {
+	Authenticity,
+	Availability,
+	Confidentiality
+},
+
+Attacks {
+	Availability {
+		Denial of Service,
+		Broadcasting Tampering,
+		Spamming,
+		Black hole attack
+	},
+	Authenticity {
+		Global Positioning System Spoofing,
+		Position Faking,
+		Message Tampering,
+		Tunnelling
+	},
+	Confidentiality {
+		/* No further classification of corresponding attacks.
+		 * Instead, the following description is given:
+		 * 
+		 * "Messages exchanges between nodes are open in VANET to confidentiality 
+		 * or attack with illegitimate collection of message through passive attacks"
+		 */
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	/* No mitigations classified */
+}

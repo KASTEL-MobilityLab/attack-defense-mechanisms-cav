@@ -1,0 +1,42 @@
+/* BibTeX key: Gaur2021
+ * ID:         S151
+ * Authors:    Sakshi Gaur, Amit Sanghi
+ * Title:      Vehicular Adhoc Network Black Hole Attack Analysis Survey Paper
+ * URL:        https://www.researchmanuscripts.com/July2021/82.pdf
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Focus on black hole attack on VANET */
+	Sybil attack {
+		Attack Method {
+			Identity theft,
+			Identity created
+		},
+		Attack Type {
+			Direct,
+			Indirect
+		},
+		Attack Timing {
+			Actively,
+			Passively
+		}
+	},
+	Gray-hole attack,
+	Passive attacks {
+		Traffic Monitoring,
+		Eavesdropping,
+		Traffic analysis
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

@@ -1,0 +1,33 @@
+/* BibTeX key: Kaur2016b
+ * ID:         S167
+ * Authors:    Supinder Kaur, Anil Kumar
+ * Title:      Techniques to isolate sybil attack in VANET-A review
+ * URL:        https://doi.org/10.1109/ICEEOT.2016.7754777
+ */
+
+   
+Protection Goals {
+	High Mobility,
+	Real-time Guarantee,
+	Privacy and Authentication,
+	Location Awareness,
+	Delay in VANET
+},
+
+Attacks {
+	/* Focus on VANET */
+	Denial of Service Attack,
+	Distributed Denial of Service Attack,
+	GPS Spoofing,
+	Timing Attack,
+	Sybil Attack
+
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

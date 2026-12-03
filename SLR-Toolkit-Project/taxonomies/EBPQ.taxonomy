@@ -1,0 +1,39 @@
+/* BibTeX key: Engoulou2014
+ * ID:         S274
+ * Authors:    Richard Gilles Engoulou, Martine Bellaïche, Samuel Pierre, Alejandro Quintero
+ * Title:      VANET security surveys
+ * URL:        https://doi.org/10.1016/j.comcom.2014.02.020
+ */
+Protection Goals {
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Availability,
+	Access Control
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers { /* Section 7 */
+	/* Distinctive features not explicitly named, names below borrowed from #1195 */
+	Identity {
+		Outsider,
+		Insider
+			/* Authenticated node, which is a full member of the network, and the holder of an authenticated public key */
+			/* Industrial insiders, which can be mechanical units or entities in the assembly chain of the automobile industry */
+	},
+	Intention {
+		Malicious,
+		Rational
+	},
+	Method {
+		Active,
+		Passive
+	}
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

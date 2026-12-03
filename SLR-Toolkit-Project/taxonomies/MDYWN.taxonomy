@@ -1,0 +1,80 @@
+/* BibTeX key: Mahmood2021
+ * ID:         S161
+ * Authors:    Jabar Mahmood, Zongtao Duan, Yun Yang, Qinglong Wang, Jamel Nebhen, Muhammad Nasir Mumtaz Bhutta
+ * Title:      Security in Vehicular Ad Hoc Networks: Challenges and Countermeasures
+ * URL:        https://doi.org/10.1155/2021/9997771
+ */
+   
+Protection Goals {
+	Availability,
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Nonrepudiation,
+	Pseudonymity,
+	Privacy,
+	Scalability,
+	Mobility,
+	Data Verification,
+	Access Control,
+	Key Management,
+	Location Verification
+},
+
+Attacks {
+	Attacks on the Physical Layer of VANETs {
+		Eavesdropping Assault,
+		Denial of Service Assault,
+		Distributed Denial of Service Assault,
+		Illusion Assault,
+		Message Modification or Alteration,
+		Jamming Assault
+	},
+	Other Attacks in VANETs {
+		Sybil Assault,
+		Node Impersonation Assault,
+		Black Hole Assault,
+		Worm Hole Assault,
+		Gray Hole Assault,
+		Masquerading Assault,
+		Global Positioning System Spoofing Assault,
+		Brute Force Assault
+	}
+},
+
+Attackers {
+	Capability {
+		Active,
+		Passive
+	},
+	Attack Surface {
+		Insider,
+		Outsider
+	},
+	Intention {
+		Malicious,
+		Rational
+	},
+	Scope {
+		Local,
+		Extended
+	}
+},
+
+Mitigations {
+	VANET routing protocols {
+		Topology-based {
+			Proactive {
+				Distance vector,
+				Link state
+			},
+			Reactive,
+			Hybrid
+		},
+		Position-based {
+			Nondelay Tolerant Network,
+			Delay Tolerant Network,
+			Hybrid Protocol
+		}
+	}
+}

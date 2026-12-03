@@ -1,0 +1,56 @@
+/* BibTeX key: AbuTalib2018
+ * ID:         S296
+ * Authors:    Manar AbuTalib, Sohail Abbas, Qassim Nasir, Mohamad Fouzi Mowakeh
+ * Title:      Systematic literature review on Internet-of-Vehicles communication security
+ * URL:        https://doi.org/10.1177/1550147718815054
+ */
+Protection Goals {
+	Integrity,
+	Authenticity,
+	Confidentiality,
+	Availability
+},
+
+Attacks {
+	Integrity {
+		Message tampering,
+		Masquerading,
+		Black hole,
+		Gray hole,
+		Fabrication,
+		Malware
+	},
+	Authenticity {
+		Sybil Attack,
+		Message tampering,
+		Masquerading,
+		GPS spoofing,
+		Black hole,
+		Worm hole,
+		Gray hole,
+		Fabrication,
+		Replay attack,
+		Malware
+	},
+	Confidentiality {
+		Eavesdropping,
+		ID Disclosure,
+		Traffic analysis,
+		Malware
+	},
+	Availability {
+		Denial of Service,
+		Black Hole,
+		Gray hole,
+		Spamming,
+		Jamming and malware
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No structured representation of mitigations */
+}

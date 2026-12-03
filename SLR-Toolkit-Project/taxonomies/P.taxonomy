@@ -1,0 +1,35 @@
+/* BibTeX key: Preetha2020
+ * ID:         S253
+ * Authors:    M. Preetha, E. Pavithra, P. Sudharshna, S. Rakshini
+ * Title:      A Survey of Sybil Attack Detection in VANETs
+ * URL:        https://doi.org/10.33564/ijeast.2020.v04i11.047
+ */
+   
+Protection Goals {
+	/*no classification was found in the paper. */
+},
+
+Attacks {
+	Bogus information,
+	Cheating with sensor information,
+	ID disclosure,
+	Denial of Service,
+	Replaying and dropping packets,
+	Hidden vehicle,
+	Worm hole attack,
+	Sybil attack {
+		/*direct attack, 
+		indirect attack*/
+	}
+},
+
+Attackers { 
+	/*no classification was found in the paper. */
+},
+
+Mitigations {
+	Sybil attack prevention {
+		different power to different members,
+		cost to create an identity
+	}
+}

@@ -1,0 +1,46 @@
+/* BibTeX key: Ometov2019
+ * ID:         S209
+ * Authors:    Aleksandr Ometov, Sergey Bezzateev, Vadim Davydov, Anna Shchesniak, Pavel Masek, Elena Simona Lohan, Yevgeni Koucheryavy
+ * Title:      Positioning Information Privacy in Intelligent Transportation Systems: An Overview and Future Perspective
+ * URL:        https://doi.org/10.3390/s19071603
+ */
+   
+Protection Goals {
+	/* No specific goals */
+},
+
+Attacks { /* ... against location data exchange in Intelligent Transportation Systems (Section 5) */
+	Security Threats {
+		Conventional and Infrastructure-Related Attacks  {
+			Machine-in-the-middle Attack,
+			Replay Attack,
+			Sybil Node or Rogue AP,
+			Jamming Attack,
+			Passive Eavesdropping Attack,
+			Message Modification Attack,
+			Key or Certificate Replication
+		},
+		Attacks Related to Distributed Operation {
+			Congestion Attacks,
+			Repudiation Attacks,
+			Routing Loop Attack,
+			Sinkhole Attack,
+			Wormhole Attack
+		}
+	},
+	
+	Privacy Threats {
+		Unauthorized Use of Location Data and Location-based Services,
+		Disclosure of Unwanted Information,
+		Tracking Malware Applications,
+		Scrambler Attack
+	}
+},
+
+Attackers {
+	/* No specific Attackers given */
+},
+
+Mitigations {
+	/* No specific mitigations */
+}

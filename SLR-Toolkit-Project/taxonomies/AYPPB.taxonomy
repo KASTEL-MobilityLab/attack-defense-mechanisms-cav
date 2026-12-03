@@ -1,0 +1,61 @@
+/* BibTeX key: Azam2021
+ * ID:         S42
+ * Authors:    Farooque Azam, Sunil Kumar Yadav, Neeraj Priyadarshi, Sanjeevikumar Padmanaban, Ramesh C. Bansal
+ * Title:      A Comprehensive Review of Authentication Schemes in Vehicular Ad-Hoc Network
+ * URL:        https://doi.org/10.1109/ACCESS.2021.3060046
+ */
+   
+Protection Goals { /* Table 2-3 */
+	 Entity authentication,
+	 Message authentication,
+	 Traceability,
+	 Non-repudiation,
+	 Privacy,
+	 Low communication,
+	 Low computational, /* overhead? */
+	 Un-linkability,
+	 Un-observability,
+	 Conditional Privacy, 
+	 Scalability
+},
+
+Attacks {
+	Impersonation attack,
+	Modification attack,
+	Replay attack,
+	Bogus information attack,
+	Sybil attack,
+	ID disclosure attack,
+	Location tracking,
+	Denial of Service
+},
+
+Attackers {
+	active attacker,
+	passive attacker,
+	insider attacker,
+	outsider attacker,
+	malicious attacker,
+	rational attacker,
+	local attacker,
+	extended attacker
+},
+
+Mitigations {
+	Authentication Schemes in VANET {
+		Cryptography {
+			Asymmetric,
+			Symmetric,
+			ID-Based
+		},
+			Signature {
+			Single-User Signature,
+			Group Signature
+			},
+			Verification {
+			Cooperative Verification,
+			Batch Verification
+			}
+	}
+	
+}

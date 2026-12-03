@@ -1,0 +1,24 @@
+/* BibTeX key: MaryAnita2016
+ * ID:         S188
+ * Authors:    E.A. Mary Anita, J. Jenefa
+ * Title:      A survey on authentication schemes of VANETs
+ * URL:        https://doi.org/10.1109/ICICES.2016.7518946
+ */
+
+/* Authentication Schemes of VANET */
+
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* No attacks given */
+},
+
+Attackers {
+	/* No attackers given */
+},
+
+Mitigations {
+	/* No mitigations classified */
+}

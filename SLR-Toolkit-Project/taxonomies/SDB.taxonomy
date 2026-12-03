@@ -1,0 +1,79 @@
+/* BibTeX key: Saed2019
+ * ID:         S50
+ * Authors:    Mustafa Saed, Kevin Daimi, Samar Bayan
+ * Title:      A Survey of Autonomous Vehicle Technology and Security
+ * URL:        https://www.thinkmind.org/library/VEHICULAR/VEHICULAR_2019/vehicular_2019_3_30_30078.html
+ */
+Protection Goals {
+	Privacy and Anonymity,
+	Availability,
+	Authorization,
+	Data Confidentiality,
+	Data Integrity,
+	Authentication {
+		User Authentication,
+		Source Authentication,
+		Location Authentication
+	},
+	Traceability and revocation {
+		track malicious entities
+	}
+},
+
+Attacks {
+	Attacks in AV {
+		Physical Attacks {
+			Invasive Attacks {
+				Side Channel Attack,
+				Clock Glitch Attack,
+				Power Glitch Attack
+			},
+			Non-Invasive Attack {
+				Code Modification,
+				Code Injection,
+				Packet Sniffing,
+				In-vehicle Spoofing
+			}
+		},
+		Remote Access Attacks {
+			Signal Spoofing,
+			Malware Injection,
+			Fault Injection Query
+		}
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	AV Defenses {
+		Preventive Defenses {
+			Secure Communication,
+			Authentication {
+				User,
+				In-Vehicle
+			},
+			Firewall
+		},
+		Active Defenses {
+			Security Monitoring,
+			Adaptive Security
+		},
+		Collaborative Defenses {
+			Cloud Computing
+		},
+		Passive Defenses {
+			Detection {
+				Anti-Malware,
+				Intrusion Detection
+			},
+			Response {
+				Nullification,
+				Isolation
+			},
+			Recover
+		}
+	}
+}

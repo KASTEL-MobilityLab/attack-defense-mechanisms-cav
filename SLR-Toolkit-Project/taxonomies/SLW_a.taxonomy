@@ -1,0 +1,91 @@
+/* BibTeX key: Sheikh2020
+ * ID:         S194
+ * Authors:    Muhammad Sameer Sheikh, Jun Liang, Wensong Wang
+ * Title:      Security and Privacy in Vehicular Ad Hoc Network and Vehicle Cloud Computing: A Survey
+ * URL:        https://doi.org/10.1155/2020/5129620
+ */
+
+Protection Goals {
+	/* VANETs "Security Services" from Chapter 8 and Figure 10*/
+	Availability,
+	Confidentiality,
+	Authentication,
+	Data Integrity,
+	Nonrepudiation
+	
+	
+},
+
+Attacks {
+	/* Threats and Attack of VANETs Chapter 2 Overview */
+	VANETs {
+		Attack on Communication {
+			Certificate replication attack,
+			Eavesdropping attack,
+			Privacy attack
+		},
+		
+		Attack on Safety Applications {
+			Denial of Service attacks,
+			Jamming attack,
+			Platooning attack,
+			Betrayal attack
+		},
+		
+		Attack on Infotainment Applications {
+			Illusion attack,
+			Inject message attack /* Name in table 1: Replayed, altered, and injected message attack */
+		}
+	},
+	
+	/* Location Privacy in VANETs Chapter 3 */
+	Location Privacy in VANETs { Tracking Attack },
+	
+	/* Other Attacks that are not in the initial list, but are given in later in Table 1 
+	 * From chapter 4 - Table 1 */
+	Trust Management for VANETs {
+		Betrayal attack,
+		Replayed altered and injected message attack,
+		Illusion attack,
+		Masquerading attack,
+		Impersonation attack,
+		Sybil attack,
+		GPS position fake attack,
+		Timing attack,
+		Black hole attack,
+		Gray hole attack,
+		Certificate replication attack,
+		Eavesdropping attack,
+		Tracking and tracing attacks,
+		Denial of service attack,
+		Jamming attack,
+		Coalition and platooning attack
+	},
+	
+	/* Chapter 8 and Figure 10 */
+	Vehicular cloud security and privacy threats {
+		Denial of service,
+		Identity spoofing,
+		Message tampering,
+		Information disclosure,
+		Sybil attack
+	}
+	
+},
+
+Attackers {
+	/* No classification for attackers given */
+},
+
+Mitigations {
+	/* Categorisation into different trust models
+	 * Also the categories trust-based and cryptography-based are assigned to attacks in table 1
+	 */
+	 /* Section 4.2 */
+	 Model for Trust Management {
+	 	Entity-Oriented Trust Model,
+	 	Data-Oriented Trust Model,
+	 	Hybrid Trust Model,
+	 	Different Trust Establishment Model
+	 }
+}

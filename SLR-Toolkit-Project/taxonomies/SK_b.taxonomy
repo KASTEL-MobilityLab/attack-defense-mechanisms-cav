@@ -1,0 +1,101 @@
+/* BibTeX key: Sharma2018
+ * ID:         S34
+ * Authors:    Sparsh Sharma, Ajay Kaul
+ * Title:      A survey on Intrusion Detection Systems and Honeypot based proactive security mechanisms in VANETs and VANET Cloud
+ * URL:        https://doi.org/10.1016/j.vehcom.2018.04.005
+ */
+   
+   
+Protection Goals {
+	/* Goal violation from table 1 */
+	Integrity,
+	Confidentiality,
+	Availability,
+	Authentication
+},
+
+Attacks {
+	/* Attacks are also classified by insider or outsider and active or passive attacker (see Attacker dimension below).
+	 * There is also the info if it is an Integrity, Confidentiality, Availability or Authentication violation.
+	 */
+	Denial of Service attack {
+		Attacking the Communication Channel,
+		Attacking and overwhelming the Node,
+		DOS attack by dropping the traffic
+	},
+	Distributed Denial of Service attack,
+	Hidden vehicle attack,
+	Tunnel attack,
+	Tampering with sensor information,
+	ID disclosure,
+	Wormhole attack,
+	Blackhole attack,
+	Brush telegraph attack,
+	Location spoofing or global positioning system spoofing,
+	Spoofing attack,
+	Privilege escalation attack,
+	Alternation attack,
+	Sybil attack {
+		/* Distinction in Figure 2 */
+		Sybil Identity Theft type {
+			Random Identity Theft,
+			Legitimate Node Identity Stealing
+		},
+		Communication type {
+			Direct,
+			Indirect
+		},
+		Participation type {
+			Parallel,
+			Individual
+		}
+	},
+	Timing attack {
+		Node to Node Timing Attack,
+		Node to Infrastructure Timing Attack
+	},
+	Social attack,
+	Message suppression attack,
+	Malware attack,
+	Greedy driver attack,
+	Rogue RSU clone attack
+},
+
+Attackers { /* Table 1, distinctive features not explicitly named, reused from #1195 */
+	Identity {
+		Insider, Outsider
+	},
+	Method {
+		Active, Passive
+	}
+},
+
+Mitigations {
+	/* IDS, Figure 8 */
+	Intrusion Detection System {
+		Reaction Type {
+			Active IDS,
+			Passive IDS,
+			Real time detection IDS
+		},
+		Validation Strategy {
+			Simulation,
+			Empirical,
+			Hypothetical,
+			Theoretical
+		},
+		Detection Methodology {
+			Signature based,
+			Anomaly based,
+			Cross Layer based,
+			Watchdog based,
+			Hybrid IDS
+		},
+		Deployment Location {
+			Centralized RSU based IDS,
+			Distributed Individual Node IDS,
+			Cluster Head based,
+			Hybrid IDS
+		}
+	}
+}

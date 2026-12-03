@@ -1,0 +1,46 @@
+/* BibTeX key: Balador2022
+ * ID:         S220
+ * Authors:    Ali Balador, Alessandro Bazzi, Unai Hernández-Jayo, Idoia de la Iglesia, Hossein Ahmadvand
+ * Title:      A survey on vehicular communication for cooperative truck platooning application
+ * URL:        https://doi.org/10.1016/j.vehcom.2022.100460
+ */
+   
+Protection Goals {
+	/* from text in 
+	confidentiality, 
+	integrity of information, 
+	service availability, 
+	trustability,
+	revocability, 
+	non repudiation, 
+	privacy*/
+},
+
+Attacks {
+	/* from text in 6.1
+	related to modification of the infrormation exchanged among vehicles {
+		spoofing,
+		Sybil atttack,
+		replay attack,
+		data injection
+	},
+	causing simple or distributed denial of service {
+		radio jamming,
+		MAC protocol violation
+	},
+	acting on the software or hardware of the truck {
+		intruding internal network,
+		origin false information through misbehaving sensors
+	}*/
+},
+
+Attackers {
+	/*external, 
+	internal*/
+},
+
+Mitigations {
+	Detecting DOS or DDOS
+	/*other attacks form outsiders,
+	attacks form insiders*/
+}

@@ -1,0 +1,40 @@
+/* BibTeX key: Manjunath2014
+ * ID:         S316
+ * Authors:    P. S. Manjunath, Narayana Reddy
+ * Title:      A Review on Security and Challenges for Vehicular Ad Hoc Networks
+ * URL:        https://www.ijetae.com/files/Volume4Issue5/IJETAE_0514_13.pdf
+ */
+Protection Goals {
+	Availability,
+	Authenticity,
+	Confidentiality
+},
+
+Attacks {
+	Availability {
+		Denial of Service Attack,
+		Broadcast Tampering,
+		Malware,
+		Spamming,
+		Black Hole Attack 
+	},
+	Authenticity {
+		Masquerading,
+		Replay Attack,
+		Global Positioning System Spoofing,
+		Tunneling,
+		Position Faking,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration,
+		Key or Certificate Replication,
+		Sybil Attack
+	}
+},
+
+Attackers {
+	/* No Attackers were classified */
+},
+
+Mitigations {
+	/* No Mitigations were classified */
+}

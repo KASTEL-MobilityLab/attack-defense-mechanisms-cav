@@ -1,0 +1,26 @@
+/* BibTeX key: Gillani2018
+ * ID:         S187
+ * Authors:    Maryam Gillani, Ata Ullah, Hafiz Adnan Niaz
+ * Title:      Trust Management Schemes for Secure Routing in VANETs - A Survey
+ * URL:        https://doi.org/10.1109/MACS.2018.8628440
+ */
+
+/* Paper is about trust management schemes */
+
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	/* No attack classification is given */
+},
+
+Attackers {
+	/* No specific attackers given */
+},
+
+Mitigations {
+	/* A list of trust management schemes is given.
+	 * However there is no classification of the different schemes performed.
+	 */
+}

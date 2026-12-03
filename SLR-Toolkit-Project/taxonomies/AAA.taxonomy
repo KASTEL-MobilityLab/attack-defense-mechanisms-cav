@@ -1,0 +1,25 @@
+/* BibTeX key: Ajulo2018
+ * ID:         S298
+ * Authors:    Emmanuel Bamidele Ajulo, Raphael Olufemi Akinyede, Olumide Sunday Adewale
+ * Title:      Security Threats and Privacy Issues in Vehicular Ad-Hoc Network (VANET): Survey and Perspective
+ * URL:        https://doi.org/10.18488/journal.104.2018.41.1.9
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* Section 4 */
+	Interruption Attack,
+	Interception Attack,
+	Modification Attack,
+	Fabrication Attack
+},
+
+Attackers {
+	/* No attacks were classified */
+},
+
+Mitigations {
+	/* No attacks were classified */
+}

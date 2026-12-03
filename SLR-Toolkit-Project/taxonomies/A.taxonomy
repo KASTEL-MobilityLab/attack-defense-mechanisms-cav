@@ -1,0 +1,33 @@
+/* BibTeX key: Ashraf2018
+ * ID:         S270
+ * Authors:    A. Israr M. Ashraf
+ * Title:      A REVIEW ON SECURITY ISSUES AND THEIR SOLUTION IN VANETS
+ * URL:        https://gjaets.com/index.php/gjaets/article/view/113
+ */
+   
+Protection Goals { /* introduced as security requirements */
+		Availability,
+		Confidentiality,
+		Identification and Authentication
+},
+
+Attacks {
+	Constant Jamming,
+	Deceptive Jamming,
+	Random Jamming,
+	Reactive Jamming
+},
+
+Attackers {
+	/* No classification of attackers */
+},
+
+Mitigations {
+	/* routing protocols */
+
+	Topology Based,
+	Position Based,
+	Cluster Based,
+	Broadcast Based,
+	Geocast Routing Protocol
+}

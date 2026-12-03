@@ -1,0 +1,32 @@
+/* BibTeX key: Ram2018
+ * ID:         S121
+ * Authors:    Prabhat Ram, Jouni Markkula, Ville Friman, Arian Raz
+ * Title:      Security and Privacy Concerns in Connected Cars: A Systematic Mapping Study
+ * URL:        https://doi.org/10.1109/SEAA.2018.00029
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Only described in Section IV */ 
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Secure system design or infrastructure,
+	Encryption-based authentication and authorization,
+	Privacy-preserving schemes,
+	Secure communication protocols,
+	Data integrity verification,
+	Attack or intrusion detection mechanisms,
+	Trust-based mechanisms,
+	Patching using cellular network,
+	Secure access control,
+	System-wide secure frameworks,
+	Certification or encryption-based authentication
+}

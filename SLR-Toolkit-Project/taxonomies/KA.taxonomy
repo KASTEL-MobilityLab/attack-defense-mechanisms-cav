@@ -1,0 +1,108 @@
+/* BibTeX key: Kumar2016
+ * ID:         S315
+ * Authors:    Kuldeep Kumar, Sandeep Kumar Arora
+ * Title:      Review of vehicular ad hoc network security
+ * URL:        https://doi.org/10.14257/ijgdc.2016.9.11.02
+ */
+Protection Goals {
+	Authentication,
+	Availability,
+	Non-Repudiation,
+	Privacy,
+	Data Verification
+},
+
+Attacks {
+	First Classification  {
+		Impersonate {
+			False attributes possession,
+			Sybil Attribute
+		},
+		Session hi-jacking,
+		Identify revealing,
+		Position tracking,
+		Repudiation,
+		Eavesdropping,
+		Denial of Service {
+			Jamming,
+			Synchronize Flooding,
+			Distributed DoS attack
+		},
+		Routing attack {
+			Black Hole attack,
+			Worm Hole attack,
+			Gray Hole attack
+		}
+	},
+	Second Classification {
+		Denial of Service,
+		Greedy,
+		Black hole,
+		Gray hole,
+		Sinkhole,
+		Wormhole,
+		Malware,
+		Masquerading,
+		Spamming,
+		Tunneling,
+		Jamming,
+		Sybil attack,
+		Routing attack,
+		Eavesdropping,
+		Traffic analysis,
+		Replay attack,
+		Node impersonation,
+		Man in the middle attack,
+		Information disclosure,
+		Timing attack,
+		False Warning,
+		Brute Force,
+		Resource Consumption,
+		Key and certificate replication,
+		GPS Spoofing-Position Faking
+	}
+	
+	
+},
+
+Attackers {
+	Area {
+		Outsider,
+		Insider
+	},
+	Profits{
+		Rational, /*personal profits */
+		Malicious /*no personal profits */
+	},
+	Activity { /*Distinguishing feature is not explicitly mentioned in the paper */
+		Active,
+		Passive
+	}
+	
+},
+
+Mitigations {
+
+	/* Figure 3 */
+	Bit commitment and signature,
+	Frequency hopping technique,
+	Authentication _ non-repudiation,
+	Digital signature of software and sensors,
+	Digital certification and zero knowledge,
+	Trusted hardware,
+	Central Validation Authority,
+	Time stamping mechanisms,
+	Bit commitment and signature with positioning system,
+	Encryption of data and the corresponding positioning and vehicle identification,
+	Variable MAC and IP address,
+	Group key management system,
+	Zero knowledge technique,
+	Trusted hardware _modification only by the authorized,
+
+	/* Table 1 */
+	One Way Hash Function,
+	Symmtric Cryptography,
+	MAC,
+	Cryptographic Certificate,
+	Asymmetric Cryptography
+}

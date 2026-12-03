@@ -1,0 +1,42 @@
+/* BibTeX key: Mahi2023
+ * ID:         S322
+ * Authors:    Md. Julkar Nayeen Mahi, Sudipto Chaki, Esraq Humayun, Hafizul Imran, Alistair Barros, Md Whaiduzzaman
+ * Title:      A Review on VANET Security: Future Challenges and Open Issues
+ * URL:        https://doi.org/10.52549/IJEEI.V11I1.4295
+ */
+   
+Protection Goals { 
+	/* Given in Section 2.6 (items vii., viii., ix.) at one go with threats according to STRIDE.
+	 * But those threats (i-iv) are more or less separated because the authors state that they are "grouped into six groups".*/
+	Confidentiality,
+	Data integrity,
+	Authentication
+},
+
+Attacks {
+	Device Based Counterfeiting { /* Figure 5, omitted last hierarchy level as it does not clearly refer to attacks */
+		DoS or DDoS,
+		Spoofing Identity,
+		Information Tampering,
+		Identity Disclosure and Node Impersonation,
+		Sybil-Wormhole and Bogus Information,
+		Masquerading and Man in the Middle,
+		Brute Force and Illusion Attack,
+		Timing and GPS Spoofing,
+		Social Engineering Attack,
+		Home Attack,
+		Blackhole and Replay Attack,
+		Routing and Grayhole Attack,
+		Sinkhole and Jamming Attack,
+		Forgery and Malware Attack	
+	}
+},
+
+Attackers {
+	/* No apparent classification */
+},
+
+Mitigations {
+	/* There are "generic security measures" given in Section 2, "cryptographic solutions" in Section 4, and a "Secured Vehicular Cloud Paradigm" in Section 5.
+	 * But from the paper's structure it is hard to identify a classification. */
+}

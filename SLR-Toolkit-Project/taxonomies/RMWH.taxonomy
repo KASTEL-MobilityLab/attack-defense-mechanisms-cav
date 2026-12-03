@@ -1,0 +1,38 @@
+/* BibTeX key: Rajbahadur2018
+ * ID:         S120
+ * Authors:    Gopi Krishnan Rajbahadur, Andrew J. Malton, Andrew Walenstein, Ahmed E. Hassan
+ * Title:      A Survey of Anomaly Detection for Connected Vehicle Cybersecurity and Safety
+ * URL:        https://doi.org/10.1109/IVS.2018.8500383
+ */
+   
+Protection Goals {
+	Integrity,
+	Confidentiality,
+	Availability,
+	Safety
+},
+
+Attacks {
+	Sybil attacks,
+	Malicious data in CAN bus,
+	Malicious data in V2X channel,
+	black or grey or worm-hole attacks,
+	Denial of service flood,
+	Others
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Anomaly detection methods */
+	Machine learning based,
+	Statistical based,
+	Time series based,
+	Behavioral based,
+	Entropy based,
+	Rule based,
+	Domain model based,
+	Theoretical
+}

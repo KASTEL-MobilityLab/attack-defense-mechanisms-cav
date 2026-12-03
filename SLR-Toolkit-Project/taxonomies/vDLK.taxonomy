@@ -1,0 +1,74 @@
+/* BibTeX key: VanderHeijden2019
+ * ID:         S55
+ * Authors:    Rens Wouter van der Heijden, Stefan Dietzel, Tim Leinmüller, Frank Kargl
+ * Title:      Survey on Misbehavior Detection in Cooperative Intelligent Transportation Systems
+ * URL:        https://doi.org/10.1109/COMST.2018.2873088
+ */
+   
+Protection Goals {
+	/* No taxonomy, CIA is mentioned */
+},
+
+Attacks {
+	Cyber Attacks {
+		/* Only mentioned in Section III-D:
+		 * Jamming attacks, 
+		 * Data injection attacks, 
+		 * Replay attacks, 
+		 * Routing attacks,
+		 * Sybil attacks
+		 */
+	},
+	Physical Attacks
+},
+
+Attackers {
+	Access { /* distinguishing feature was not presented in the paper */
+		Insider, 
+		outsider
+		},
+	motivation {
+		Rational,
+		malicious
+	},
+	Activity { /* distinguishing feature was not presented in the paper */
+		Active, 
+		passive
+	},
+	Scope {
+		Local, 
+		extended
+	}
+},
+
+Mitigations {
+
+	/* Figure 2, Section IV-B */
+	Scope of Detection Mechanism {
+		Local, Cooperative, Global
+	},
+
+	/* The taxonomy is rather for misbehavior prediction, which is a broader term compared to attacks */
+	Node-Centric Misbehavior Detection {
+		Autonomous {
+			Behavioral {
+				Watchdogs, Flooding detection
+			}
+		},
+		Collaborative {
+			Trust-based {
+				RSU-supported Sybil attack detection, Node validation and reputation, Decision logic, Event validation and consensus
+			}
+		}
+	},
+	Data-Centric Misbehavior Detection {
+		Collaborative {
+			Consistency-based
+		},
+		Autonomous {
+			Plausibility-based {
+				Signal-based plausibility, Multi-rule plausibility, Position prediction, Vehicle dynamics, Post-event detection, Raw data comparison, World modeling, Rule mining, Machine learning
+			}
+		}	
+	}
+}

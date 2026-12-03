@@ -1,0 +1,67 @@
+/* BibTeX key: Guan2022
+ * ID:         S257
+ * Authors:    Tian Guan, Yi Han, Nan Kang, Ningye Tang, Xu Chen, Shu Wang
+ * Title:      An Overview of Vehicular Cybersecurity for Intelligent Connected Vehicles
+ * URL:        https://doi.org/10.3390/su14095211
+ */
+   
+Protection Goals {
+	/*no classification for protection goals*/
+},
+
+Attacks {
+	Network security attacks { /* The categories were extracted from 2.3. and the sub-categories from Figure 3 */
+		attacks from sensing layer { /*physical layer */
+			Eavesdropping,
+			Modify,
+			Replay,
+			Discard,
+			Flooding DOS,
+			Invalid,
+			Deception,
+			Function control
+		} , 
+		illegal access { /*data link layer */
+			Modify,
+			Function control,
+			Replay,
+			Discard	
+		},
+		attacks from the interface { /*application layer */
+			Modify,
+			Replay,
+			Discard,
+			Flooding DOS,
+			Invalid,
+			Function control
+		} 
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Enhacement of Vehicular Network Security {
+		Data Encryption Technology,
+		Message Authentication Technology,
+		Intrusion Detection Technology {/*Figure 2*/
+			Detection method based on feature observation {
+				Clock offset,
+				Device fingerprint,
+				Frequency observation,
+				Remote frame
+			},
+			Detection method based on information theory and statistical analysis {
+				Information entropy,
+				Hamming distance
+			},
+			Detection method based on machine learning {
+				Supervised learning,
+				Unsupervised learning
+			}
+			
+		}
+	}
+}

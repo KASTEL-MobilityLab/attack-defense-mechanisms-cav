@@ -1,0 +1,36 @@
+/* BibTeX key: Ma2011
+ * ID:         S78
+ * Authors:    Shuo Ma, Ouri Wolfson, Jie Lin
+ * Title:      A survey on trust management for intelligent transportation system
+ * URL:        https://doi.org/10.1145/2068984.2068988
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks { /* Section 2.C */
+	
+	/* no classification of attacks in our sense, the following are only given in the running text
+	 * 
+	 * Simple false information injection attacks, 
+	 * On-and-off attacks, 
+	 * Sybil attacks,
+	 * Collusion attacks
+	 */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Trust Management {
+		Opinion Piggybacking, /* Section 3.A */
+		A Novel Trust Management Scheme, /* Section 3.B, refers to a semi-centralized scheme */
+		Opinion Inquiring, /* Section 3.C */
+		Passive Majority Consensus, /* Section 3.D */
+		Position Verification, /* Section 3.E */
+		Collusion Attacks Prevention /* Section 3.F */
+	}
+}

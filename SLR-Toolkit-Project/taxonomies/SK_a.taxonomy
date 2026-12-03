@@ -1,0 +1,42 @@
+/* BibTeX key: Singh2016a
+ * ID:         S212
+ * Authors:    Amandeep Singh, Sandeep Kad
+ * Title:      A Review on the Various Security Techniques for VANETs
+ * URL:        https://doi.org/10.1016/j.procs.2016.02.055
+ */
+
+   
+Protection Goals {
+	/* prerequisites to be filfilled by a security framework for safety messaging in a VANET */
+	Authentication,
+	Verification of information consistency,
+	Availability,
+	Non-repudiation,
+	High Mobility
+},
+
+Attacks {
+	/* Specific attacks given */
+	Denial of Service,
+	Malware,
+	Spamming,
+	Black Hole Attack,
+	Message Tampering,
+	/* Suppression, Fabrication, Alteration are summarized into one category */
+	Message Suppression or Fabrication or Alteration,
+	Key or Certificate Replication,
+	Identity revealing,
+	Eavesdropping
+},
+
+Attackers {
+	Selfish Driver,
+	Malicious Attacker,
+	Pranksters
+},
+
+Mitigations {
+	/* They give a table with "Different Security Techniques for VANETs" 
+	 * However, these techniques are specific solutions collected from different papers. 
+	 */
+}

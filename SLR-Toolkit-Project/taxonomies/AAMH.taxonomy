@@ -1,0 +1,32 @@
+/* BibTeX key: Al-Shareeda2020
+ * ID:         S260
+ * Authors:    Mahmood A. Al-Shareeda, Mohammed Anbar, Selvakumar Manickam, Iznan H. Hasbullah
+ * Title:      Review of Prevention Schemes for Man-In-The-Middle (MITM) Attack in Vehicular Ad hoc Networks
+ * URL:        https://doi.org/10.31033/ijemr.10.3.23
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	Man-in-the-Middle {
+		Passive Attacker {
+			Message Eavesdropping
+		},
+		Active Attacker {
+			Message Delaying,
+			Message Dropping, /*Blackhole attacks */
+			Message Tampering
+		}
+	}
+},
+
+Attackers {
+	active,
+	passive
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

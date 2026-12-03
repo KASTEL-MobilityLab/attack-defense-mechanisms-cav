@@ -1,0 +1,63 @@
+/* BibTeX key: Muhammad2018
+ * ID:         S224
+ * Authors:    Mujahid Muhammad, Ghazanfar Ali Safdar
+ * Title:      Survey on existing authentication issues for cellular-assisted V2X communication
+ * URL:        https://doi.org/10.1016/j.vehcom.2018.01.008
+ */
+   
+Protection Goals {
+	Security requirements for V2X communication { /*Section 4.1 */
+		Authentication,
+		Authorisation,
+		Availability,
+		Data confidentiality,
+		Data integrity
+	},
+	
+	Security Prerequisites in V2X communication{ /*Table 4: compromised security prerequisites */
+		Availability,
+		Integrity,
+		Non-repudiation,
+		Identification,
+		Authenticity,
+		Confidentiality,
+		Privacy,
+		Data trust
+	}
+	
+},
+
+Attacks {
+	Denial of Service,
+	Man in the middle attack,
+	Masquerading,
+	Impersonation,
+	Eavesdropping,
+	Jamming,
+	Location spoofing,
+	Location Tracking,
+	Replay attack,
+	Information forgery,
+	Deletion,
+	Message modification,
+	Sybil
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Authentication solutions in LTE{
+		Authentication in LTE based V2N communication,
+		Authentication in LTE based V2V communication
+	},
+	FiveG security in 3GPP,
+	Defence mechanisms in LTE-V2X communication{
+		Public key,
+		Symmetric,
+		Hybrid,
+		ID-based cryptography,
+		Physical layer security
+	}
+}

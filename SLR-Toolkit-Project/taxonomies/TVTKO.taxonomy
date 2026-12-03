@@ -1,0 +1,112 @@
+/* BibTeX key: Tanwar2018
+ * ID:         S9
+ * Authors:    Sudeep Tanwar, Jayneel Vora, Sudhanshu Tyagi, Neeraj Kumar, Mohammad S. Obaidat
+ * Title:      A systematic review on security issues in vehicular ad hoc network
+ * URL:        https://doi.org/10.1002/spy2.39
+ */
+Protection Goals { /* Section 1.1 */
+	Availability,
+	Authentication of data,
+	Integrity of data,
+	Privacy of vehicle,
+	Authorization,
+	Tracking of vehicle ID,
+	Scalability,
+	Efficiency,
+	Freshness
+},
+
+Attacks { /* Figure 2 and Section 3.1 */
+	Confidentiality {
+		Man in the Middle Attack,
+		Eavesdropping,
+		Traffic Analysis	
+	},
+	Non Repudiation {
+		Repudiation Attack
+	},
+	Data Integrity {
+		Masquerading Attack,
+		Illusion Attack,
+		Replay Attack
+	},
+	Authentication {
+		Tunneling Attack,
+		GPS spoofing,
+		Replication,
+		Free Riding Attack,
+		Message Tampering,
+		Impersonation Attack,
+		Sybil Attack,
+		Wormhole Attack {
+			Types {
+				Open,
+				Closed,
+				Half open
+			},
+			Modes {
+				Encapsulation,
+				High transmission power,
+				Packet relay,
+				Protocol deviation
+			}
+			
+		}
+	},
+	Availability {
+		DoS Attacks,
+		Blackhole Attack,
+		Spamming Attack,
+		Jellyfish Attack {
+			Reordering Attack,
+			Periodic dropping attack - PDA
+		},
+		Grayhole Attack,
+		Greedy Behavior Attack,
+		Jamming Attack 
+	}
+},
+
+Attackers { /* Distinguished in Table 4 */
+	Type {
+		Internal, External
+	},
+	Activeness {
+		Active, Passive
+	}
+},
+
+Mitigations {
+	Attacks on VANET { /* Figure 10 */
+		Cooperative Mechanisms Based,
+		Misbehavior Detection,
+		Machine Learning based,
+		ID based,
+		Key based proposals,
+		Trust based,
+		Hybrid proposals /* Also further distinguished in Figure 13 */
+	},
+
+	Counter measures { /* Table 4 */
+		Data authentication,
+		Cryptographic techniques,
+		Randomized communications,
+		Repudiation,
+		Trusted hardware,
+		Synchronized time for all nodes,
+		Analyze signal strength distribution,
+		Emergent propeties,
+		Rate limitation,
+		Tamper-proofing and used hashing techniques,
+		Used digital certificates,
+		Position verification,
+		Used detection,
+		Client puzzles,
+		Authentication,
+		IDS,
+		Multi-hop acknowledgments,
+		Watchdog,
+		Used watchdogs,
+		Use reshold-based jamming
+	}
+}

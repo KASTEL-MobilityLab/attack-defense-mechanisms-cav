@@ -1,0 +1,43 @@
+/* BibTeX key: Jyothi2020
+ * ID:         S200
+ * Authors:    N. Jyothi, Rekha Patil
+ * Title:      A Survey on Various Kinds of Security Attacks Facing in Vehicle to Vehicle and Vehicle to Infrastructure Communication
+ * URL:        https://doi.org/10.17577/ijertv9is010012
+ */
+   
+Protection Goals {
+	/* Security Requirements are given */
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Availability,
+	Access Control
+},
+
+Attacks {
+	 Bogus Information,
+	 DoS Attack,
+	 Masquerade,
+	 Black Hole Attack,
+	 Malware and Spam,
+	 Timing Attack
+},
+
+Attackers {
+	/* This is listed under types of vehciles and attacks, but it rathers describes the attacker */
+	Location { /* Distinguishing Feature is not explicitly mentioned in the paper */
+		Insider ,
+		Outsider
+	}, Intention {/* Distinguishing Feature is not explicitly mentioned in the paper */
+		Malicious,
+		Rational
+	},
+	Activity { /* Distinguishing Feature is not explicitly mentioned in the paper */
+		Active,
+		Passive
+	}
+},
+
+Mitigations {
+	/* Only specific security "algorithms" are given, but no classification is performed. */
+}

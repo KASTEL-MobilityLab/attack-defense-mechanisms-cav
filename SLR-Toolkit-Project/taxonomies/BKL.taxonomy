@@ -1,0 +1,48 @@
+/* BibTeX key: Balu2019
+ * ID:         S107
+ * Authors:    Mohit Balu, Gulshan Kumar, Se-Jung Lim
+ * Title:      A Review on Security Techniques in VANETs
+ * URL:        https://doi.org/10.33832/ijca.2019.12.4.01
+ */
+   
+Protection Goals { /* Referred to as "security services" in the running text */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authentication,
+	Authorization - Access Control,
+	Non-Repudiation
+},
+
+Attacks {
+	DoS attack,
+	Malware,
+	Spamming,
+	Masquerading,
+	Re-play attack,
+	GPS Spoofing,
+	Black hole attack,
+	Broadcast and Transaction Tampering
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	/* 10 different mitigations enumerated, but no explicit classification.
+	 * This becomes evident from names like "Prevention of DoS Attacks in VANET" which are highly generic, and also from proprietary names like "TruVAL", "EIAS-CP", or "D_PMV".
+	 * 
+	 * 1. Multidimensional Security Provision for Secure Communication in Vehicular Ad hoc Networks using Hierarchical Structure and End-to-End Authentication
+	 * 2. Intrusion Tolerant Location Information System in VANET
+	 * 3. Computationally Efficient Secure Access Control for Vehicular Ad hoc Networks
+	 * 4. TruVAL _ Trusted Vehicle Authentication Logic for VANET
+	 * 5. Prevention of DoS Attacks in VANET
+	 * 6. Detection and Prevention of Distributed Denial of Service Attacks in VANETs
+	 * 7. Privacy-Preserving Authentication Scheme with Full Aggregation in VANET
+	 * 8. A Ticket-Based Authentication Scheme for VANETs Preserving Privacy
+	 * 9. EIAS-CP _ New efficient identity-based authentication scheme with conditional privacy preserving for VANETs
+	 * 10. D_PMV _ Detection and Prevention of Malicious Vehicles _ New Approach for Detection and Prevention of Misbehave_Malicious Vehicles from VANET
+	 * 
+	 */
+}

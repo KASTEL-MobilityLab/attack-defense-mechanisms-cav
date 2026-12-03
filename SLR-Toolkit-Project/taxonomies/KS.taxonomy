@@ -1,0 +1,28 @@
+/* BibTeX key: Kaur2017
+ * ID:         S264
+ * Authors:    Ramandeep Kaur, Er Rupinderpal Singh
+ * Title:      A Review on Security in Vehicular Ad-hoc Networks
+ * URL:        https://www.irjet.net/archives/V4/i5/IRJET-V4I5658.pdf
+ */
+   
+Protection Goals {
+	Authentication,
+	Message Integrity,
+	Message Non-Repudiation,
+	Access control,
+	Message confidentiality,
+	Privacy,
+	Real time guarantees
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/*no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

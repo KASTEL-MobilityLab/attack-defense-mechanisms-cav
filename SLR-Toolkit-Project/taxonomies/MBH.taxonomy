@@ -1,0 +1,137 @@
+/* BibTeX key: Mejri2014
+ * ID:         S22
+ * Authors:    Mohamed Nidhal Mejri, Jalel Ben-Othman, Mohamed Hamdi
+ * Title:      Survey on VANET security challenges and possible cryptographic solutions
+ * URL:        https://doi.org/10.1016/j.vehcom.2014.05.001
+ */
+ 
+Protection Goals {
+	/* Not really directly given, but they use these to for the attacks */
+	Availability,
+	Authenticity and Identification,
+	Confidentiality,
+	Integrity and data trust,
+	Non-repudiation and Accountability
+},
+
+Attacks {
+	/* Taken from fig 7, the dots in the figure inidicate, that the list is not complete */
+	Availability {
+		Denial of service,
+		Jamming,
+		Greedy behavior,
+		Broadcast tampering,
+		Malware,
+		Spamming,
+		Black Hole attack,
+
+		Grayhole, Sinkhole, Wormhole /* added in sec 4.3.1 */
+	},
+	Authenticity and identification {
+		Sybil Attack,
+		Replay Attack,
+		GPS Spoofing,
+		Position Faking,
+		Masquerading,
+		Tunneling,
+		Key or Certificate Replication,
+		Message Tampering or Suppression or Fabrication or Alteration, /* combined in Section 4.3.4 */
+
+		Node impersonation /* added in sec 4.3.2 */
+	},
+	Confidentiality {
+		Eavesdropping,
+		Information gathering,
+		Traffic analysis
+	},
+	Integrity and data trust {
+		Message Tampering or Suppression or Fabrication or Alteration, /* combined in Section 4.3.4 */
+		Masquerade,
+		Replay,
+
+		Illusion /* added in sec 4.3.4 */
+	},
+	Non-repudiation and Accountability {
+		Loss of event traceability
+	},
+	Other { /* sec 4.3.6 */
+		Privacy {
+			Tracking,
+			Social Engineering
+		},
+		Timing attack,
+		Brute force attack,
+		Man in the middle attack
+	},
+	
+	
+	/* Taken from table 2 -> there are duplicates with different protection goals */
+	Availability {
+		Jamming,
+		DOS,
+		Sybil attack,
+		Message tampering or suppression or fabrication or alteration,
+		Timing attack,
+
+		/* falling in every category except Privacy */
+		Blackhole, Grayhole, Sinkhole, Wormhole, Malware, Masquerading, Spamming, Tunneling
+	},
+	Confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		Brute force,
+		Key or certificate replication,
+		Man in the middle attack,
+		
+		/* falling in every category except Privacy */
+		Blackhole, Grayhole, Sinkhole, Wormhole, Malware, Masquerading, Spamming, Tunneling
+	},
+	Authentication {
+		Sybil attack,
+		Replay,
+		Key or certificate replication,
+		Illusion attack,
+		GPS spoofing and Position faking,
+		Man in the middle attack,
+		Node impersonation,
+		
+		/* falling in every category except Privacy */
+		Blackhole, Grayhole, Sinkhole, Wormhole, Malware, Masquerading, Spamming, Tunneling
+	},
+	Integrity {
+		Message tampering or suppression or fabrication or alteration,
+		Broadcast tampering,
+		Replay,
+		Illusion attack,
+		Man in the middle attack,
+		Node impersonation,
+		
+		/* falling in every category except Privacy */
+		Blackhole, Grayhole, Sinkhole, Wormhole, Malware, Masquerading, Spamming, Tunneling
+	},
+	Non-repudiation {
+		Message tampering or suppression or fabrication or alteration,
+		Loss of event traceability,
+		Node impersonation,
+		
+		/* falling in every category except Privacy */
+		Blackhole, Grayhole, Sinkhole, Wormhole, Malware, Masquerading, Spamming, Tunneling
+	},
+	Privacy {
+		GPS spoofing and Position faking,
+		Tracking and Social Engineering
+	}
+},
+
+Attackers {
+	/* No attacker types given */
+},
+
+Mitigations { /* sec 5 */
+	 Cryptographic primitives,
+	 Encryption and decryption,
+	 Symmetric cryptography,
+	 Asymmetric cryptography
+
+	 /* cryptographic solutions related to attack types in table 2, but no explicit mappings between classes */ 
+}

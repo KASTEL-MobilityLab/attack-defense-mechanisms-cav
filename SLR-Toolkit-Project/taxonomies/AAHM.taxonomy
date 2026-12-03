@@ -1,0 +1,54 @@
+/* BibTeX key: Al-Shareeda2021
+ * ID:         S4
+ * Authors:    Mahmood A. Al-Shareeda, Mohammed Anbar, Iznan Husainy Hasbullah, Selvakumar Manickam
+ * Title:      Survey of Authentication and Privacy Schemes in Vehicular ad hoc Networks
+ * URL:        https://doi.org/10.1109/JSEN.2020.3021731
+ */
+    
+Protection Goals {
+	Security Requirements {
+		Entity Authentication,
+		Message Authentication,
+		Non-repudiation,
+		Traceability,
+		Low overhead	
+	},
+	
+	Privacy Requirements {
+		Preservation of Privacy,
+		Unlinkability,
+		Unobserveability
+	}
+},
+
+Attacks {
+	Impersonation Attack,
+	Modifcation Attack,
+	Replay Attack,
+	Bogus Information Attack
+},
+
+Attackers {
+	Identity {
+		Internal,
+		External
+	},
+	Method {
+		Active,
+		Passive
+	},
+	Intention {
+		Malicious,
+		Rational
+	}
+},
+
+Mitigations {
+	Authentication and Privacy Schemes {
+		Group Signature-based Security and Privacy Schemes,
+		Cryptography {
+			Public Key Infrastructure-based Security and Privacy Schemes,
+			Identity-based Security and Privacy Schemes
+		}
+	}
+}

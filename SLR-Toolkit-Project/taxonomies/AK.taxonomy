@@ -1,0 +1,184 @@
+/* BibTeX key: Akhunzada2017
+ * ID:         S229
+ * Authors:    Adnan Akhunzada, Muhammad Khurram Khan
+ * Title:      Toward Secure Software Defined Vehicular Networks: Taxonomy, Requirements, and Open Issues
+ * URL:        https://doi.org/10.1109/MCOM.2017.1601158
+ */
+   
+/*Restriction to SDVN */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+/* The taxonomies presented in the paper included both threats and attacks. 
+ * However, only elements that could be interpreted as attacks were extracted.
+ */
+Attacks { 
+	Application Layer { /*Figure 3 */
+		Malignant applications {
+			Internal storage manipulation {
+				Unauthorized access
+			},
+			Resource exhaustion {
+				Memory consumption,
+				CPU consumption
+			},
+			System execution commands {
+				Unauthorized access
+			},
+			Nested application {
+				Unauthorized access,
+				Service chain interface
+			},
+			Control message {
+				Flow rule modification,
+				Blocking communication,
+				Terminating controller instance
+			}
+		},
+		Third-party application {
+			Interoperability issues,
+			Collision of security policies
+		},
+		Application serer compromise {
+			Trust issues
+		},
+		Open development environments {
+			Standardization issues
+		}
+	},
+	Control Layer { /*Figure 4 */
+		Potential attacks {
+			Programmable switches {
+				Controller view poisoning,
+				Topology poisoning,
+				Fabricated links creation
+			},
+			Control message manipulation {
+				Spoofing attacks,
+				Side channel attacks {
+					Sensitive information leakage
+				}
+			},
+			Unauthorized access {
+				System compromise {
+					Network Compromise
+				},
+				Controller compromise {
+					Network Compromise
+				}
+			},
+			Controller flooding {
+				Denial of service attacks,
+				Directed denial of service attacks,
+				Distributed denial of service attacks
+			},
+			Controller scalability {
+				Single point of failure,
+				Bottleneck-saturation attacks
+			},
+			Controller visibility features {
+				Harvesting network intelligence
+			}, 
+			Single domain Multiple controllers {
+				Configuration and inter-federated configuration conflicts
+			}
+		}
+	},
+	External Communication APIs { /*Figure 5 */
+		Northbound APIs {
+			Lack of standardization,
+			Poorly designed APIs
+		},
+		Southbound APIs {
+			TCP level attacks,
+			Man-in-the-middle attacks,
+			Eavesdropping {
+				Active,
+				Passive
+			},
+			Availability Attacks
+		}, 
+		Eastbound or westbound APIs {
+			Lack of standardization
+		}
+	},
+	Data Layer { /*Figure 6 */
+		Upper Data Plane {
+			Compromised SDN agents {
+				Programmable switches {
+					Advertisement of fake topologies - logical or physical,
+					Diverse man-at-the-end attacks,
+					Controller denial of service attacks
+				},
+				Control message manipulation {
+					Unpredictable data place,
+					Controller denial of service attacks
+				},
+				Host-soft switches {
+					Traffic rerouting,
+					Traffic hijacking,
+					Network denial of service attacks
+				}
+			},
+			Flow-rule flooding {
+				Switch limited resource exhaustion
+			},
+			Side channel attacks {
+				Sensitive information leakage
+			},
+			Switch firmware manipulation {
+				Mishandling crafted flows
+			}
+		},
+		Lower Data Plane { /*Figure 7 */
+			Potential software defined radio issues {
+				Malicious modification {
+					Alteration of configuration data {
+						Alteration of user sensitive data
+					},
+					Alteration of software framework {
+						Alteration of operative system software
+					},
+					Data repudiation
+				},
+				Device cloning {
+					Unauthorized access {
+						Illegal use of SDR service
+					},
+					Masquerading
+				},
+				Malicious insertion {
+					Destruction or alteration of software framework {
+						Alteration of operating system software
+					},
+					Software failure,
+					Illegal use of SDR services
+				}
+			},
+			Saturation attacks {
+				Denial of service attacks
+			},
+			Heterogeneity {
+				Dynamic topologies and unstable wireless channels,
+				Configuration and inter-federated configuration conflicts,
+				Delay and disruption
+			},
+			Eavesdropping {
+				Gaining sensitive information
+			},
+			Man-at-the-end attacks {
+				SDN-agents compromise
+			}
+		}
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

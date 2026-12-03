@@ -1,0 +1,52 @@
+/* BibTeX key: Sumanth2016
+ * ID:         S87
+ * Authors:    G. Sumanth, C. Prabodh
+ * Title:      A Survey on Security in VANETS and Applications
+ * URL:        https://www.irjet.net/archives/V3/i7/IRJET-V3I784.pdf
+ */
+   
+Protection Goals { /* mapped to attacks and mitigations Table 2 */
+	Confidentiality,
+	Availability,
+	Integrity,
+	Authentication,
+	Privacy
+},
+
+Attacks { /* mapped to protection goals and mitigations in Table 2 */
+	Classes { /* Section 2.2 */
+		Network Attack, /* DoS, DDoS, and Sybil given as examples */
+		Application attack,
+		Timing attack,
+		Social attack,
+		Monitoring attack
+	},
+	
+	Instances { /* Table 2, no explicit classification using the classes above */
+		Eavesdropping,
+		Jamming ,
+		Traffic Analysis,
+		Dos,
+		Message Modification,
+		Brute Force Attacks,
+		Impersonation,
+		Position Faking,
+		Illegal Tracking
+	}
+},
+
+Attackers {
+	/* no attackers classified */
+},
+
+Mitigations { /* mapped to protection goals and attacks in Table 2 */
+	Encryption on Sensitive Messages,
+	Pseudorandom Frequency Hopping,
+	Randomizing Traffic Patterns,
+	Signature based Authentication and Access Control,
+	Integrity Metrics for Content Delivery,
+	Public Key Schemes,
+	Trusted Hardware Module,
+	Active Detection Systems,
+	ID based System for User Privacy
+}

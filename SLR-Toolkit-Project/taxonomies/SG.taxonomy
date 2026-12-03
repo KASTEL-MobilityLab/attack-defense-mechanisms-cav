@@ -1,0 +1,51 @@
+/* BibTeX key: Sharma2022
+ * ID:         S93
+ * Authors:    Prinkle Sharma, James Gillanders
+ * Title:      Cybersecurity and Forensics in Connected Autonomous Vehicles: A Review of the State-of-the-Art
+ * URL:        https://doi.org/10.1109/ACCESS.2022.3213843
+ */
+   
+Protection Goals {
+	Availability,
+	Authorization,
+	Confidentiality,
+	Integrity,
+	Privacy
+},
+
+Attacks {
+	Sensor Security Attacks {
+		Spoofing Attacks,
+		Jamming Attacks,
+		Tampering Attacks,
+		Adversarial Attacks,
+		Denial of Service and Distributed Denial of Service Attacks
+	},
+	Communication Security Attacks {
+		Sybil Attacks,
+		Replay Attacks,
+		Relay Attacks,
+		Remote Attacks,
+		Malware,
+		Impersonation Attacks,
+		Data Falsified Information Attacks,
+		Man-In-The-Middle Attacks,
+		Blackhole Attacks
+	},
+	Actuator Security Attacks {
+		Sensor Fusion Attacks,
+		Piggybacking Attacks,
+		Supply-Chain Attacks
+	}
+},
+
+Attackers {
+	/* No classification of attackers */
+},
+
+Mitigations {
+	/* only a rough distinction in Section VI.A ... */
+	Traditional Solutions, AI-based Solutions
+
+	/* ... but concrete defense strategies mapped to attack types in Table 2 */
+}

@@ -1,0 +1,23 @@
+/* BibTeX key: Elliott2019
+ * ID:         S67
+ * Authors:    David Elliott, Walter Keen, Lei Miao
+ * Title:      Recent advances in connected and automated vehicles
+ * URL:        https://doi.org/10.1016/j.jtte.2018.09.005
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks {
+	Passive, /* Section 3.1 */
+	Active /* Section 3.2 */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

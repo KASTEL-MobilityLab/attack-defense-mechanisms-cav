@@ -1,0 +1,77 @@
+/* BibTeX key: Talpur2022
+ * ID:         S228
+ * Authors:    Anum Talpur, Mohan Gurusamy
+ * Title:      Machine Learning for Security in Vehicular Networks: A Comprehensive Survey
+ * URL:        https://doi.org/10.1109/COMST.2021.3129079
+ */
+   
+Protection Goals { /* Section II.D-2 */
+	Confidentiality,
+	Availability,
+	Integrity,
+	Privacy, /* distinction beteen Location Privacy and User Privacy only given in the running text */
+	Authentication, /* distinction beteen Message Authentication and Node Authentication only given in the running text */
+	Trust
+},
+
+Attacks { /* Section II.D-1 */
+	Attacks over vehicular networks {
+		Hardware or software-based {
+			Bogus Information, /*Integrity */
+			Timing Attack, /*Integrity */
+			Message Saturation or Forgery, /*Integrity */
+			Replay Attack, /*Authenticity */	
+			Masquerading, /*Authenticity */
+			Node Impersonation, /*Authenticity */
+			GPS Spoofing, /*Authenticity */
+			Hardware Tampering, /*Availability */
+			Routing Attack /*Availability */
+		},
+		Infrastructure-based {
+			Repudiation, /*Integrity */
+			Platoon Attack, /*Integrity */
+			Session Hijacking, /*Authenticity */
+			Key or Certificate Replication, /*Authenticity */
+			Unauthorized Access /*Authenticity */
+			},
+		Sensor-based {
+			Illusion Attack, /*Authenticity */
+			Jamming /*Availability */
+		},
+		Wireless Communication-based {
+			Brute-Force, /*Authenticity */
+			Spoofing Attack, /*Authenticity */
+			ID Finger Printing, /*Authenticity */
+			Location Trailing, /*Authenticity */
+			Sybil Attack, /*Authenticity */
+			DoS, /*Availability */
+			Spamming Attack, /*Availability */
+			Jamming Attack, /*Availability */
+			Grey-Hole and Black-Hole, /*Availability */
+			Man-in-the-Middle Attack, /*Confidentiality */
+			Eavesdropping /*Confidentiality */
+		}
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations { /* Figure 12 with mapping to attack types */
+	ML-based security solutions for vehicular networks {
+		Driver Identification-Fingerprinting,
+		Attack Detection,
+		Misbehaviour or Intrusion Detection, /* distinction in Table V */
+		Trust Computation { /* distinction in Table VI */
+			Data centric trust,
+			Vehicle centric trust,
+			Hybrid trust
+		},
+		Privacy Protection { /* distinction in Table VII */
+			Semantic Trajectory,
+			Data Privacy,
+			Training Data Privacy
+		}
+	}
+}

@@ -1,0 +1,78 @@
+/* BibTeX key: Ghosal2020
+ * ID:         S175
+ * Authors:    Amrita Ghosal, Mauro Conti
+ * Title:      Security issues and challenges in V2X: A Survey
+ * URL:        https://doi.org/10.1016/j.comnet.2019.107093
+ */
+ 
+Protection Goals {
+	/* Security Requirements */
+	Authentication,
+	Message integrity,
+	Access control,
+	Message confidentiality,
+	Availability,
+	Privacy and anonymity
+},
+
+Attacks {
+	/* Attacks in V2X
+	 * Mapping is n:m
+	 * 
+	 * 
+	 * Some attacks are not listed in table 2 under their overlying classification.
+	 */
+	Behavioral Pattern {
+		Selfish Attacks {
+			Message Spoofing, /*Authentication, Availability, Integrity*/
+			Movement Tracking, /*Confidentiality, Privacy*/ /* In table 2 this is likely called Traffic Analysis */
+			Repudiation Attack, /*Non-Repudiation*/
+			Eavesdropping /*Authentication, Privacy*/
+		},
+		Malicious Attacks {
+			Message Replay Attack, /*Authentication, Integrity, Non-repudiation*/
+			Sybil Attack, /*Authentication, Availability*/
+			DoS Attack, /*Authentication, Availability*/
+			Malicious Code Attack, /*Availability*/
+			Black Hole /*Availability*/
+		}
+	},
+	Attacks on HW and SW {
+		Location Disclosure Attack, /* Compromised services could be same as traffic analysis or location tracking? */
+		DoS Attack,	/*Authentication, Availability*/
+		Spoofing and Forgery, /* Compromised services could be taken form message spoofing attack */
+		MiM Attack,	/*Authentication, Confidentiality, Integrity, Non-Repudiation*/
+		Tampering Hardware, /*Confidentiality, Privacy*/
+		Brute Force Attack /*Authentication, Confidentiality*/
+	},
+	Attacks on Infrastructure {
+		Session Hijacking Attack, /*Privacy, Availability*/
+		DDoS Attack, /*Authentication, Availability*/
+		Unauthorized Access, /*Confidentiality, Privacy*/
+		Tampering Hardware, /*Confidentiality, Privacy*/
+		Masquerade Attack, /*Authentication, Integrity, Non-Repudiation*/
+		Repudiation Attack /*Non-Repudiation*/
+	},
+	Attacks on Privacy {
+		Identity Revealing, /*Authentication, Privacy*/
+		Location Tracking /*Privacy*/
+	},
+	Data Trust Attacks {
+		Masquerade Attack, /*Authentication, Integrity, Non-Repudiation*/
+		Replay Attack, /*Authentication, Integrity, Non-repudiation*/ /* From message replay attack */
+		Message Tampering,
+		Hidden Vehicle Attack, /*Authentication, Integrity, Non-Repudiation*/
+		Illusion Attack /*Authentication, Integrity*/
+	}
+},
+
+Attackers {
+	/* No attacker distinction performed */
+},
+
+Mitigations {
+	/* Section 4 */
+	Symmetric key cryptography,
+	Privacy preservation,
+	Message authentication
+}

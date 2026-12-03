@@ -1,0 +1,39 @@
+/* BibTeX key: Dhull2017
+ * ID:         S263
+ * Authors:    Manju Dhull, Sunita Dhingra
+ * Title:      Security Aspects of Vehicular Ad-hoc Network (VANETs): A Review
+ * URL:        https://doi.org/10.26483/ijarcs.v8i7.4432
+ */
+   
+Protection Goals {
+	Availability, 
+	Authenticity,
+	Confidentiality
+},
+
+Attacks {
+	Availability {
+		Denial of Service,
+		Broadcast Tempering,
+		Black Hole attack
+		
+	},
+	
+	Authenticity {
+		Masquerading,
+		Spoofing,
+		Sybil Attack
+	},
+	
+	Confidentiality {
+		Sinkhole Attack
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

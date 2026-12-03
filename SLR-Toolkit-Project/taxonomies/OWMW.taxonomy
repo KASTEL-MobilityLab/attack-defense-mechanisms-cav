@@ -1,0 +1,84 @@
+/* BibTeX key: Othmane2015
+ * ID:         S143
+ * Authors:    Lotfi Ben Othmane, Harold Weffers, Mohd Murtadha Mohamad, Marko Wolf
+ * Title:      A survey of security and privacy in connected vehicles
+ * URL:        https://doi.org/10.1007/978-1-4939-2468-4_10
+ */
+   
+Protection Goals {
+	/* Security and Privacy Aspects of Connected Vehicles */
+	Security of communication links,
+	Data validity,
+	Security of devices,
+	Identity and liability,
+	Access control,
+	Privacy of drivers and vehicles
+},
+Attacks {
+	Threats to the Communication Links {
+		Eavesdropping,
+		Message dropping,
+		Message fabrication,
+		Message altering,
+		Replay attack
+	},
+	Threats to Data Validity {
+		Bogus data,
+		Cheating in aggregating data,
+		Wormhole attack
+	},
+	Threats to Devices {
+		Tampering the device hardware,
+		Tampering the device software,
+		Device replacing,
+		Denial of service - DoS,
+		Remotely controlling the vehicle,
+		Tampering the device firmware,
+		Unauthorized over the air update of the device
+	},
+	Threats to Identity and Liability of Vehicles {
+		Masquerade attack,
+		Sybil attack,
+		Repudiation attack
+	},
+	Threats to Access Control {
+		Unauthorized access
+	},
+	Threats to Privacy of Vehicles and Drivers {
+		Location privacy attack,
+		Driving behavior privacy
+	}
+},
+Attackers {
+	Greedy driver,
+	Snoop,
+	Prankster,
+	Insiders,
+	Malicious
+},
+
+Mitigations {
+	Solutions to Assure Secure Communication Between Parties {
+		Solutions for Secure Communication in In-Vehicle Network {
+			ECU authentication,
+			Message encryption,
+			Gateway firewalls
+		},
+		Solutions for Secure Communication in VANets,
+		Solution for Secure Communication Between Vehicles and Personal Devices,
+		Solutions for Secure Communication Between Vehicles and Service Centers
+	},
+	Solutions for Detecting False Data {
+		Detecting Malicious Data,
+		Protection Against Wormhole Attack,
+		Secure Data Aggregation for VANets
+	},
+	Solutions for Tampering with Devices {
+		Use of Devices That Include Hardware Security Module,
+		Over-the-Air Firmware Update,
+		Protection Against Denial of Service Attack
+	},
+	Solutions for Vehicle Identity and Liability,
+	Solution for Access Control,
+	Solutions for Privacy Protection
+}

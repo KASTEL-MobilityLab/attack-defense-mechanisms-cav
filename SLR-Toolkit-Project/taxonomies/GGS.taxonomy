@@ -1,0 +1,116 @@
+/* BibTeX key: Gaba2023
+ * ID:         S39
+ * Authors:    Seema Gaba, Monisha Gupta, Harmanjeet Singh
+ * Title:      A Comprehensive Survey on VANET Security Attacks
+ * URL:        https://doi.org/10.1063/5.0145236
+ */
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Integrity,
+	Authentication,
+	Non-Repudiation
+},
+
+Attacks {
+	Availability {
+		Denial of Service or Distributed Denial of Service,
+		Jamming,
+		Malware,
+		Broadcast tampering,
+		Blackhole,
+		Grayhole,
+		Greedy behavior,
+		Spamming
+	},
+	Confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		Man in the middle,
+		Social
+	},
+	Authenticity {
+		Sybil,
+		Tunneling,
+		GPS spoofing,
+		Node impersonation,
+		Free riding,
+		Replay,
+		Key and certification replication,
+		Message tampering, 
+		Masquerading
+	},
+	Integrity {
+		Masquerading,
+		Replay,
+		Message tampering,
+		Illusion
+	},
+	Nonrepudiation {
+		Repudiation attack
+	},
+
+	/* Table 1 */
+	Sybil,
+	Jamming,
+	Replay,
+	Non-repudiation,
+	Traffic Analysis or Eavesdropping,
+	Message Tampering,
+	Alteration,
+	Wormhole,
+	DOS and DDOS,
+	ID Disclosure,
+	Illusion,
+	Timing,
+	Impersonation,
+	Masquerading
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* Most of the suggested solutions are concrete ones for attack classes. */
+	Sybil {
+		Registration,
+		Position verification,
+		Radio resource testing,
+		Public key,
+		Timestamp series
+	},
+	
+	Jamming {
+		Frequency hopping technique
+	},
+	Replay {
+		Timestamp techniques
+	},
+	Traffic analysis or Eavesdropping {
+		Secret key for authentication
+	},
+	Message Tampering or Alteration {
+		Trust and Reputation Management Framework
+	},
+	Wormhole {
+		Packet Leash,
+		HEAP
+	},
+	DOS and DDOS {
+		IP-CHOCK
+	},
+	ID Disclosure {
+		Holistic Protocol
+	},
+	Illusion {
+		Plausibility Validation Network
+	},
+	Timing {
+		Trusted Platform Module
+	},
+	Impersonation or Masquerading {
+		Secure and Privacy Enhancing Communication Schemes
+	}
+}

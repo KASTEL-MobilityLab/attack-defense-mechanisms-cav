@@ -1,0 +1,101 @@
+/* BibTeX key: Quyoom2020
+ * ID:         S85
+ * Authors:    Abdul Quyoom, Aftab Ahmad Mir, Abid Sarwar
+ * Title:      Security Attacks and Challenges of VANETs : A Literature Survey
+ * URL:        https://doi.org/10.33851/jmis.2020.7.1.45
+ */
+   
+Protection Goals { /* Section IV */
+	Availability,
+	Authentication,
+	Integrity, /* not included as category of attacks listed below */
+	Confidentiality,
+	Non-Repudiation
+},
+
+Attacks { /* Section V */
+	Availability {
+		Spamming,
+		Broadcast Tampering,
+		Denial of Service and DDoS Attack,
+		Malware,
+		Black Hole Attack,
+		Greedy Drivers
+	},
+	Authentication and identification {
+		Replay and Playback Attack,
+		Sybil Attacks,
+		Masquerading,
+		Global Positioning System Spoofing,
+		Tunneling,
+		Message Tampering,
+		ID Disclosure,
+		Sending False Information,
+		Node Impersonation
+	},
+	Confidentiality {
+		/* no classification of attacks */
+	},
+	Privacy { /* not included in the protection goals listed above */
+		/* no classification of attacks */
+	},
+	Non-repudiation {
+		/* no classification of attacks */
+	},
+	Data trust { /* not included in the protection goals listed above */
+		/* no classification of attacks */
+	}
+	
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section 7.1. and Table 2 */
+	Privacy {
+		Location trailing {
+			ID based system
+		}
+	},
+	Availability {
+		Denial of Service {
+			IP Info Handling
+		},
+		Routing attacks {
+			Cryptography or Hashing or etc
+		}
+	},
+	Integrity and confidentiality {
+		Eavesdropping {
+			Creation of cipher
+		},
+		Replay {
+			Time-stamping
+		},
+		Bogus info {
+			Hashing, 
+			Asymmetric cryptography
+		}
+	},
+	Authenticity {
+		Sybil {
+			Radio resource testing,
+			Registration, 
+			Position verification
+			
+			/* table includes 'etc.', so perhaps these are only examples */
+		},
+		Impersonation {
+			Trust authority, 
+			PKI
+		},
+		Timing attack {
+			Encryption solution - TPM
+		},
+		Session hijacking {
+			Encryption,
+			Random SID generation
+		}
+	}
+}

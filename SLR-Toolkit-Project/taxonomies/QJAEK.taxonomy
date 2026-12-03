@@ -1,0 +1,47 @@
+/* BibTeX key: Qurashi2023
+ * ID:         S26
+ * Authors:    Junaid M. Qurashi, Kamal Mansur Jambi, Fawaz Alsolami, Fathy E. Eassa, Maher Khemakhem, Abdullah Ahmad Basuhail
+ * Title:      Resilient Countermeasures Against Cyber-Attacks on Self-Driving Car Architecture
+ * URL:        https://doi.org/10.1109/TITS.2023.3288192
+ */
+
+Protection Goals {
+	/* Not classified */
+},
+
+Attacks {
+	/* Attacks agains self-driving cars */
+	Spoofing,
+	Distributed Denial of Service,
+	Replay Attacks,
+	Relay Attacks,
+	Jamming Attacks,
+	OBD-II Port Attack,
+	Side-Channel Attacks,
+	Code Modification and Injection Attacks,
+	Adversarial Attacks on Machine and Deep Learning Algorithms
+},
+
+Attackers {
+	/* Not classified */
+},
+
+Mitigations { /* Figure 9 */
+	Resilient Techniques { /* ... in Cyber-Physical Systems */
+		Method-based {
+			Probabilistic-method {
+				State-estimation,
+				Stability-analysis,
+				Hybrid
+			},
+			Abstract-method {
+				Interval-based method,
+				Non-interval-based method
+			}
+		},
+		Model-based {
+			System-centric,
+			Human-system-centric
+		}
+	}
+}

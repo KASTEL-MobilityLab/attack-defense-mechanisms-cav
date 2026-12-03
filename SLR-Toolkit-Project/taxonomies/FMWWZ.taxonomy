@@ -1,0 +1,164 @@
+/* BibTeX key: Fang2024
+ * ID:         S115
+ * Authors:    Yukun Fang, Haigen Min, Xia Wu, Wuqi Wang, Xiangmo Zhao, Beatriz Martinez-Pastor, Rui Teixeira
+ * Title:      Anomaly diagnosis of connected autonomous vehicles: A survey
+ * URL:        https://doi.org/10.1016/j.inffus.2024.102223
+ */
+
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Table 14 */
+	Attacks by objects being attacked {
+		communication networks {
+			illusion attacks, 
+			tampering attacks, 
+			denial-of-service, 
+			jamming, 
+			sybil attacks, 
+			replay attacks, 
+			blackhole attacks, 
+			passive eavesdropping attacks
+		},
+		perception sensors and communication networks {
+			denial-of-service, 
+			black-hole attacks, 
+			replay attacks,
+			pseudospoofing, 
+			jamming,
+			impersonation, 
+			malware,
+			falsified-information attacks,
+			timing attacks
+		},
+		Machine learning - ML models {
+			adversarial ML attacks
+		},
+		perception sensors and communication networks 2 {
+			remote-access attacks,
+			physical-access attacks
+		},
+		subsystems of the autonomous control - autonomous driving sensors - V2X communication {
+			denial-of-service, 
+			black-hole attacks, 
+			replay attacks,
+			pseudospoofing, 
+			jamming,
+			impersonation, 
+			malware,
+			falsified-information attacks,
+			timing attacks
+		},
+		onboard sensors and cloud service and DL model {
+			physical attacks on sensors,
+			cyberattacks on cloud services,
+			adversarial ML attacks
+		},
+		communication networks {
+			in-vehicle network attacks,
+			V2X network attacks
+		},
+		communication networks 2 {
+			inter-vehicle communication attacks,
+			intra-vehicle communication attacks
+		},
+		perception sensors and operation system and control system and V2X communication {
+			physical attacks on sensors,
+			adversarial attacks, 
+			in-vehicle network attacks, 
+			V2X network attacks
+		},
+		in-vehicle network {
+			impersonation, 
+			modification,
+			sybil attacks, 
+			replay attacks,
+			CAN bus-off attacks, 
+			side-channel attacks
+		},
+		sensing components or ECUs or in-vehicle network or V2X network {
+			manipulation-based attacks,
+			identity-based attacks, 
+			service-based attacks, 
+			software-based attacks, 
+			data privacy related attacks, 
+			physical-access attacks
+		}
+	},
+
+	/* Table 15 */
+	Attacks on communication networks in CAV application {
+		In-vehicle network attacks {
+			remote sensor attacks,
+			GNSS spoofing attacks,
+			location trailing attacks,
+			attacks based on close proximity vulnerabilities,
+			CAN attacks,
+			ECU software flashing attacks,
+			integrated business attacks
+		},
+		V2X network attacks {
+			DoS attacks,
+			impersonation attacks,
+			replay attacks,
+			routing attacks,
+			data falsification attacks,
+			eavesdropping attacks,
+			password and key attacks
+		}
+	},
+	
+	
+	/* Table 16 */
+	/* Same as in https://gitlab.kit.edu/kit/kastel/ess/mobility/attack-vectors/slr/-/blob/main/project/taxonomies/BHGKS.taxonomy */
+	Attack techniques {
+		Manipulation-based attacks {
+			man-in-the-middle attacks,
+			injection attacks, 
+			tampering attacks, 
+			modification attacks
+		},
+		Identity-based attacks {
+			spoofing attacks,
+			impersonation attacks, 
+			replay attacks, 
+			sybil attacks,
+			passcode,
+			key attacks
+		},
+		Service-based attacks {
+			DoS or DDoS attacks, 
+			jamming attacks, 
+			routing attacks,
+			sensor blinding attacks,
+			spamming attacks
+		},
+		Software-based attacks {
+			malware attacks, 
+			ransomware attacks, 
+			attacks on machine learning models, 
+			mobile APP attacks
+		},
+		Attacks targeting data {
+			location trailing attacks,
+			eavesdropping attacks, 
+			traffic analysis attacks, 
+			home attacks
+		},
+		Attacks through physical access {
+			direct access attacks,
+			indirect access attacks
+		}
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* There is an overview of anomaly detection methods in Section 2.3, but i doubt that it fits here thematically */
+}

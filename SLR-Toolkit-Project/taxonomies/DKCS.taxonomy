@@ -1,0 +1,28 @@
+/* BibTeX key: Salek2022
+ * ID:         S95
+ * Authors:    M. Sabbir Salek, Sakib Mahmud Khan, Mizanur Rahman, Hsien-Wen Deng, Mhafuzul Islam, Zadid Khan, Mashrur Chowdhury, Mitch Shue
+ * Title:      A Review on Cybersecurity of Cloud Computing for Supporting Connected Vehicle Applications
+ * URL:        https://doi.org/10.1109/JIOT.2022.3152477
+ */
+
+   
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability,
+	Authentication,
+	Accountability,
+	Privacy
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

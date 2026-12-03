@@ -1,0 +1,52 @@
+/* BibTeX key: Limbasiya2022
+ * ID:         S62
+ * Authors:    Trupil Limbasiya, Ko Zheng Teng, Sudipta Chattopadhyay, Jianying Zhou
+ * Title:      A systematic survey of attack detection and prevention in Connected and Autonomous Vehicles
+ * URL:        https://doi.org/10.1016/j.vehcom.2022.100515
+ */
+   
+Protection Goals { /* Section 2.1 */
+	Authentication,
+	Availability,
+	Confidentiality,
+	Integrity,
+	User privacy
+},
+
+Attacks { /* Section 2.3 */
+	Impersonation,
+	Modification or fabrication,
+	Sybil,
+	Replay,
+	Injection,
+	CAN bus-off,
+	Side-channel,
+	Remote sensor
+},
+
+Attackers { /* Section 2.2 */
+	Side {
+		External, Internal
+	},
+	Activity {
+		Active, Passive
+	},
+	Position {
+		Local, Remote
+	}
+},
+
+Mitigations {
+	Attacks detection and prevention systems { /* Section 4, mapped to adversarial activities and In-Vehicle Network components in Fig. 5 */
+		Fingerprints, /* Section 4.1.1 */
+		Parameters monitoring, /* Section 4.1.2 */
+		Information-theoretic, /* Section 4.1.3 */
+		Machine learning, /* Section 4.1.4 */
+		Message authentication, /* Section 4.1.5 */
+		Other approaches {  /* Section 4.1.6 */
+			Anti Analysis,
+			Post Protection,
+			Fuzzing
+		}
+	}
+}

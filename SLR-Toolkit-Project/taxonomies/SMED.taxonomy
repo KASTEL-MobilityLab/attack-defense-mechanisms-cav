@@ -1,0 +1,125 @@
+/* BibTeX key: Sheik2024
+ * ID:         S84
+ * Authors:    Al Tariq Sheik, Carsten Maple, Gregory Epiphaniou, Mehrdad Dianati
+ * Title:      A Comprehensive Survey of Threats in Platooning - A Cloud-Assisted Connected and Autonomous Vehicle Application
+ * URL:        https://doi.org/10.3390/info15010014
+ */
+   
+Protection Goals { /* Section 5.1 */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Auditability and Traceability and Accountability and Non-Repudiation and Revocability,
+	Authenticity and Verifiability,
+	Privacy
+},
+
+Attacks { /* Figure 7 */
+	Inject unexpected items {
+		Traffic injection {
+			Message injection attack,
+			Message fabrication attack
+		},
+		Local code execution {
+			Malware attack
+		},
+		Code inclusion {
+			Remote code execution
+		}		
+	},
+	Abuse existing functionality {
+		Flooding {
+			Flooding attack,
+			Routing table overflow
+		},
+		Sustained user engagement {
+			Bus-off attack,
+			Spamming attack
+		},
+		Protocol manipulation {
+			TCP ACK storm
+		}
+	},
+	Collect and analyse information {
+		Interception {
+			Eavesdropping
+		},
+		Reverse engineering {
+			Side-channel attack
+		},
+		Footprinting {
+			ID disclosure attack,
+			Location tracking attack,
+			Trajectory tracking attack
+		}
+	},
+	Subvert access control {
+		Exploiting trust in client {
+			Man-in-the-middle attack
+		},
+		Privilege abuse {
+			Man-at-the-end attack
+		},
+		Exploitation of trusted credentials {
+			Session hijacking
+		}
+	},
+	Employ probabilistic techniques {
+		Packet fuzzing,
+		Password or Key attack
+	},
+	Manipulate timing and state {
+		Timing attack
+	},
+	Engage in deceptive intersections {
+		Content spoofing {
+			Message tampering attack,
+			Audio attack,
+			Replay attack,
+			GPS spoofing,
+			GPS time spoofing,
+			Camera or Radar or LiDAR spoofing
+		},
+		Identity spoofing {
+			Sybil attack,
+			Falsified entities attack,
+			Node impersonation,
+			Repudiation attack,
+			Key or Certificate replication
+		},
+		Manipulation of human behavior {
+			Illusion attack
+		}
+	},
+	Manipulate system resources {
+		Software integrity attack {
+			ECU tampering,
+			Rogue software update,
+			Map database poisoning
+		},
+		Infrastructure manipulation {
+			Traffic control attack,
+			Routing request modification,
+			Routing cache poisoning,
+			Black hole attack,
+			Grey hole attack,
+			Worm hole attack,
+			Byzantine attack,
+			Rushing attack 
+		},
+		Obstruction {
+			Channel interference attack,
+			GPS jamming,
+			Camera or Radar or LiDAR jamming,
+			Key fob jamming
+		}
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

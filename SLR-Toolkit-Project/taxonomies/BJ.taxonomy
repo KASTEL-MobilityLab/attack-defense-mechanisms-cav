@@ -1,0 +1,39 @@
+/* BibTeX key: Boucetta2022
+ * ID:         S287
+ * Authors:    Sara Imene Boucetta, Zsolt Csaba Johanyák
+ * Title:      Survey on Security Attacks in Software Defined VANETs
+ * URL:        https://doi.org/10.1109/SACI55618.2022.9919595
+ */
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Authentication,
+	Data integrity,
+	Non-repudiation
+},
+
+Attacks {
+	Availability {
+		Denial of Service,
+		Network Jamming,
+		Malware Attacks,
+		Spamming	
+	},
+	Confidentiality {
+		Eavesdropping,
+		Traffic analysis,
+		Man in the Middle attack
+	},
+	Authentication {
+		Tunnel and Worm Hole Attack,
+		Sybil attacks
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No mitigations were classified*/
+}

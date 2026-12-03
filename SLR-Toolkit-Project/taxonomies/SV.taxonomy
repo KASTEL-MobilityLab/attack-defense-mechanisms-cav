@@ -1,0 +1,23 @@
+/* BibTeX key: Sumithra2018
+ * ID:         S213
+ * Authors:    S. Sumithra, R. Vadivel
+ * Title:      An Overview of Various Trust Models for VANET Security Establishment
+ * URL:        https://doi.org/10.1109/ICCCNT.2018.8494009
+ */
+
+   
+Protection Goals {
+	/* They define Security Issues not goals */
+},
+
+Attacks {
+	/* They do not define attacks directly, but give different approaches to trust based security */
+},
+
+Attackers {
+	/* No specific attacker is specified */
+},
+
+Mitigations {
+	/* They compare different Trust models, to mitigate/compare to their defined security issues */
+}

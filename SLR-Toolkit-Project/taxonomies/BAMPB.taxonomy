@@ -1,0 +1,62 @@
+/* BibTeX key: Blazek2022
+ * ID:         S59
+ * Authors:    Thomas Blazek, Fjolla Ademaj, Stefan Marksteiner, Peter Priller, Hans-Peter Bernhard
+ * Title:      Wireless Security in Vehicular Ad Hoc Networks: A Survey
+ * URL:        https://doi.org/10.4271/12-06-02-0011
+ */
+   
+Protection Goals {
+	privacy /*confidentiality*/,
+	data verification /*integrity */,
+	authentication /*authenticity */,
+	availability,
+	non-repudiation,
+	real-time constraint
+},
+
+Attacks {
+		routing-based attacks {
+			wormhole,
+			blackhole,
+			greyhole,
+			isolation attacks
+		},
+		denial of service {
+			message exhaustion,
+			message flooding,
+			jamming
+		},
+		impersonation {
+			replay attacks,
+			source spoofing,
+			masquerade
+		},
+		data manipulation {
+			data injection,
+			false information dissemination,
+			location spoofing,
+			ranging manipulation
+		},
+		GPS attacks {
+			GPS jamming,
+			GPS spoofing
+		},
+		Reputation tampering {
+			sybil attacks,
+			message distortion
+		}, 
+		Passive attacks {
+			eavesdropping
+		},
+		Active attacks {
+			 attacks breaking a cipher or hash algorithm
+		}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* security feastures described for various communication standards, no structured taxonomy */
+}

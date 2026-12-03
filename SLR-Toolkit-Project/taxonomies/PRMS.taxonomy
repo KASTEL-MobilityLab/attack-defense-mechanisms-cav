@@ -1,0 +1,51 @@
+
+/* BibTeX key: Premasudha2016
+ * ID:         S268
+ * Authors:    B. G. Premasudha, V. Ravi Ram, J. Miller, R. Suma
+ * Title:      A Review of Security Threats, Solutions and Trust Management in VANETs
+ * URL:        http://perpetualinnovation.net/ojs/index.php/ijngc/article/view/299
+ */
+   
+Protection Goals { /* presented as security requirements */
+	Authenticity and Integrity,
+	Availability,
+	Non-Repudiation,
+	Access Control,
+	Message Confidentiality,
+	Privacy and Anonymity
+},
+
+Attacks {
+	Authenticity and Integrity {
+		Replay Attack,
+		GPS Spoofing,
+		Tunneling,
+		Position Faking,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration,
+		Sybil Attack
+	},
+	Availability {
+		DoS Attack {
+			centralized,
+			distributed
+		},
+		Black Hole Attack,
+		Broadcast Tampering,
+		Spamming
+	},
+	Confidentiality {
+		Eavesdropping,
+		Stealing Location Information
+	}
+},
+
+Attackers {
+	/* attacker classification only in the running text for DoS attacks */
+},
+
+Mitigations {
+	Public Key Infrastructure based Security Architectures,
+	ID-based cryptosystems
+	/* further, trust management models were discussed */
+}

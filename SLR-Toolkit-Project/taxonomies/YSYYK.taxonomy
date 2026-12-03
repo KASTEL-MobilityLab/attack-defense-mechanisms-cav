@@ -1,0 +1,182 @@
+/* BibTeX key: Yekta2023
+ * ID:         S140
+ * Authors:    Ali Recai Yekta, Dominik Spychalski, Erhan Yekta, Cenk Yekta, Stefan Katzenbeisser
+ * Title:      VATT&EK: Formalization of Cyber Attacks on Intelligent Transport Systems - a TTP based approach for Automotive and Rail
+ * URL:        https://doi.org/10.1145/3631204.3631867
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* 14 Attack Tactic Classes */
+	Manipulate Environment {
+		Downgrade Attacks via Rogue Base station,
+		Rogue Cellular Base Station,
+		Rogue Wi-Fi Access Points,
+		GNSS Attacks {
+			GNSS Spoofing Attacks,
+			GNSS Jamming
+		},
+		Sybil Attack,
+		Camera Attacks {
+			General Attacks on Camera Systems,
+			Camera Feature Attacks,
+			Blinding the Camera
+		},
+		LiDAR Attacks {
+			LiDAR Replay Attacks,
+			LiDAR Relaying Attack,
+			LiDAR Spoofing Attacks,
+			LiDAR Jamming or Saturation Attack
+		},
+		Spoofing FMCW Radar,
+		Black Hole Attacks,
+		TPMS Attacks {
+			TPMS Jamming,
+			TPMS Spoofing,
+			Attacks on Road Side Units and Balise
+		}
+	},
+	Initial Access {
+		RDS Attacks,
+		Malicious SMS,
+		Exploitation of Wi-Fi Stack,
+		Gain access to Wi-Fi Hotspot,
+		Exploitation via Bluetooth,
+		Exploitation via C-V2X,
+		Exploitation via DSRC,
+		Exploitation via Repair Shop or Garage or Factory,
+		Exploitation of OBD Dongles,
+		Hardware addition {
+			Hardware Addition CAN-Injection,
+			Connect device network via USB-Ethernet,
+			Code Execution via USB,
+			Code Execution via SD Card,
+			Code Execution via CD
+		},
+		Exploitation via OBD Interface,
+		Supply Chain Compromise,
+		Unsecured Web APIs,
+		Hacking in-vehicle apps,
+		Malicious App Delivery,
+		Drive-by Compromise,
+		Exploitation via charging station,
+		Keyless Go Attacks {
+			Replay Attack,
+			Relay Attack,
+			Roll Jam Attack,
+			Roll Back Attack
+		},
+		Service Compartment Access,
+		Maintenance Notebook Infection,
+		Exploitation of Internet Accessible Device,
+		Remote Maintenance Accesspoint
+	},
+	Execution {
+		Command and Scripting Interpreter,
+		Inter-process Communication D-Bus,
+		Native API,
+		Scheduled Task or Job,
+		User Execution
+	},
+	Persistence {
+		Persistence via Credentials,
+		Firmware Installation - Reprogram ECU,
+		Modify OS Kernel or Boot - System Partition,
+		Modify TEE
+	},
+	Privilege Escalation {
+		Exploit Application Vulnerability,
+		Exploit OS Vulnerability,
+		Hardware Fault Injection,
+		Exploit TEE Vulnerability,
+		Reprogram ECU for privilege escalation
+	},
+	Defense Evasion {
+		Bypass SecurityAccess,
+		Bypass Code Signing Check,
+		Firmware Installation - Reprogram ECU Downgrade,
+		Deactivate Engine Immobilizer,
+		Downgrade to insecure protocol,
+		Enable Remote Functions
+	},
+	Credential Access {
+		Adversary-in-the-Middle,
+		Brute Force,
+		Input Capture,
+		SMS Message Capture,
+		Network Sniffing,
+		OS Credential Dumping,
+		Unsecured Credentials,
+		Exploit TEE Vulnerability
+	},
+	Discovery {
+		ECU Discovery,
+		ECU Service Discovery,
+		Network Service Scanning
+	},
+	Lateral Movement {
+		Exploitation of Remote Services,
+		Remote Services,
+		Replication Through Removable Media,
+		Exploit ECU for Lateral Movement,
+		Bridge Vehicle Networks
+	},
+	Collection {
+		Gather information about ECU,
+		Adversary-in-the-Middle,
+		Audio Capture,
+		Input Capture,
+		Screen Capture,
+		Video Capture
+	},
+	Command and Control C2 {
+		C2 via SMS,
+		C2 via Short Range Wireless Communication,
+		C2 via Mid Range Wireless Communication,
+		C2 via Wide Range Wireless Communication
+	},
+	Exfiltration {
+		Exfiltration via Memory mapped Registers,
+		Exfiltration via Removable Media,
+		Exfiltration via SMS,
+		Exfiltration via C-V2X,
+		Exfiltration via DSRC
+	},
+	Affect Vehicle Function {
+		Control Horn,
+		Control HVAC,
+		Control Engine,
+		Control Doors,
+		Control Lights,
+		Control Airbag,
+		Control Windows,
+		Speed control,
+		Speed control via Radio,
+		Stop Vehicle via Radio,
+		Manipulate Passenger Information System,
+		Control Instrument Panel Cluster IPC,
+		Denial of Service DoS,
+		Message Injection,
+		Control Brake
+	},
+	Impact {
+		Denial of Control,
+		Denial of View,
+		Loss of Control,
+		Enable premium features,
+		Chip Tuning,
+		Odometer fraud,
+		Vehicle Theft
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

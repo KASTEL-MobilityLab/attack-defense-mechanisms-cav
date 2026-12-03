@@ -1,0 +1,73 @@
+/* BibTeX key: Asuquo2018
+ * ID:         S2
+ * Authors:    Philip Michael Asuquo, Haitham S. Cruickshank, Jeremy Morley, Chibueze P. Anyigor Ogah, Ao Lei, Waleed Hathal, Shihan Bao, Zhili Sun
+ * Title:      Security and Privacy in Location-Based Services for Vehicular and Mobile Communications: An Overview, Challenges, and Countermeasures
+ * URL:        https://doi.org/10.1109/JIOT.2018.2820039
+ */
+   
+Protection Goals {
+	Security Requirements {
+		Authentication,
+		Confidentiality,
+		Traceability and Revocation,
+		Efficiency /*of cryptographic protocols */
+	},
+	Privacy Requirements {
+		Short-Term Linkability,
+		Long-Term Unlinkability,
+		Anonymity,
+		Pseudonymity,
+		Accountability /*Nonrepudiation*/,
+		Location Privacy
+	}
+	
+},
+
+Attacks {
+	Privacy Attack in location-based services {
+		Trace Analysis Attack,
+		Colluding Attack,
+		Location Linking,
+		Query Sampling,
+		Snapshot Location Attack,
+		Query Tracking Attack,
+		Trajectory Attack,
+		De-Obfuscation Attack,
+		Timing Attack,
+		Transition Attack,
+		Reconstruction Attack,
+		Inference Attack
+	}
+},
+
+Attackers {
+	Range {
+		Global, 
+		Local
+	},
+	Activity { /* Distinguishing feature was not mentioned in the paper */
+		Active,
+		Passive
+	},
+	Choice of attacking technique or strategy {
+		Static,
+		Adaptive
+	},
+	Side { /*Distinguishing feature was not mentioned in the paper */
+		Internal,
+		External
+	}
+},
+
+Mitigations {
+	Privacy Enhancing Schemes That Address Location Privacy {
+		Mix-Zones Approaches in Vehicular Networks,
+		Silent Period Schemes in Vehicular Networks,
+		Caching Schemes in Vehicular Networks,
+		Obfuscation Approaches in Vehicular Networks
+	},
+	Privacy-Preserving Authentication Schemes That Address Location Privacy in Vehicular Networks { /* cryptographic approaches */
+		Symmetric Key Authentication Schemes,
+		Asymmetric Key Authentication Schemes	
+	}
+}

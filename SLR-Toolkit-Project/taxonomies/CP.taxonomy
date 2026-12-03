@@ -1,0 +1,72 @@
+/* BibTeX key: Choudhary2019
+ * ID:         S271
+ * Authors:    Shivani Choudhary, Kamlesh Purohit
+ * Title:      VANET: Its applications, security requirements, types of attacks and its corrective measures
+ * URL:        https://doi.org/10.1109/GUCON.2018.8674976
+ */
+
+   
+Protection Goals {
+	/* from Table in Section VI */	
+	Privacy,
+	Authentication,
+	Availability,
+	Confidentiality,
+	Message-Integrity,
+	Non-Repudiation,
+	Integrity
+},
+
+Attacks {
+	Attacks on Availability {
+		Denial Of Service,
+		Flooding,
+		Spamming,
+		Malware,
+		Black-Hole Attack,
+		Distributed Denial Of Service
+	},
+	Authentication Attacks {
+		Masquerading,
+		Impersonation Attacks,
+		Sybil-Attacks,
+		Replay-Attacks,
+		GPS-Spoofing
+	},
+	Attack on Privacy {
+		Identity-Revealing,
+		Location-Tracing,
+		Information-Disclosure
+	},
+	Attacks on Confidentiality {
+		Eavesdropping
+	},
+	Illusion Attacks,
+	Malicious Attacks,
+	Message Suppression or Alteration Attack
+},
+
+Attackers {
+	/* Attackers can be classified according to 4 dimensions, feature naming taken from AWGBT.taxonomy*/
+	Identity {/* Distinguishing feature is not explicitly named in the paper */
+		Outsider, 
+		Insider
+	},
+	Method { /* Distinguishing feature is not explicitly named in the paper */
+		Passive,
+		Active
+	},
+	Intention { /* Distinguishing feature is not explicitly named in the paper */
+		Malicious,
+		Rational
+	},
+	Range {
+		Local,
+		Extended
+	}
+	
+},
+
+Mitigations {
+	/* Concrete measures were discussed, and for each set of methods, a corresponding set of attacks and protection goals was associated*/
+}

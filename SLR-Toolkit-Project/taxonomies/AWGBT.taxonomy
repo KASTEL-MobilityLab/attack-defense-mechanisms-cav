@@ -1,0 +1,86 @@
+/* BibTeX key: Arif2020
+ * ID:         S106
+ * Authors:    Muhammad Arif, Guojun Wang, Oana Geman, Valentina Emilia Balas, Peng Tao, Adrian Brezulianu, Jianer Chen
+ * Title:      SDN-based VANETs, security attacks, applications, and challenges
+ * URL:        https://doi.org/10.3390/app10093217
+ */
+
+/* Focus of taxonomy on VANETs based on software defined networks (SDN) */
+   
+Protection Goals { /* referred to as security measures */
+	Availability,
+	Access Control,
+	Integrity,
+	Confidentiality,
+	Non Repudiation,
+	Forensic Support,
+	Intrusion Detection,
+	Privacy,
+	Change Prevention
+	
+	/* In addition, the taxonomy in Figure 10 also includes "Accountability" as security objective */
+},
+
+Attacks {
+	Attacks on the Resource Consumption of the Control Plane,
+	Poisoning Attack on the Network Topology,
+	Denial of Service Attacks {
+		Distributed Denial of Service
+	},
+	Rule Conflicts,
+	Privacy Attack,
+	Forgery Attack,
+	Tampering Attack,
+	Jamming Attack,
+	Impersonation Attack,
+	Black Hole and Gray Hole Attacks,
+	Wormhole Attack,
+	Man-in-the-Middle Attack,
+	Bogus Information {
+		False Position Information,
+	  	GPS Spoofing,
+	  	Illusion Attack
+	},
+	Replay Attack,
+	Sybil and Masquerade Attack,
+	Timing Attack,
+	Snooping Attack 
+},
+
+Attackers {
+	Side { /* Distinguishing feature is not explicitly named in the paper */
+		Internal,
+		External
+	},
+	Intention { /* Distinguishing feature is not explicitly named in the paper */
+		Rational,
+		Malicious
+	},
+	Activity { /* Distinguishing feature is not explicitly named in the paper */
+		Passive,
+		Active
+	}
+},
+
+Mitigations { /* Besides "security solutions", Figure 10 also classifies "security objectives" */
+	Security Solutions {
+		Secure Design,
+		Security Audit,
+		Security Enforcement Policies,
+		Security Analysis,
+		Security Enhancement,
+		Support Open Platform,
+		Security Rules and Policies
+	},
+	Security Objectives {
+		Secure Application Development,
+		Accountability,
+		Malware Protection,
+		Security Monitoring,
+		Securing DoS,
+		Secure Architecture,
+		Firewall Security Enhancement,
+		Other Security Protection Methods,
+		Fault Tolerance
+	}
+}

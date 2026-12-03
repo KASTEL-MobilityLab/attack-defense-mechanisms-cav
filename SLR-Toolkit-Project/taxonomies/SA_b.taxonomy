@@ -1,0 +1,49 @@
+/* BibTeX key: Sumra2022
+ * ID:         S199
+ * Authors:    Irshad Ahmed Sumra, Ahmad Naeem Akhtar
+ * Title:      Security Issues and Challenges in Vehicular Big Data Network (VBDN): A Survey
+ * URL:        https://doi.org/10.1007/978-3-031-19968-4_3
+ */
+   
+Protection Goals {
+	/* Security Requirements */
+	Identification,
+	Authentication,
+	Privacy Conservation,
+	Untraceability,
+	Unlinkability,
+	Non-Repudiation,
+	Confidentiality,
+	Availability,
+	Trust
+},
+
+Attacks {
+	Threats to Availability {
+		DoS Attack,
+		Broadcast Tampering,
+		Malware,
+		Spamming,
+		Black Hole Attack
+	},
+	
+	Threats to Authenticity {
+		Masquerading,
+		GPS Spoofing,
+		Replay Attack,
+		Tunneling Attack,
+		Fake Position Attack,
+		Message Tampering
+	},
+	
+	/* Threats to Confidentiality are categorised but no attacks given */
+	Threats to Confidentiality
+},
+
+Attackers {
+	/* No specific attackers are given */
+},
+
+Mitigations {
+	/* No mitigations are given */
+}

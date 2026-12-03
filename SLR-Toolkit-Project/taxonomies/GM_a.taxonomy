@@ -1,0 +1,38 @@
+/* BibTeX key: Groza2018
+ * ID:         S130
+ * Authors:    Bogdan Groza, Pal-Stefan Murvay
+ * Title:      Security Solutions for the Controller Area Network: Bringing Authentication to In-Vehicle Networks
+ * URL:        https://doi.org/10.1109/MVT.2017.2736344
+ */
+
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Cryptographic Security at the Application layer {
+		Regular Key Sharing and MAcs,
+		Group Key Sharing,
+		Time Synchronization,
+		Efficient Signal Allocation
+	},
+	Security at the Physical layer {
+		Sharing the Keys,
+		Obstructing Forged Frames in the Physical Layer,
+		Hiding Authentication Bits with cAN__ cAN-AUTH
+	},
+	Security by Physical characteristics {
+		Fingerprinting Physical Signals,
+		Using clock Skews to Detect Intrusions
+
+	}
+}

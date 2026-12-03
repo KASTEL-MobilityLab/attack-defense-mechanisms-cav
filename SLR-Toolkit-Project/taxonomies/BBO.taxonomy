@@ -1,0 +1,64 @@
+/* BibTeX key: Bouchelaghem2020
+ * ID:         S14
+ * Authors:    Siham Bouchelaghem, Abdelmadjid Bouabdallah, Mawloud Omar
+ * Title:      Autonomous Vehicle Security: Literature Review of Real Attack Experiments
+ * URL:        https://doi.org/10.1007/978-3-030-68887-5_15
+ */
+   
+Protection Goals {
+	Authentication and Trustworthiness,
+	Integrity,
+	Non-repudiation and accountability,
+	Confidentiality and privacy,
+	Availability,
+	Authorization,
+	Data freshness
+},
+
+Attacks {
+	Attack Surfaces in Autonomous Vehicles { /* Classification extracted from Figure 2 */
+		Attacks on the vehicle,
+			/* Sensors, In-vehicle network, Vehicular communications */
+		Attacks on the environment,
+			/* Road signs, Traffic lights, Charging stations, Neighbor vehicles */
+		Attacks on software and mobile applications
+			/* Firmware updates, Internet-connected features */
+	},
+	Experimented security attacks { /* Classification extracted from Table 1 */
+		Relay and Spoofing,
+		Blinding - DoS,
+		Jamming and spoofing,
+		Malicious code injection,
+		Eavesdropping,
+		Spoofing,
+		Jamming and Replay,
+		DARTS,
+		Phantom attacks,
+		DoS,
+		Timing values modification,
+		Light control,
+		Code modification,
+		Man-in-the-middle,
+		Hijacking,
+		Jamming
+	},
+	Threats { /* Classification extracted from Table 2 */
+		Vehicle could be tracked,
+		Deliver malicious GPS data to cause drift off course,
+		Using diagnostic line against the vehicle and denying the changes,
+		Manipulate camera data in order to fake an object,
+		Reflash the ECU firmware in order to send arbitrary CAN messages,
+		Jam GPS signal received by the vehicle,
+		Manipulate the software configurations sent to the Brakes,
+		Turning on or off the vehicle functions without passenger interaction,
+		Sensor data can be attacked through DOS
+	}
+},
+
+Attackers {
+	/* no Attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

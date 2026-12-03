@@ -1,0 +1,41 @@
+/* BibTeX key: Islam2021
+ * ID:         S303
+ * Authors:    Aminul Islam, Sudhanshu Ranjan, Arun Pratap Rawat, Soumayadev Maity
+ * Title:      A comprehensive survey on attacks and security protocols for VANETs
+ * URL:        https://doi.org/10.1007/978-981-33-4543-0_62
+ */
+Protection Goals {
+	Availability,
+	Integrity,
+	Authentication,
+	Confidentiality,
+	Non Repudiation
+},
+
+Attacks {
+	Availability {
+		Spamming Attack,
+		Broadcast Tampering Attack,
+		Denial of Service Attack - DoS,
+		Malware Attack
+	},
+	Authentication {
+		Replay Attack,
+		Sybil Attack,
+		Masquerading Attack,
+		Global Positioning Attack,
+		Message Tampering Attack,
+		Impersonation Attack,
+		Tunneling Attack
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Public key infrastructure based schemes,
+	Elliptic curve cryptography schemes,
+	ID-based signature schemes
+}

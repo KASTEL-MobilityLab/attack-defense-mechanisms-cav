@@ -1,0 +1,60 @@
+/* BibTeX key: Deng2021
+ * ID:         S17
+ * Authors:    Yao Deng, Tiehua Zhang, Guannan Lou, Xi Zheng, Jiong Jin, Qing-Long Han
+ * Title:      Deep Learning-Based Autonomous Driving Systems: A Survey of Attacks and Defenses
+ * URL:        https://doi.org/10.1109/TII.2021.3071405
+ */
+
+/* Deep Learning-Based Autonomous Driving Systems: A Survey of Attacks and Defenses */
+Protection Goals {
+	/* No specific protection goals are mentioned */
+},
+
+Attacks {
+	Physical Attacks on Sensor {
+		Jamming Attack,
+		Spoofing Attack
+	},
+	Cyberattacks on Cloud Services,
+	Adversarial Attacks on Deep Learning Models in Perception and Decision Layers {
+		White-Box Methods {
+			Gradient-based methods,
+			Optimization-based methods,
+			Generate model-based methods
+		},
+		Black-Box Methods {
+			Transfer-based methods,
+			Score-based methods,
+			Decision-based methods
+		},
+		Adversarial Evasion Attacks on ADS,
+		Adversarial Poisoning Attacks on ADS
+	}
+},
+
+Attackers {
+	/* No attacker distinction given */
+},
+
+Mitigations {
+	/* They list some defence methods for these categories, but not actual classification is performed */
+	
+	/* Defense Methods from Section IV. defense methods */
+	Defense Against Physical Sensor Attacks,
+	Defense for Cloud Services,
+	Defense Against Adversarial Evasion Attacks,
+	Defense Against Adversarial Poisoning Attacks,
+	
+	/* Table III Adversarial Defenses */
+	Proactive defense {
+		Adversarial training,
+		Defensive distillation,
+		Model ensemble,
+		Network regularization,
+		Certified robustness	
+	},
+	Reactive defenses {
+		Adversarial detection,
+		Adversarial transformation
+	}
+}

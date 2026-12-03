@@ -1,0 +1,74 @@
+/* BibTeX key: Mokhtar2015
+ * ID:         S273
+ * Authors:    Bassem Mokhtar, Mohamed Azab
+ * Title:      Survey on Security Issues in Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1016/j.aej.2015.07.011
+ */
+   
+Protection Goals {
+	Data Authentication and Integrity,
+	Data Confidentiality,
+	Vehicle Privacy and Anonymity,
+	Access Control,
+	Data Non-Repudiation,
+	Integrity,
+	Vehicle ID Traceability,
+	Scalability,
+	Efficiency and Robustness,
+	Forgery,
+	Availability,
+	Anti-Jamming,
+	Impersonation,
+	Resistance against In-Transit Traffic and On-Board Tampering
+},
+
+Attacks {
+
+	/* Section 1.5 */
+	Message spoofing,
+	Message replay attack,
+	Integrity attack,
+	Impersonation attack,
+	Denial of Service - DoS - attack,
+	Movement tracking,
+
+	/* Section 2 */
+	Protocol Layer {
+		Application Layer {
+			Malicious code attacks,
+			Repudiation attacks			
+		},
+		Transport Layer {
+			SYN flooding attack,
+			Session hijacking,
+			TCP ACK storm			
+		},
+		Network Layer {
+			Routing Protocols {
+				Routing table overflow attack,
+				Routing cache poisoning attack
+			},
+			Rushing attacks,
+			Wormhole attack,
+			Black hole attack,
+			Byzantine attack,
+			Resource consumption attack,
+			Location disclosure attack
+		},
+		Data Link Layer {
+			/* no classification */
+		},
+		Physical Layer {
+			Eavesdropping,
+			Interference and jamming	
+		}
+	}
+},
+
+Attackers {
+	/* no attackers were classified */
+},
+
+Mitigations {
+	/* no mitigations were classified, only described in text */
+}

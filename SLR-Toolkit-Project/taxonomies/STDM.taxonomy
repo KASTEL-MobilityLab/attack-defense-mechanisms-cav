@@ -1,0 +1,29 @@
+/* BibTeX key: Shivanand2021
+ * ID:         S246
+ * Authors:    B. Shivanand, Shrikant S. Tangade, Geetha D. Devanagavi, Sunilkumar S. Manvi
+ * Title:      A Survey on Security and Safety in Vehicular Ad hoc Networks (VANETs) Cloud
+ * URL:        https://doi.org/10.1007/978-981-16-1056-1_25
+ */
+   
+Protection Goals {
+	Identity Authentication,
+	Data Reliability,
+	Non-Repudiation,
+	Privacy,
+	Authorization,
+	Availability,
+	Confidentiality,
+	Entity Revocation /*e.g., withdraw malicious cars */
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

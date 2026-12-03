@@ -1,0 +1,41 @@
+/* BibTeX key: Wagner2014
+ * ID:         S3
+ * Authors:    Isabel Wagner, David Eckhoff
+ * Title:      Privacy assessment in vehicular networks using simulation
+ * URL:        https://doi.org/10.1109/WSC.2014.7020152
+ */
+Protection Goals {
+	Anonymity,
+	Unlinkability,
+	Undetectability,
+	Plausible deniability or Repudiation,
+	Confidentiality
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	Internal vs External {
+		internal,
+		external
+	},
+	Local vs Global {
+		local,
+		global
+	},
+	Active vs passive {
+		active,
+		passive
+	},
+	Static vs adaptive {
+		static,
+		adaptive
+	},
+	Prior Knowledge
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

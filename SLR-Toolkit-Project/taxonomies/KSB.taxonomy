@@ -1,0 +1,40 @@
+/* BibTeX key: Kushwaha2014
+ * ID:         S244
+ * Authors:    Deepak Kushwaha, Piyush Kumar Shukla, Raju Baraskar
+ * Title:      A Survey on Sybil Attack in Vehicular Ad-hoc Network
+ * URL:        https://doi.org/10.5120/17262-7614
+ */
+   
+Protection Goals {
+	/*no classification was found in the paper. */
+},
+
+Attacks {
+	Denial of Service Attack,
+	Spamming,
+	Black Hole Attack,
+	Replay Attack,
+	GPS Spoofing,
+	Position Faking,
+	Message Tampering,
+	Broadcast Tampering,
+	Malware,
+	Sybil Attack
+},
+
+Attackers {
+	/*no classification was found in the paper. */
+},
+
+/*two classifications for the mitigations */
+Mitigations {
+		
+	Sybil Defense Techniques{
+		trusted certificates-based {
+			centralized schemes,
+			cryptographic schemes
+		} ,
+		resource testing-based schemes/* most are decentralized */,
+		social network-based schemes
+	}
+}

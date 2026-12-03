@@ -1,0 +1,53 @@
+/* BibTeX key: Hemalatha2021
+ * ID:         S155
+ * Authors:    R. Hemalatha
+ * Title:      A Survey: Security Challenges of VANET and Their Current Solution
+ * URL:        https://doi.org/10.17762/turcomat.v12i2.1179
+ */
+
+Protection Goals {
+	Authentication,
+	Confidentiality,
+	Availability,
+	Integrity
+},
+
+Attacks {
+	Attacks on Authentication {
+		Dos,
+		Replay attack,
+		Message spoofing,
+		Bogus information,
+		Sybil attack
+	},
+	Attacks on Confidentiality {
+		Eavesdropping,
+		Blackhole or Greyhole,
+		Man-in the middle,
+		Timing attacks,
+		Injection attack,
+		Location tracking,
+		Brute force,
+		Id disclosure
+	},
+	Attacks on Availability {
+		Flooding attack,
+		Jamming attack,
+		Amalgamation attacks
+	},
+	Attacks on Integrity {
+		Alter the Real message,
+		Forgery attacks,
+		Illusion attack,
+		Masquerading,
+		Broadcast tampering
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

@@ -1,0 +1,36 @@
+/* BibTeX key: Novak2023
+ * ID:         S100
+ * Authors:    Andrej Novak, Alexei Ivanov
+ * Title:      Network Security Vulnerabilities in Smart Vehicle-to-Grid Systems Identifying Threats and Proposing Robust Countermeasures
+ * URL:        https://journals.sagescience.org/index.php/jamm/article/view/78
+ */
+   
+Protection Goals {
+	/* No protection goals classified */
+},
+
+Attacks {
+	Eavesdropping,
+	Man-in-the-Middle Attacks,
+	Denial of Service and Distributed Denial of Service Attacks,
+	Physical Tampering,
+	Malware and Firmware Attacks,
+	Replay Attacks,
+	False Data Injection,
+	Identity Spoofing
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	End-to-End Encryption,
+	Authentication Protocols,
+	Deep Learning Based Intrusion Detection Systems,
+	Regular Firmware Updates,
+	Rate Limiting,
+	Physical Security Measures,
+	Time-Stamping and Sequence Numbers,
+	Role-Based Access Control	
+}

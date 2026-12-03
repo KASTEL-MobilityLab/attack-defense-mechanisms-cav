@@ -1,0 +1,232 @@
+/* BibTeX key: Gupta2023
+ * ID:         S25
+ * Authors:    Sandeep Gupta, Carsten Maple, Roberto Passerone
+ * Title:      An Investigation of Cyber-Attacks and Security Mechanisms for Connected and Autonomous Vehicles
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3307473
+ */
+
+   
+Protection Goals {
+	Availability,
+	Authentication,
+	Confidentiality,
+	Integrity,
+	Non-repudiation,
+	Privacy
+},
+
+Attacks {
+	/*different classifications were suggested */
+
+	Tier-based classification { /* Figure 6 */
+		Software Attacks {
+			Fake node or Sybil attack {
+				/* subclassification given in the running text only {
+					communication {direct, indirect},
+					identities {fabricated, stolen},
+					timing { /*feature not explicitly mentioned in the paper
+						simultaneous, non-simultaneous
+					} 
+					*/
+				}, 
+			Replay attack,
+			AI or ML attack
+				{
+					/* concrete manifestations enumerated in the running text: 
+					deceive traffic sign recognition /*manipulation of traffic signs* /,
+					data falsification,
+					mislead models for misclassifying an input /*false driving maneuver signals* /,
+					poisoning attack*/
+				},
+			Social engineering attack { 
+				/*examples given in the running text {
+					baiting,
+					scareware,
+					pretexting,
+					phishing,
+					spear-phishing*/
+				},
+			System-s availability,
+			Denial of Sleep attack 
+				/* examples from the running text {
+					Packet Flooding,
+					Hello Flood
+				} */,
+			Malicious code attack /*malware*/,
+			Injection attack /*XSS*/
+		}, 
+		Network Attacks {
+			Man-in-The-Middle 
+				/* subclasses from the running text {
+					spoofing-based attacks,
+					Secure Socket Layer and Transport Layer Security,
+					border gateway protocol attack,
+					false base station attack
+				} */ ,
+			Eavesdropping or sniffing,
+			Denial of Service attack,
+			Distributed Denial of Service attack,
+			Routing attacks,
+			Black- and Gray-hole attacks,
+			Wormhole attack
+		},
+		Hardware Attacks {
+			Node-capture,
+			Side-channel attack,
+			Timing attack,
+			Cryptanalysis attack 
+				/* concrete manifestations in the running text {
+					Known-Plaintext Analysis,
+					Chosen-Plaintext Analysis,
+					Ciphertext-Only Analysis,
+					Man-in-the-Middle Attack
+				*/ }
+	}, 
+	
+	Subsystem-based classification { /* Table 39 */
+		OBD {
+			MiTM attack,
+			Malicious self-diagnostic applications,
+			DoS attack
+		},
+		ECUs {
+			Code injection and reprogramming ECUs,
+			Power and electromagnetic side-channel attack
+		},
+		CAN {
+			Eavesdropping,
+			DoS attack, 
+			Replay attack and unauthorized data transmission,
+			Bus fuzzing - frame falsifying - injection attack
+		},
+		LiDAR {
+			Spoofing,
+			Jamming,
+			Random modulation,
+			Signals counterfeiting
+		},
+		Radar {
+			Spoofing, 
+			Jamming,
+			Signals counterfeiting
+		},
+		GPS {
+			Location trailing,
+			Spoofing,
+			Signals counterfeiting
+		},
+		Image sensors {
+			Camera blinding,
+			Adversarial images injection
+		},
+		Ultrasonic sensors {
+			Spoofing,
+			Jamming
+		},
+		Communication mechanisms {
+			Falsified information,
+			Dos or DDoS,
+			Impersonation or Sybil attacks,
+			Eavesdropping
+		},
+		RSU {
+			Timing attack,
+			Spoofing,
+			DoS attack,
+			Sybil attack
+		},
+		VANET {
+			Message alteration,
+			DoS,
+			Impersonation attack,
+			Time and location-based attack
+		}
+	}
+},
+
+Attackers {
+	/* Figure 9, could also be a classification of attacks? */
+	
+	Less targeted attacks and less capable attackers {
+		Prankster,
+		Script kiddies
+	},
+	Targeted attacks but less capable attackers {
+		Black hat hackers and evil doers,
+		Ethical hackers,
+		Hacktivists,
+		Knowledgeable insiders
+	},
+	Less targeted attacks but capable attackers {
+		Organized Crime,
+		Malware
+	},
+	Targeted attacks and capable attackers {
+		State sponsored,
+		Industrial espionage
+	}
+},
+
+Mitigations {
+	/* generally concrete mitigations were discussed but also surveys classifying the mitigations further */
+	
+	/* Table 39 */
+	Subsystem-based classification {
+		OBD {
+			Maintain authenticity and integrity and privacy
+		},
+		ECUs {
+			Secure firmware updates,
+			Robust access mechanism
+		},
+		CAN {
+			Confidentiality and authenticity and privacy of CAN messages,
+			Intrusion detection system based defense techniques,
+			Securing telematics ECUs,
+			Cryptography,
+			Clock skew of CAN messages,
+			Network segmentation
+		},
+		LiDAR {
+			Dynamic watermarking,
+			Reduction of signal-receiving angle,
+			Pulses transmission in random directions,
+			Pulse- and waveforms randomization,
+			Device fingerprinting,
+			Data authentication
+		},
+		Radar {
+			Signal filtering,
+			Spatio-Temporal Challenge-Response
+		},
+		GPS {
+			Receiver autonomous integrity monitoring,
+			Receiver-autonomous angle-of-arrival spoofing countermeasure,
+			Signal filtering
+		},
+		Image sensors {
+			Deploy multiple cameras,
+			Near-infrared cut filter,
+			Special optics
+		},
+		Ultrasonic sensors {
+			Acoustic quieting 
+		},
+		Communication mechanisms {
+			Robust authentication methods,
+			Neighboring nodes grouping,
+			Periodic communications,
+			IDS,
+			Consistency check
+		}, 
+		RSU {
+			Robust routing protocol,
+			Dynamic certificate scheme-based protection
+		},
+		VANET {
+			Trust management schemes,
+			Intrusion detection systems,
+			Cryptography schemes
+		}		
+	}
+}

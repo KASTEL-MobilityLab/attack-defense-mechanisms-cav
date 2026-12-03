@@ -1,0 +1,63 @@
+/* BibTeX key: Aliwa2022
+ * ID:         S240
+ * Authors:    Emad Aliwa, Omer F. Rana, Charith Perera, Peter Burnap
+ * Title:      Cyberattacks and Countermeasures for In-Vehicle Networks
+ * URL:        https://doi.org/10.1145/3431233
+ */
+ 
+Protection Goals {
+	/* no explicit categorization */
+},
+
+Attacks {
+	Attacks against the CAN Bus { /* also physical vs. remote */
+		CAN Bus Sniffing,
+		CAN Bus fuzzing attack,
+		CAN Bus frame falsifying attack,
+		CAN Bus injection attack,
+		CAN Bus DoS attack,
+		ECU impersonation
+	} 
+},
+
+Attackers {
+	Position {
+		Inside,
+		Outside
+	}
+},
+
+Mitigations {
+	CAN Bus Security Mechanisms {
+		Using Cryptography { /* among the criteria that were analyzed: mitigated attacks, hardware vs software, real time, bus load, CIA */
+			CAN Frame Authentication,
+			CAN Frame Encryption
+		},
+		In-vehicle Intrusion Detection Systems {
+			Type {
+				IDS based on signature,
+				IDS based on anomaly detection {
+					IDS based on statistical techniques {
+						/* Heretical Temporal Memory,
+						One ANOVA,
+						Hamming Distance,
+						Entropy,
+						Z-Score ARIMA,
+						CAN ID FRequency,
+						Response time using remote frqme request and replay */
+					},
+					Machine Learning-based approaches {
+						/* Hidden Markov Models,
+						Support Vector Machine,
+						Neural Networks,
+						Decision Trees,
+						Nearest Neighbour Classifier,
+						Bayesian Networks */
+					},
+					IDS based on physical characteristics
+				}
+			}
+			
+		}
+	}
+}

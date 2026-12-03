@@ -1,0 +1,69 @@
+/* BibTeX key: Gayathri2021
+ * ID:         S204
+ * Authors:    M. Gayathri, C. Gomathy
+ * Title:      A deep survey on types of cyber attacks in VANET
+ * URL:        https://www.researchgate.net/profile/Gayathri-Muthurasu/publication/356833383_A_Deep_Survey_on_Types_of_Cyber_Attacks_in_VANET/links/61af37eed3c8ae3fe3ed3c23/A-Deep-Survey-on-Types-of-Cyber-Attacks-in-VANET.pdf
+ */
+   
+Protection Goals {
+	/* Protection goals are not really given as protection goals, but are the things that are attacked */
+	Availability,
+	Confidentiality,
+	Authentication,
+	Data Integrity,
+	Non-Repudiation
+},
+
+Attacks {
+	Availability {
+		DoS Attack,
+		Jamming Attack {
+			Constant Jamming,
+			Deceptive Jamming,
+			Random Jamming,
+			Reactive Jamming
+		},
+		Broadcast Tampering,
+		Black Hole Attack,
+		Grey Hole Attack,
+		Spamming,
+		Greedy Behavior Attack
+	},
+	
+	Confidentially {
+		Traffic Analysis Attack,
+		Eavesdropping,
+		Machine in the Middle Attack,
+		Social Attack
+	},
+	
+	Authentication {
+		Tunneling Attack,
+		Sybil Attack,
+		Free Riding Attack,
+		GPS Spoofing Attack,
+		Node Impersonation,
+		Replay Attack, /* Not mentioned in the graphic */
+		Message Tampering, /* Not mentioned in the graphic */
+		Wormhole /* Not mentioned in the text */
+	},
+	
+	Data Integrity {
+		Masquerading Attack,
+		Replay Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	},
+	
+	Non-Repudiation {
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* No specific attackers are given */
+},
+
+Mitigations {
+	/* Only specific detection schemes are given, and none of them are categorised */
+}

@@ -1,0 +1,127 @@
+/* BibTeX key: Deng2023
+ * ID:         S60
+ * Authors:    Junyi Deng, Jikai Deng, Peihao Liu, Huan Wang, Junjie Yan, Deru Pan, Jiahua Liu
+ * Title:      A Survey on Vehicular Cloud Network Security
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3339192
+ */
+
+/* Vehicular Cloud Network Security */
+
+Protection Goals {
+	/* Basic Security Requirements */
+	Confidentiality,
+	Integrity,
+	Availability,
+	Controllability,
+	Reliability,
+	
+	/* Process to be managed to ensure security of vehicle data, that not all translate into protection goals
+	 * Authentication,
+	 * Access Control,
+	 * Authorization,
+	 * Security Auditing,
+	 * Intrusion Detection
+	 */
+	
+	/* VCN security requirements */
+	Non-repudiation,
+	Accountability
+},
+
+Attacks {
+	/* They also give specific security requirements for each attack in Table 3. */
+	Routing Attack {
+		Black Hole Attack,
+		Gray Hole Attack,
+		Wormhole Attack
+	},
+	Data Attack {
+		Data Interception Attack,
+		Data Tampering Attack,
+		Data Leakage Attack,
+		Replay Attack,
+		Data Injection Attack,
+		Eavesdropping Attack
+	},
+	DOS Attack {
+		Distributed Denial of Service,
+		Jamming Attack,
+		Flooding Attack
+	},
+	Identity Attack {
+		Authentication Attack,
+		Identity Masquerading Attack,
+		Impersonation Attack,
+		Sybil Attack,
+		Session Hijacking,
+		Timing attack,
+		Man-in-the-Middle attack
+	},
+	Malicious Attack {
+		Malware Attack,
+		Spamming Attack,
+		Botnet Attack,
+		Location Spoofing Attack
+	}
+},
+
+Attackers {
+	/* Attacker Model */
+	Attacker Identity {
+		Insider,
+		Outsider
+	},
+	Attack Method {
+		Active,
+		Passive
+	},
+	Attack Intention {
+		Malicious,
+		Rational
+	},
+	Attack Range {
+		Local,
+		Extended
+	}
+},
+
+Mitigations {
+
+	/* Figure 6, with duplicate mitigations between different attacks. 
+	 * It differs from the classification of attacks in that "Spamming" no longer belongs to "Malicious" but to "DoS".
+	 * "Authentication" is included as both attack and solution.
+	 */
+	
+	Routing Attack {
+		Detection,
+		Trust Score,
+		Encryption,
+		Machine Learning
+	},
+	Data Attack {
+		Detection,
+		Authentication,
+		Encryption,
+		Machine Learning,
+		Blockchain technology
+	},
+	DoS Attack {
+		Authentication,
+		Defense Strategies, /* ? */
+		Machine Learning /* ? */
+	},
+	Identify Attack {
+		Authentication,
+		Trust Score,
+		Encryption,
+		DH key exchange,
+		Location Verification,
+		Digital Signature
+	},
+	Malicious Attack {
+		Update Software,
+		Isolation Network,
+		Intrusion Detection
+	}
+
+}

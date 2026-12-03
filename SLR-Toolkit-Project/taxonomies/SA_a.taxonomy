@@ -1,0 +1,31 @@
+/* BibTeX key: Samara2015
+ * ID:         S149
+ * Authors:    Ghassan Samara, Yousef Al-Raba'nah
+ * Title:      Security issues in vehicular ad hoc networks (VANET): a survey
+ * URL:        https://www.ijsar.in/Admin/pdf/132.pdf
+ */
+   
+Protection Goals {
+	Authentication,
+	Availability,
+	Privacy,
+	Integrity,
+	Non-Repudiation
+},
+
+Attacks {
+	Denial of Service attack,
+	Sybil Attack,
+	Alteration Attack,
+	Message Suppression Attack,
+	Identity Disclosure,
+	Spamming
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

@@ -1,0 +1,29 @@
+/* BibTeX key: Sakhreliya2013
+ * ID:         S272
+ * Authors:    Sumegha Sakhreliya, Neha Pandya
+ * Title:      A Review on Security Issues and Its Solution's Overhead in VANETs
+ * URL:        https://www.ijsrp.org/research-paper-1113/ijsrp-p2341.pdf
+ */
+
+Protection Goals {
+	Entity Identification and Authentication,
+	Privacy Preservation,
+	Non-repudiation,
+	Confidentiality,
+	Availability,
+	Data Trust
+},
+
+Attacks {
+	/* No classification of attacks*/
+},
+
+Attackers {
+	/* No classification of attackers */
+},
+
+Mitigations {
+	 Public Key Infrastructure,
+	 Multiple Certificates Per OBU,
+	 Group Signature
+}

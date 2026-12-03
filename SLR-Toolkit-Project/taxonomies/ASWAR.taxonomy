@@ -1,0 +1,77 @@
+/* BibTeX key: HezamAlJunaid2018
+ * ID:         S38
+ * Authors:    Mohammed Ali Hezam Al Junaid, A.A. Syed, Mohd Nazri Mohd Warip, Ku Nurul Fazira Ku Azir, Nurul Hidayah Romli
+ * Title:      Classification of Security Attacks in VANET: A Review of Requirements and Perspectives
+ * URL:        https://doi.org/10.1051/matecconf/201815006038
+ */
+   
+Protection Goals {
+	/* Security "Challenges in VANET" not directly titled as protection goals */
+	Authentication,
+	Availability,
+	Privacy,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	/* Taxonomy from Fig. 2, described in Sect. 3.5.3 - 3.5.4 */
+	
+	Confidentiality {
+		Eavesdropping
+	},
+	Integrity {
+		Timing Attack,
+		Bogus Info Bus Telegraph
+	},
+	Availability {
+		DOS Attack,
+		DDOS Attack,
+		Broadcast Tampering,
+		Malware,
+		Spamming,
+		Black hole attack,
+		Worm hole Attack,
+		Greedy Drivers
+	},
+	Authentication and Identification {
+		Masquerading,
+		Replay Attack,
+		GPS Spoofing,
+		Tunneling,
+		Position Faking,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration,
+		Key or Certificate Replication,
+		Sybil Attack,
+		Node Impersonation,
+		Illusion Attack
+	},
+	Privacy {
+		Identity Revealing
+	}
+},
+
+Attackers {
+	Type {
+		Vandal,
+		Hacker,
+		Malicious hacker,
+		Identity {
+			Insider,
+			Outsider
+		}
+	}
+
+	/* 
+	 * Capabilities {
+	 * 	Technical,
+	 * 	Resources,
+	 * 	Coverage Area
+	 * }
+	 */
+},
+
+Mitigations {
+	/* They do not give mitigation for the mentioned attacks */
+}

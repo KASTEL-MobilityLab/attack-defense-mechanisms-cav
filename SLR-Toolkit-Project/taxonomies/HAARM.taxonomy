@@ -1,0 +1,66 @@
+/* BibTeX key: Hamdi2021a
+ * ID:         S101
+ * Authors:    Mustafa Maad Hamdi, Lukman Audah, Mohammed Salah Abood, Sami Abduljabbar Rashid, Ahmed Shamil Mustafa, Hussain Mahdi, Ahmed Shakir Al-Hiti
+ * Title:      A review on various security attacks in vehicular ad hoc networks
+ * URL:        https://doi.org/10.11591/eei.v10i5.3127
+ */
+   
+Protection Goals {
+	/* They do not give protection goals, but challenges from which protection goals could be derived. */
+	/* Classes here could be taken from the classes of the attacks */
+	
+	 Availability,
+	 Authentication,
+	 Integrity,
+	 Confidentiality,
+	 Non-Repudiation 
+},
+
+Attacks {
+	Attacks on availability {
+		DoS,
+		Jamming,
+		Malware,
+		Black Hole Attack,
+		Gray Hole Attack,
+		Greedy Behavior Attack,
+		Broadcast Tampering,
+		Spamming
+	},
+	
+	Attacks on authentication {
+		Sybil Attack,
+		Tunneling Attack,
+		GPS Spoofing,
+		Node Impersonation,
+		Free-riding Attack
+	},
+	
+	Attacks on integrity {
+		Masquerading,
+		Replay Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	},
+	
+	Attacks on confidentiality {
+		Eavesdropping,
+		Traffic Analysis,
+		Machine in the Middle Attack,
+		Social Attack
+	},
+	
+	Attacks on non-repudiation {
+		/* Repudiation Attack not given in list, but only in text  */
+	}
+	 
+	
+},
+
+Attackers {
+	/* No specific attackers given */
+},
+
+Mitigations {
+	/* No specific Mitigations given */
+}

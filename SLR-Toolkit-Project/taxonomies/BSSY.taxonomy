@@ -1,0 +1,66 @@
+/* BibTeX key: Bariah2015
+ * ID:         S289
+ * Authors:    Lina Bariah, Dina Shehada, Ehab Salahat, Chan Yeob Yeun
+ * Title:      Recent Advances in VANET Security: A Survey
+ * URL:        https://doi.org/10.1109/VTCFall.2015.7391111
+ */
+Protection Goals {
+	Authentication,
+	Integrity,
+	Availability,
+	Confidentiality,
+	Non-Repudiation
+},
+
+Attacks {
+	Snooping Attack,
+	Traffic Analysis Attack,
+	Data Modification Attack,
+	Replay attack,
+	Masquerading,
+	Repudiation,
+	Sybil attack,
+	Wormhole /* Tunneling */,
+	Spamming,
+	GPS Spoofing,
+	Jamming,
+	Denial-of-Service,
+	Distributed Denial-of-Service,
+	Black Hole,
+	Malware,
+	Timing Attack,
+	Man-in-the-Middle,
+	Brute Force Attack,
+	Illusion Attack,
+	Purposeful Attacks,
+	Misbehaviors Attack,
+	Bogus Information Attack,
+	Sink Hole Attack,
+	Selective Forwarding
+},
+
+Attackers {
+	Organization {
+		Individuals,
+		Loosely coordinated groups,
+		Insiders,
+		Adversary organizations,
+		Foreign governments,
+		Government agencies
+	},
+	Incentives {
+		Monetary gain,
+		Revenge,
+		Ideological belief,
+		Intellectual challenge,
+		Cyberwarfare
+	}
+},
+
+Mitigations {
+	VANET Security Mechanism {
+		Public Key Infrastructure Mechanism,
+		ID-Based Mechanism,
+		Situation Modeling-Based Mechanism	
+	}
+}

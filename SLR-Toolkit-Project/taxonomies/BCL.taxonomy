@@ -1,0 +1,39 @@
+/* BibTeX key: BenJaballah2020
+ * ID:         S174
+ * Authors:    Wafa Ben Jaballah, Mauro Conti, Chhagan Lal
+ * Title:      Security and design requirements for software-defined VANETs
+ * URL:        https://doi.org/10.1016/j.comnet.2020.107099
+ */
+   
+Protection Goals {
+	/* No protection goals are defined */
+},
+
+Attacks {
+	/* Table 5 Attacks with varying technologies 
+	 * SDN - Software defined networking
+	 * VANET - Vehicular Ad hoc Networks
+	 * SDVN - SDN based Vehicular ad-hoc Network
+	 * */
+	
+	Control Plane Resource Consumption,
+	Network topology poisoning,
+	Distributed DoS,
+	Rule Conflicts,
+	Privacy,
+	Forgery,
+	Tampering,
+	Jamming,
+	Impersonation,
+	Malware attack injection,
+	Routing based attacks,
+	Application-based attack
+},
+
+Attackers {
+	/* No differentiation between attackers is done */
+},
+
+Mitigations {
+	/* Mitigations are given, but not classified */
+}

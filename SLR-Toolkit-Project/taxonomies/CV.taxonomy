@@ -1,0 +1,57 @@
+/* BibTeX key: Chaitanya2020
+ * ID:         S206
+ * Authors:    N. S. V. Chaitanya, Nandhini Vineeth
+ * Title:      A Survey on Detection and Prevention of Security Attacks in VANET
+ * URL:        https://thegrenze.com/abstract/journal/576
+ */
+   
+Protection Goals {
+	Availability,
+	Authenticity,
+	Confidentiality,
+	Integrity,
+	Non-repudiation
+
+},
+
+Attacks {
+	Attacks on availability {
+		Denial-of-Service,
+		Jamming,
+		Greedy behavior,
+		Broadcast tampering,
+		Malware,
+		Spamming,
+		Black hole attack
+	},
+	Attacks on authenticity {
+		Sybil attack,
+		Replay attack,
+		GPS spoofing,
+		Position faking,
+		Tunneling,
+		Key and certificate replication,
+		Message tampering or suppression or fabrication or alteration
+	},
+	Attacks on confidentiality {
+		Eavesdropping attack,
+		Information gathering,
+		Traffic analysis attack
+	},
+	Attacks on integrity {
+		Message Suppression or Fabrication or Alteration,
+		Masquerading,
+		Replay
+	},
+	Attacks on non-repudiation {
+		Loss of events traceability
+	}
+},
+
+Attackers {
+	/* No attackers classification given */
+},
+
+Mitigations {
+	/* Only specific mitigations are given, no classification is performed */
+}

@@ -1,0 +1,121 @@
+/* BibTeX key: Mishra2016
+ * ID:         S294
+ * Authors:    Rashmi Mishra, Akhilesh Singh, Rakesh Kumar
+ * Title:      VANET security: Issues, challenges and solutions
+ * URL:        https://doi.org/10.1109/ICEEOT.2016.7754846
+ */
+Protection Goals {
+	Authentication,
+	Reliability,
+	Integrity,
+	Anonymity,
+	Availability,
+	Delay handling,
+	Confidentiality
+},
+
+Attacks {
+	Monitoring attacks {
+		Location Trailing, 
+		Impersonation,
+		Session Hijacking
+	},
+	Social attacks {
+		Replay attack
+	}, 
+	Timing attacks {
+		Timing attack
+	}, 
+	Application attacks {
+		Eavesdropping,
+		Replay attack,
+		Bogus Information
+	}, 
+	Network attacks {
+		Denial of Service attacks, 
+		Routing attacks {
+			Blackhole Attack,
+			Grayhole Attacks,
+			Wormhole Attack
+		},
+		Eavesdropping,
+		Replay attack,
+		Sybil, 
+		Impersonation, 
+		Session Hijacking		
+	}
+},
+
+Attackers {
+	Membership {
+		Internal,
+		External
+	},
+	Activity {
+		Active,
+		Passive
+	},
+	Intention {
+		Rational,
+		Malicious
+	}
+},
+
+Mitigations {
+
+	/* Table 2 */
+	Privacy {
+		Location Trailing {
+			ID based system
+		}
+	},
+	Availability {
+		DoS {
+			IP info handling
+		},
+		Routing Attacks {
+			Cryptography, hashing
+		}
+	},
+	Integrity and Confidentiality {
+		Eavesdropping {
+			Creation of Cipher
+		},
+		Replay {
+			Time-stamping
+		},
+		Bogus Info {
+			Hashing, 
+			asymmetric crypto
+		}
+	},
+	Authenticity {
+		Sybil {
+			Registration,
+			Position Verification,
+			Radio Resource Testing
+		},
+		Impersonation {
+			Trust Authority, PKI
+		},
+		Timing attack {
+			Encryption solution - TPM
+		},
+		session hijacking {
+			Encryption, Random SID generation
+		}
+	},
+	
+	/* Table 3 */
+	Cryptographic Technique,
+	One way hash function technique,
+	Symmetric cryptography technique,
+	MAC,
+	Digital signature,
+	hash function,
+	Random cookie generation,
+	Elliptical curve parameter,
+	Motion pattern analysis,
+	ID Registration Technique
+
+}

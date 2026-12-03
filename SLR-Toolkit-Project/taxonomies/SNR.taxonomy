@@ -1,0 +1,43 @@
+/* BibTeX key: Saini2021
+ * ID:         S218
+ * Authors:    Kajal Saini, Kamlesh Namdev, Kalpana Roi
+ * Title:      A Review on Security Aspects in VANET
+ * URL:        http://www.rjetm.in/RJETM/Vol04_Issue02/A
+ */
+
+
+/* Paper is an overview of VANET attack classification and security requirements */
+
+Protection Goals {
+	Authentication,
+	Availability,
+	Privacy,
+	Integrity,
+	Non-repudiation
+},
+
+Attacks {
+	Impersonation Attack,
+	Modification Attack,
+	Replay Attack,
+	Bogus information Attack,
+	Sybil Attack,
+	ID disclosure Attack,
+	Location tracking,
+	Denial of Service
+},
+
+Attackers {
+	Active Attacker,
+	Passive Attacker,
+	Inside Attacker, /* Complete network knowledge */
+	Outsider Attacker, /* Not authenticated */
+	Malicious Attacker, /* Main goal is harming other nodes */
+	Rational Attacker, /* Personal benefit, can easily be tracked */
+	Local Attacker, /* Limited area */
+	Extended Attacker /* Higher range */
+},
+
+Mitigations {
+	/* No mitigations to attacks are given */
+}

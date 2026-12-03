@@ -1,0 +1,29 @@
+/* BibTeX key: Gadekar2013
+ * ID:         S317
+ * Authors:    Ms Bhagyashree Gadekar, R. V. Dharaskar, V. M. Thakare
+ * Title:      A Review on Security in Vehicular Network
+ * URL:        https://www.researchgate.net/profile/Rajiv-Dharaskar/publication/324586203_A_Review_on_Security_in_Vehicular_Network/links/5ad6f1c60f7e9b285938e96b/A-Review-on-Security-in-Vehicular-Network.pdf
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers { /* Section III.A */
+	Greedy Drivers,
+	Snoops,
+	Pranksters,
+	Industrial Insiders,
+	Malicious Attackers
+},
+
+Mitigations { /* Section IV */
+	Security Hardware,
+	/* Exluded IV.B: Authentication, Non-repudiation and Privacy - not considered a mitigation */
+	Authentication of Aggregated Data,
+	Group Formation and Communication,
+	Detection and Correction of Malicious Data	
+}

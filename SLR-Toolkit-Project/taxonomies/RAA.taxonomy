@@ -1,0 +1,61 @@
+/* BibTeX key: Rajasekaran2023
+ * ID:         S196
+ * Authors:    Arun Sekar Rajasekaran, Maria Azees, Fadi M. Al-Turjman
+ * Title:      A comprehensive survey on security issues in vehicle-to-grid networks
+ * URL:        https://doi.org/10.1080/23307706.2021.2021113
+ */
+   
+   
+Protection Goals {
+	/* Security Services/Security issue */
+	Accessibility,
+	Confidentiality,
+	Integrity,
+	Authentication,
+	Non-repudiation
+},
+
+Attacks {
+	Accessibility {
+		DoS Attack,
+		Jamming Attack,
+		Malware Attack,
+		Broad cast tampering Attack,
+		Spamming Attack
+	},
+	
+	Confidentiality {
+		Eavesdropping Attack,
+		Traffic Analysis Attack,
+		Machine in the Middle Attack,
+		Social Attack
+	},
+	
+	Integrity{
+		Masquerading Attack,
+		Replay Attack,
+		Message modification Attack,
+		Illusion Attack
+	},
+	
+	Authentication {
+		Impersonation Attack,
+		Message tampering Attack,
+		Certificate and KeyDuplication Attack,
+		Sybil Attack,
+		Replay Attack,
+		Message modification Attack
+	},
+	
+	Non-Repudiation {
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* No attackers are specified */
+},
+
+Mitigations {
+	/* Mitigations are given as counter actions, but are not classified into categories */
+}

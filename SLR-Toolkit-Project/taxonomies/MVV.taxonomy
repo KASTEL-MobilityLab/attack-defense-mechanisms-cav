@@ -1,0 +1,41 @@
+/* BibTeX key: Mundhe2021
+ * ID:         S65
+ * Authors:    Pravin Mundhe, Shekhar Verma, S. Venkatesan
+ * Title:      A comprehensive survey on authentication and privacy-preserving schemes in VANETs
+ * URL:        https://doi.org/10.1016/j.cosrev.2021.100411
+ */
+   
+Protection Goals { /* Section 3 */
+	Authentication, /* Section 3.1 */
+	Privacy, /* Section 3.2 */
+	
+	Availability,
+	Confidentiality,
+	Integrity,
+	Non-repudiation,
+	Scalability,
+	Unforgeability,
+	Unlinkability,
+	Traceability and member revocation,
+	Transparency
+},
+
+Attacks {
+	/* no classification of attacks */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Authentication and privacy-preserving schemes { /* Section 4 */
+		Symmetric key cryptography-based schemes, /* Section 4.1 */
+		Public key cryptography-based - PKC - schemes, /* Section 4.2 */
+		Identity-based cryptography - IBC - schemes, /* Section 4.3 */
+		Certificateless signature-based schemes, /* Section 4.4 */
+		Pseudonym-based schemes, /* Section 4.5 */
+		Group signature and Ring signature-based schemes, /* Section 4.6 */
+		Blockchain-based Schemes /* Section 4.7 */
+	}
+}

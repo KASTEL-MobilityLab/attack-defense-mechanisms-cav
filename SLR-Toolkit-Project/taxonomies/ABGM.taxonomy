@@ -1,0 +1,34 @@
+/* BibTeX key: Rivas2011
+ * ID:         S117
+ * Authors:    David Antolino Rivas, José M. Barceló-Ordinas, Manel Guerrero Zapata, Julián David Morillo-Pozo
+ * Title:      Security on VANETs: Privacy, misbehaving nodes, false information and secure data aggregation
+ * URL:        https://doi.org/10.1016/j.jnca.2011.07.006
+ */
+   
+Protection Goals {
+	/* Tables 1-2 */
+
+	Group formation,
+	Revocation,
+	Traceability,
+	Dynamic,
+	Likability
+},
+
+Attacks {
+	/* No taxonomy */
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Table 1 and Section 3, focus on privacy in VANET */
+
+	Anonymous certificates, 
+	Group signatures, 
+	Pseudonyms and pseudonyms certificates
+
+	/* Taxonomy of "misbehavior protection schemes" given in Table 3, but no classification of mitigations */
+}

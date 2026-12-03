@@ -1,0 +1,77 @@
+/* BibTeX key: Shukla2017
+ * ID:         S69
+ * Authors:    Dilendra Shukla, Akash Vaibhav, Sanjoy Das, Prashant Johri
+ * Title:      Security and attack analysis for vehicular ad hoc network - A survey
+ * URL:        https://doi.org/10.1109/CCAA.2016.7813797
+ */
+   
+Protection Goals { /* Section III */
+	 Entity Identification,
+	 Entity Authentication,
+	 Attribute Authentication,
+	 Beaconing,
+	 Privacy preservation,
+	 Non Repudiation,
+	 Confidentiality,
+	 Availability,
+	 Data trust
+},
+
+Attacks { /* Section IV, location information separately in Section VI */
+	Threat to Authenticity {
+		Sybil Attacks,
+		Node impersonation Attacks,
+		Message suppression,
+		Alteration,
+		GPS spoofing
+	},
+	Threat to Availability {
+		Denial of Services attack {
+			Making the node continuously busy ,
+			Trafficking the channel by generating high frequency,
+			Dropping the packets
+		},
+		Distributed Denial of Services Attack,
+		Spamming,
+		Black hole,
+		Malware attacks
+	},
+	Threat to Confidentiality {
+		Eavesdropping,
+		Man in the middle Attack,
+		Home Attack {
+			Gaining control over software of the used vehicles and then producing wrong message,
+			Gaining control over sensor of used vehicle and thus changing the behaviour as needed by the attackers,
+			Gaining control over hardware of used vehicle and then enhance the speed
+		}
+	},
+	Malicious threats {
+		Timing Attack,
+		Social attack,
+		ID Disclosure,
+		Bogus Information
+	},
+	
+	
+	Attacks on Location Information { /* addressed separately in Section VI */
+		Fabrication Attack,
+		Alteration Attack,
+		Packet Dropping,
+		Replaying,
+		Geographic Sybil Attack
+	}
+},
+
+Attackers { /* Section IV */
+	Passive,
+	Active,
+	Insider,
+	Outsider,
+	Malicious,
+	Rational,
+	Local Attackers
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

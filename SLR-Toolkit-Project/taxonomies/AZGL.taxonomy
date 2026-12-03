@@ -1,0 +1,297 @@
+/* BibTeX key: AbdAllah2017
+ * ID:         S189
+ * Authors:    Eslam G. AbdAllah, Mohammad Zulkernine, Yuan Xiang Gu, Clifford Liem
+ * Title:      Towards defending connected vehicles against attacks
+ * URL:        https://doi.org/10.1145/3123779.3123794
+ */
+  
+Protection Goals {
+	/* Protection goals are not classified, it just attacks on a goal */
+	/* Security Requirement classified */
+	Integrity,
+	Access Control,
+	Availability,
+	Privacy
+},
+
+/* Mapping of Attacks to multiple attributes and  */ 
+Attacks {
+	/* Mapping from Figure 2, which might be more suitable as a classification of our style */
+	Connected Vehicle Attacks {
+		Integrity {
+			Communication Links {
+				Unintentional,
+				Passive,
+				Active
+			},
+			Data Accuracy {
+				Bogus Data,
+				Sybil,
+				Wormhole
+			},
+			MATE Device Attacks {
+				Physical,
+				Fault Injection
+			}
+		},
+		Access Control {
+			Unauthorized Access,
+			MATE Attacks {
+				Illegal Copies,
+				Key Loggers
+			}
+		},
+		Availability {
+			MITM DDoS,
+			MATE DDoS
+		},
+		Privacy {
+			Identity Violations {
+				Masquerade,
+				Repudiation
+			},
+			PII Stealing /* Personal Identifiable Information */
+		}
+	},
+	
+	
+	
+	
+	/* On top of each attack category is an protection goal.
+	 * However the mapping is n to m
+	 * H: High; M: Medium; L: Low;
+	 * 
+	 * Additionally attributes to each attack are given
+	 * P: Primary; S: Secondary;
+	 * Categories:
+	 * Communication varieties
+	 * High mobility
+	 * Continuous updates
+	 * In-vehicle devices
+	 * Real-time processing
+	 */
+	 
+	 /* Integrity Attacks */
+	 Communication Links {
+	 	Unintentional {
+	 		Security Requirements {
+	 			Integrity H
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			Continuous updates S,
+	 			Real-time processing S
+	 		}
+	 	},
+	 	Passive {
+	 		Security Requirements {
+	 			Integrity H,
+	 			Access Control M,
+	 			Privacy L
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			Continuous updates S,
+	 			In-vehicle devices S
+	 		}
+	 	},
+	 	Active{
+	 		Security Requirements {
+	 			Integrity H,
+	 			Availability M
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			Continuous updates P,
+	 			In-vehicle devices P,
+	 			Real-time processing P
+	 		}
+	 	}
+	},
+	Data Accuracy {
+		Bogus Data {
+			Security Requirements {
+	 			Integrity H,
+	 			Availability L
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			Continuous updates P,
+	 			Real-time processing P
+	 		}
+		},
+	 	Sybil {
+	 		Security Requirements {
+	 			Integrity H,
+	 			Availability L
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			Real-time processing
+	 		}
+		},
+	 	Wormhole {
+	 		Security Requirements {
+	 			Integrity H
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			Real-time processing
+	 		}
+		}
+ 	},
+	MATE Device Attacks {
+		Physical {
+	 		Security Requirements {
+	 			Integrity H,
+	 			Access Control L,
+	 			Privacy L
+	 		},
+	 		Attributes {
+	 			Continuous updates S,
+	 			In-vehicle devices P
+	 		}
+		},
+	 	Fault Injection {
+	 		Security Requirements {
+	 			Integrity H,
+	 			Privacy L
+	 		},
+	 		Attributes {
+	 			Continuous updates S,
+	 			In-vehicle devices P
+	 		}
+		}
+	},
+	
+	/* Access Control Attacks */
+	Unauthorized Access {
+ 		Security Requirements {
+ 			Integrity L,
+ 			Access Control H,
+ 			Privacy L
+ 		},
+ 		Attributes {
+ 			Communication varieties S,
+ 			High mobility S,
+ 			Continuous updates S,
+ 			In-vehicle devices P
+ 		}
+	},
+	MATE Attacks {
+		Illegal Copies {
+	 		Security Requirements {
+	 			Access Control H,
+	 			Privacy L
+	 		},
+	 		Attributes {
+	 			Continuous updates S,
+	 			In-vehicle devices P
+	 		}
+		},
+		Key Loggers {
+	 		Security Requirements {
+	 			Access Control H,
+	 			Privacy M
+	 		},
+	 		Attributes {
+	 			In-vehicle devices P
+	 		}
+		}
+	},
+	
+
+	/* Availability Attacks */
+	MITM DDoS {
+ 		Security Requirements {
+ 			Integrity M,
+ 			Availability H
+ 		},
+ 		Attributes {
+ 			Communication varieties P,
+ 			High mobility P,
+ 			Continuous updates S,
+ 			In-vehicle devices S,
+ 			Real-time processing P
+ 		}
+	},
+	MATE DDoS {
+ 		Security Requirements {
+ 			Integrity M,
+ 			Availability H
+ 		},
+ 		Attributes {
+ 			Communication varieties P,
+ 			High mobility P,
+ 			Continuous updates S,
+ 			In-vehicle devices S,
+ 			Real-time processing P
+ 		}
+	},
+	
+	/* Privacy Attacks */
+	Identity Violations {
+		Masquerade {
+	 		Security Requirements {
+	 			Access Control M,
+	 			Privacy H
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			In-vehicle devices P
+	 		}
+		},
+		Repudiation {
+	 		Security Requirements {
+	 			Availability L,
+	 			Privacy H
+	 		},
+	 		Attributes {
+	 			Communication varieties P,
+	 			High mobility P,
+	 			In-vehicle devices P
+	 		}
+		}
+	},
+	PII Stealing {
+ 		Security Requirements {
+ 			Access Control L,
+ 			Privacy H
+ 		},
+ 		Attributes {
+ 			Communication varieties S,
+ 			In-vehicle devices P
+ 		}
+	}
+},
+
+/*
+	 		Security Requirements {
+	 			Integrity,
+	 			Access Control,
+	 			Availability,
+	 			Privacy
+	 		},
+	 		Attributes {
+	 			Communication varieties,
+	 			High mobility,
+	 			Continuous updates,
+	 			In-vehicle devices,
+	 			Real-time processing
+	 		}
+ 
+ */
+
+Attackers {
+	/* Not attackers are given */
+},
+
+Mitigations {
+	/* Countermeasures for vehicles are given, but no classification is performed */
+}

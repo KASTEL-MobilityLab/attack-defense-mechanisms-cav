@@ -1,0 +1,48 @@
+/* BibTeX key: Nikitas2022
+ * ID:         S66
+ * Authors:    Alexandros Nikitas, Simon Parkinson, Mauro Vallati
+ * Title:      The deceitful Connected and Autonomous Vehicle: Defining the concept, contextualising its dimensions and proposing mitigation policies
+ * URL:        https://doi.org/10.1016/j.tranpol.2022.04.011
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks { /* Section 4 */
+	
+	Types { /* ... of deceitful behaviours from Table 1, concrete attacks given as examples */
+		Suppression and camouflage, /* example: Starvattion */
+		Overloading, /* example: Denial-of-Service */
+		Mistake, /* example: Session Hijacking */
+		Substitution, /* example: Man-in-the-middle */
+		Target Conditioning, /* example: Poisoning */
+		Repackaging capability signatures, /* example: Masquerading */
+		Amplification, /* example: Flooding */
+		Reinforcing the impression /* example: Spoofing */
+	},
+	
+	Dimensions { /* to classify types of behaviours/attacks */
+		UTC infrastructure, /* single to multiple component involvement */
+		Scale, /* localised to systemic */
+		Time frame, /* short to long duration */
+		Engagement, /* low to high */
+		Impact /* low to high */ 
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section 5 and Fig. 2 */
+	Human factor externality measures {
+		Education,
+		Legislation,
+		Enforcement Prosecution
+	},
+	Techno-centric externality measures {
+		Machine learning and Novel Algorithms,
+		Adversarial Training
+	}
+}

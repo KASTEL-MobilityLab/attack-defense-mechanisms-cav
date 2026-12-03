@@ -1,0 +1,78 @@
+/* BibTeX key: Sheikh2019b
+ * ID:         S195
+ * Authors:    Muhammad Sameer Sheikh, Jun Liang, Wensong Wang
+ * Title:      A Survey of Security Services, Attacks, and Applications for Vehicular Ad Hoc Networks (VANETs)
+ * URL:        https://doi.org/10.3390/s19163589
+ */
+   
+Protection Goals {
+	/* "Security Services" */
+	Availability,
+	Confidentiality,
+	Authentication, 
+	Data Integrity,
+	Non-Repudiation
+},
+
+Attacks {
+	Availability {	
+		DoS Attacks,
+		Jamming Attack,
+		Malware Attack,
+		Broadcast Tampering Attack,
+		Blackhole Attack,
+		Grayhole Attack,
+		Greedy Behavior Attack,
+		Spamming Attack
+	},
+	
+	Confidentiality {
+		Eavesdropping Attack,
+		Traffic Analysis Attack,
+		Man-in-the-Middle Attack,
+		Social Attack
+	},
+	
+	Authentication {
+		Sybil Attack,
+		Tunneling Attack,
+		GPS Spoofing,
+		Node Impersonation Attack,
+		Free-Riding Attack,
+		Replay Attack,
+		Key or Certificate Replication Attack,
+		Message Tampering,
+		Masquerading Attack
+	},
+	
+	Data Integrity {
+		Masquerading Attack,
+		Replay Attack,
+		Message Tampering,
+		Illusion Attack
+	},
+	
+	Non-Repudiation {
+		Repudiation Attack
+	}
+	
+},
+
+Attackers {
+	/* No attacker categories are given */
+},
+
+Mitigations {
+	Authentication Schemes in VANETs {
+		Signature {
+			Certificateless Signature,
+			ID-Based Signature,
+			Group Signature
+		},
+		Cryptography {
+			Asymmetric Cryptography,
+			ID-Based Cryptography,
+			Symmetric Cryptography
+		}
+	}
+}

@@ -1,0 +1,22 @@
+/* BibTeX key: Yoshizawa2019
+ * ID:         S233
+ * Authors:    Takahito Yoshizawa, Bart Preneel
+ * Title:      Survey of Security Aspect of V2X Standards and Related Issues
+ * URL:        https://doi.org/10.1109/CSCN.2019.8931311
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations { 
+	/* no mitigation classification */
+}

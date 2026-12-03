@@ -1,0 +1,54 @@
+/* BibTeX key: Lima2016
+ * ID:         S138
+ * Authors:    Antonio Lima, Francisco Rocha, Marcus Völp, Paulo Jorge Esteves Veríssimo
+ * Title:      Towards Safe and Secure Autonomous and Cooperative Vehicle Ecosystems
+ * URL:        https://doi.org/10.1145/2994487.2994489
+ */
+
+Protection Goals {
+	Security properties {
+		Confidentiality,
+		Integrity,
+		Availability,
+		Authenticity,
+		Privacy,
+		Non-repudiation
+	}
+
+	/* Properties of autonomous vehicles to protect passengers and other traffic participants given in the running text {
+	 *	Correctness of the vehicles sensing, processing and actuating functions,
+	 *	Correct and timely transmission of information over several kinds of network,
+	 *	Integrity of the control-state related data, generated and stored in the vehicles ECUs or in the RSUs SCADA systems,
+	 *	Avoidance of single points of failure and generic tolerance of faults and intrusions,
+	 *	Resilience against partial failures and continued compromises, as well as prevention of their escalation through the ecosystem,
+	 *	Avoidance of over-sensitive fail-safe shut-down mechanisms
+	 * }
+	 */
+},	
+
+Attacks {
+	Attacks on global communication,
+	Attacks on local V2V communication,
+	Attacks on in-vehicle communication,
+	Attacks on exposed vehicle software,
+	Attacks on exposed road-side unit software,
+	Attacks on sensors and control-sensitive data,
+	Attacks on authentication mechanisms,
+	Physical-level attacks
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Trust Management and Access Control,
+	Fault and Attack Containment in Vehicular Networks,
+	Fault and Attack Containment in ECU and RSU Computing,
+	Policy and Trust Enforcement between Components,
+	Security-aware Safety-case Procedures,
+	Privacy-preserving Design and Architecture,
+	Supply-chain Control,
+	Trusted-trustworthy Root-of-trust Components,
+	Intrusion tolerance and self-healing
+}

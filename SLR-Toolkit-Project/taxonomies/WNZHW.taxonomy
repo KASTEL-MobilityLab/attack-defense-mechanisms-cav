@@ -1,0 +1,57 @@
+/* BibTeX key: Wang2019
+ * ID:         S283
+ * Authors:    Xiaojie Wang, Zhaolong Ning, MengChu Zhou, Xiping Hu, Lei Wang, Yan Zhang, Fei Richard Yu, Bin Hu
+ * Title:      Privacy-Preserving Content Dissemination for Vehicular Social Networks: Challenges and Solutions
+ * URL:        https://doi.org/10.1109/COMST.2018.2882064
+ */
+Protection Goals {
+	Privacy { /* Section III.A */
+		Location and trace privacy,
+		Personal and common interest privacy,
+		Community privacy,
+		Other privacy issues
+	},
+
+	Cryptographic primitives { /* Section IV.B */
+		Confidentiality,
+		Authentication,
+		Integrity,
+		Non-repudiation
+	} 
+},
+
+Attacks {
+	OBU Attacks {
+		Eavesdropping,
+		Denial-of-request,
+		Vehicle-based attack,
+		Message-based attack,
+		Communication channel interruption
+	},
+	RSU attacks {
+		RSU compromise,
+		RSU impersonation
+	},
+	Server attacks {
+		Server compromise,
+		Server impersonation
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Pseudonym Schemes,
+	Cryptographic Solutions,
+	Signature Schemes,
+	Trust Establishment {
+		Entity-based Trust,
+		Data-based Trust,
+		Combined Trust
+	},
+	Game Theoretic Approaches,
+	Location-based Solutions,
+	Physical Layer Security Techniques
+}

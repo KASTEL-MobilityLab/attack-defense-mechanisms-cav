@@ -1,0 +1,78 @@
+/* BibTeX key: Khan2021
+ * ID:         S203
+ * Authors:    Shawal Khan, Ishita Sharma, Mazzamal Aslam, Muhammad Zahid Khan, Shahzad Khan
+ * Title:      Security Challenges of Location Privacy in VANETs and State-of-the-Art Solutions: A Survey
+ * URL:        https://doi.org/10.3390/fi13040096
+ */
+
+/* Mainly about Location Privacy */
+
+Protection Goals {
+	/* Security and Privacy Requirements */
+	Short-Term Link-Ability,
+	Long-Term Unlink-Ability,
+	Anonymity,
+	Pseudo-Anonymity,
+	Accountability - Non-Repudiation
+},
+
+Attacks {
+	Availability {
+		DoS Attack,
+		Trajectory Attack,
+		Transformation Attack
+	},
+	Confidentiality {
+		Inference Attack,
+		Reconstruction Attack,
+		Request Tracking Attack
+	},
+	Authentication {
+		Location Link Attack,
+		Query Sampling Attack
+	},
+	Integrity {
+		Trace Analysis Attack,
+		Colluding Attack,
+		Snapshot Location Attack
+	}
+},
+
+Attackers {
+	Adversary Model {
+		Context {
+			Global,
+			Local
+			},
+			Activity { /* Distinguishing feature is not explicitly mentioned in the paper */
+				Active,
+				Passive
+			},
+			Strategy { /* Distinguishing feature is not explicitly mentioned in the paper*/
+				Static,
+				Adaptive
+			},
+			Side { /* Distinguishing feature is not explicitly mentioned in the paper*/
+				Internal,
+				External
+			}
+		
+	}
+},
+
+Mitigations {
+	/* Not really a classification, rather a grouping of related work */
+	Location Privacy Preserving Schemes {
+		Group-based Authentication,
+		Mixed Group Authentication,
+		Obfuscation-based Approaches
+	},
+	Trust Management Models in VANETs {
+		Entity-Centric Trust Models,
+		Data-Centric Trust Models,
+		Combined Trust Models
+	},
+	Blockchain-based Schemes,
+	Other Schemes
+	
+}

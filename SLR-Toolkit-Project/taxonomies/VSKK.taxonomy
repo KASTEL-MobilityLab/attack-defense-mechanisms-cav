@@ -1,0 +1,153 @@
+/* BibTeX key: Verma2021
+ * ID:         S160
+ * Authors:    Amandeep Verma, Rahul Saha, Gulshan Kumar, Tai-Hoon Kim
+ * Title:      The security perspectives of vehicular networks: A taxonomical analysis of attacks and solutions
+ * URL:        https://doi.org/10.3390/app11104682
+ */
+
+Protection Goals {
+	Confidentiality,
+	Integrity,
+	Availability,
+	Non-repudiation,
+	Authentication,
+	Authorization,
+	Accounting,
+	ID traceability,
+	Revocability,
+	Liability identification,
+	Real-time Constraints
+},
+
+Attacks {
+	Classification Based on Security Services {
+		Attacks on confidentiality {
+			Man-in-the-middle attack,
+			Traffic analysis attack,
+			Social attack ,
+			Eavesdropping attack
+		},
+		Attacks on data integrity {
+			Masquerading attack,
+			Replay attack,
+			Message tampering attack,
+			Illusion attack 
+		},
+		Attacks on availability {
+			DoS or DDoS,
+			Sleep deprivation,
+			Jamming attacks,
+			Jellyfish attack,
+			Intelligent cheater attack,
+			Blackhole attack,
+			Grayhole attack,
+			Greedy behaviour attack,
+			Spamming attack
+		},
+		Attacks on authentication {
+			Sybil attack,
+			Tunnelling attack,
+			GPS spoofing,
+			Free-riding attack,
+			Certificate or key replication attack
+		},
+		Attacks on non-repudiation {
+			Repudiation attack
+		}
+	},
+	Classification Based on VANET Layers {
+		Application Layer {
+			DoS and DDoS,
+			Message tampering,
+			Impersonation attack,
+			Repudiation attack,
+			Replay attack,
+			Illusion attacks,
+			False position attacks,
+			Sybil attack
+		},
+		Transport layer {
+			DoS and DDoS attack,
+			Replay attack,
+			Tunnel attacks,
+			Man in the middle attack,
+			Message tampering,
+			Session hijacking attack,
+			Sybil attack
+		},
+		Network layer {
+			Location disclosure,
+			Packet dropping,
+			Flooding attack,
+			Replay attack,
+			DoS and DDoS attack,
+			Message tampering,
+			Sybil attack,
+			Wormhole,
+			Blackhole attack,
+			Routing attack
+		},
+		LLC Layer and MAC layer {
+			DoS and DDoS attack,
+			Illusion attacks,
+			Signal jamming attack,
+			Replay attack,
+			Impersonation attacks,
+			Message tampering,
+			Sybil attack,
+			Collision attack
+		},
+		Physical layer {
+			DoS and DDoS attack,
+			GPS spoofing attack,
+			Jamming attack,
+			Message tampering,
+			Passive eavesdropping
+		}
+	},
+	Classification Based on VANET Components {
+		Vehicles {
+			Physical damage to the vehicle,
+			Sensor impersonation attack,
+			Bogus information attack,
+			Illegal remote firmware attack,
+			Jamming attack at vehicle level,
+			Social engineering attack,
+			Malware integration,
+			DoS and DDoS attack,
+			Credential revelation
+		},
+		Information {
+			Fake information attack,
+			Impersonation attack,
+			False position attack,
+			Message tempering,
+			Eavesdropping,
+			Man in the middle attack,
+			Spoofing attack,
+			Jamming attacks
+		},
+		Infrastructure {
+			Man in the middle attack,
+			GPS tracking attack,
+			Sybil attack,
+			Network attacks,
+			Bogus information,
+			DoS and DDoS attack,
+			Wormhole attack
+		}
+	}
+},
+
+Attackers {
+	/* Only described in Section 3.2 */
+},
+
+Mitigations {
+	Identity-Based Solutions for VANETs,
+	Key-Based Solutions for VANETs,
+	Trust-Based Solutions for VANETs,
+	Machine Learning and Deep Learning Solutions for VANETs,
+	Hybrid Solutions for VANETs,
+	Solutions for EV Infrastructure
+}

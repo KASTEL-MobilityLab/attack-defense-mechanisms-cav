@@ -1,0 +1,61 @@
+/* BibTeX key: Gillani2013
+ * ID:         S81
+ * Authors:    Saira Andleeb Gillani, Farrukh Shahzad, Amir Qayyum, Rashid Mehmood
+ * Title:      A Survey on Security in Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1007/978-3-642-37974-1_5
+ */
+   
+Protection Goals { 
+	/* Section 4.1 */
+	Authentication,
+	Privacy,
+	Non-repudiation,
+	Availability,
+	Location Accuracy,
+	Realtime Guarantees,
+	
+	/* Table 1 */
+	Reputation,
+	Authentication,
+	Privacy,
+	Confidentiality,
+	
+	/* Additional 'Misc. Features' included in the table */ 
+	Non-Repudiation, 
+	Integrity,
+	Revocation,
+	Pseudonymity
+},
+
+
+Attacks { /* Section 2 */
+	Denial of Service { /* Section 2.1 */
+		Flooding,
+		Jamming Attack,
+		Broadcast Tampering or Spamming,
+		Malware,
+		Black Hole Attack
+	},
+	Authentication Attacks { /* Section 2.2 */
+		Masquerading,
+		Impersonation Attack,
+		Sybil attack,
+		Replay attack,
+		GPS Spoofing
+	},
+	Privacy { /* Section 2.3 */
+		Identity revealing,
+		Location tracking
+	},
+	Confidentiality { /* Section 2.4 */
+		/* Eavesdropping addressed in the running text only */
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { 
+	/* Section 5 with a "taxonomy" of security solutions per protection goal, but no classes in our sense (rather concrete approaches) */
+}

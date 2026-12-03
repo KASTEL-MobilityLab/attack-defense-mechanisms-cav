@@ -1,0 +1,49 @@
+/* BibTeX key: Ghebleh2018
+ * ID:         S221
+ * Authors:    Reza Ghebleh
+ * Title:      A comparative classification of information dissemination approaches in vehicular ad hoc networks from distinctive viewpoints: A survey
+ * URL:        https://doi.org/10.1016/j.comnet.2017.12.003
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Information dissemination approaches for VANET {
+		Secure based {
+			data encryption and decryption, /*cryptography */
+			location verification,
+			Authentication
+		},
+		QoS based {
+			Achieving high packet delivery ratio - high network throughput and low delay,
+			 Enhancing multimedia communication QoS
+		},
+		Adaptive based {
+			Alleviating broadcast storm problem,
+			Controlling the network density,
+			Recognizing various traffic situations in decentralized mode
+		},
+		Clustering based {
+			Higher packet delivery ratio and throughput,
+			Lesser network traffic and quick channel access,
+			Avoid routing overhead and communication cost
+		},
+		Timer based {
+			Applying the timers to solve the broadcast storm problem,
+			Applying relay nodes to reduce message transmission delay
+		},
+		Push based,
+		Pull based,
+		Hybrid
+	}
+}

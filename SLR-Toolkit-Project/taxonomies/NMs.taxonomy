@@ -1,0 +1,34 @@
+/* BibTeX key: Netra2019
+ * ID:         S232
+ * Authors:    K. Netra, K.G. Manjunath, Achyut Shankar
+ * Title:      An effective Vehicular Adhoc Network Using Cloud Computing: A Review
+ * URL:        https://doi.org/10.1109/CONFLUENCE.2019.8776992
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	Denial of Service,
+	Distributed Denial of Service,
+	Sybil assault
+
+	/* only given in the running text:
+	 * Wormhole assault,
+	 * Fantasy assault,
+	 * Purposeful assault
+	 */
+},
+
+Attackers {
+	Insider,
+	Outsider,
+	Coverage Area,
+	Technical Expertise,
+	Resources /* Money, labor, instruments (p. 72) */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

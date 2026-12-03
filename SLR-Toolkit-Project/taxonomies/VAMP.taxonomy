@@ -1,0 +1,53 @@
+/* BibTeX key: Velayudhan2019
+ * ID:         S324
+ * Authors:    Nitha C. Velayudhan, A. Anitha, Mukesh Madanan, Vince Paul
+ * Title:      Review on avoiding sybil attack in VANET while operating in an urban environment
+ * URL:        https://www.scopus.com/pages/publications/85074889168
+ */
+Protection Goals {
+	Authentication,
+	Access control,
+	Message confidentiality,
+	Message integrity,
+	Message non repudiation,
+	Privacy,
+	Real time guarantees
+},
+
+Attacks {
+	Denial of Service,
+	Routing Attack,
+	Impersonate,
+	Worm Hole Attack,
+	Black Hole Attack,
+	Gray Hole Attack,
+	Sybil Attack {
+	    Time {
+			Simultaneous,
+			Non-simultaneous
+		},
+		Identity source {
+			fabricated,
+			stolen
+		},
+		Communication type {
+			direct,
+			indirect
+		}		
+	}
+},
+
+Attackers {
+	/* No attackers classified */
+},
+
+Mitigations {
+	Detection {
+		Sybil Attack {
+			Radio Resource Testing,
+			Registration,
+			Post Verification,
+			Based on RSSI	
+		}
+	}
+}

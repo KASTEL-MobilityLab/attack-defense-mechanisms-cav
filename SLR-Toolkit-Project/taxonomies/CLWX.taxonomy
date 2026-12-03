@@ -1,0 +1,59 @@
+/* BibTeX key: Chen2023
+ * ID:         S54
+ * Authors:    Huimin Chen, Jiajia Liu, Jiadai Wang, Yijie Xun
+ * Title:      Towards secure intra-vehicle communications in 5G advanced and beyond: Vulnerabilities, attacks and countermeasures
+ * URL:        https://doi.org/10.1016/j.vehcom.2022.100548
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Focus on intra-vehicle communications  */
+	Eavesdropping attack,
+	Replay attack,
+	Spoofing attack,
+	Masquerade attack,
+	DoS attack
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* Focus on in-vehicle security */
+	Cryptography-based method {
+		Message authentication {
+			Group Key-based Approach,
+			Central Node-based Approach
+		},
+		Message authentication code {
+			Basic Approach,
+			Extended ID-based Approach,
+			Additional Packet-based Approach
+		},
+		Data encryption
+	},
+	Intrusion detection technologies {
+		Time-based IDS {
+			Clock-based IDS,
+			Time Interval-based IDS,
+			Frequency-based IDS,
+			Remote Frame-based IDS
+		},
+		Power analysis-based IDS {
+			Voltage-based IDS
+		},
+		Traffic analysis-based IDS {
+			Entropy-based IDS,
+			Hamming Distance-based IDS
+		},
+		Topology verification-based IDS
+	},
+	Other methods {
+	    Honeypot,
+		Firewall
+	}
+}

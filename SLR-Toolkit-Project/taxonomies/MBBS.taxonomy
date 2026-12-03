@@ -1,0 +1,63 @@
+/* BibTeX key: MostaqHossain2023
+ * ID:         S278
+ * Authors:    S.M. Mostaq Hossain, Shampa Banik, Trapa Banik, Ashfak Md Shibli
+ * Title:      Survey on Security Attacks in Connected and Autonomous Vehicular Systems
+ * URL:        https://doi.org/10.1109/ICOCO59262.2023.10397929
+ */
+Protection Goals {
+	 /* No protection goals classified */
+},
+
+Attacks {
+	Autonomous Vehicles {
+		VANET attacks {
+			Attacks on Internal Networks {
+				Key and Passcode attacks
+			},
+			Attacks on External Networks {
+				V2X Attacks on Networks,
+				Distributed Denial of Service
+			} 
+		},
+		Attacks based on sensor vulnerabilities {
+			GPS,
+			IMU,
+			LIDAR,
+			CAMERA
+		},
+		Exploits and attacks against hardware {
+			Attack based on OBD port,
+			Threat of Firmware Tampering to ECU,
+			Rogue updates
+		},
+		Adversarial Attacks on Autonomous vehicles,
+		Miscellaneous Attacks
+	},
+	ATTACKS ON CONNECTED AND AUTONOMOUS VEHICULAR SYSTEMS { /* Table I */
+		Remote Sensor attacks,
+		GPS Spoofing attacks,
+		Location trailing attacks,
+		Close proximity vulnerabilities,
+		CAN and SAE J1939 buses vulnerabilities,
+		Attacks using a flashing ECU software,
+		Business process integration scams,
+		DoS attacks,
+		Impersonation attacks,
+		Replay attacks,
+		Routing attacks,
+		Data falsification attacks,
+		Eavesdropping attacks,
+		Password and key attacks,
+		Infrastructure attacks,
+		Conditional attacks,
+		Intrusions into AI defenses		
+	}
+},
+
+Attackers {
+	 /* No attackers classified */
+},
+
+Mitigations {
+	 /* No mitigations classified */
+}

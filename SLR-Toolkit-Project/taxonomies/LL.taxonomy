@@ -1,0 +1,48 @@
+/* BibTeX key: Lu2016
+ * ID:         S48
+ * Authors:    Huang Lu, Jie Li
+ * Title:      Privacy-preserving authentication schemes for vehicular ad hoc networks: a survey
+ * URL:        https://doi.org/10.1002/wcm.2558
+ */
+Protection Goals {
+	PPA {
+		Anonymity,
+		Non-repudiation,
+		Time-constraint,
+		System-independency,
+		Availability
+	}
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Privacy-preserving authentication {
+		Key management for authentication {
+			SKBA {
+				SKBA-ABPP scheme,
+				SKBA-PBPP scheme
+			},
+			AKBA {
+				AKBA-ABPP scheme,
+				AKBA-PBPP scheme
+			}
+		},
+		Mechanism for privacy preservation {
+			ABPP {
+				SKBA-ABPP scheme,
+				AKBA-ABPP scheme
+			},
+			PBPP {
+				SKBA-PBPP scheme,
+				AKBA-PBPP scheme
+			}
+		}
+	}	
+}

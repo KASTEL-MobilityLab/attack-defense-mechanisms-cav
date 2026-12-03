@@ -1,0 +1,66 @@
+/* BibTeX key: Manvi2017
+ * ID:         S45
+ * Authors:    Sunilkumar S. Manvi, Shrikant S. Tangade
+ * Title:      A survey on authentication schemes in VANETs for secured communication
+ * URL:        https://doi.org/10.1016/j.vehcom.2017.02.001
+ */
+ 
+/* Focus of the paper on authentication schemes in VANETs */
+   
+Protection Goals { /* Section 2.1 */
+	Entity authentication,
+	Message authentication - or integrity -,
+	Privacy preservation,
+	Non-repudiation,
+	Low overhead,
+	Traceability,
+	Unlinkability
+},
+
+Attacks { /* Section 2.1 */
+	Impersonation attack,
+	Sybil attack,
+	Modification attack,
+	ID disclosure attack,
+	Location tracking attack,
+	Replay attack,
+	Denial of service attack,
+	Bogus information attack
+},
+
+Attackers { /* Section 2.1 */
+	Side {
+		Insider, Outsider
+	},
+	Activity {
+		Active, Passive
+	},
+	Intent {
+		Malicious, Rational
+	}
+},
+
+Mitigations { /* mapped to protection goals and attacks in Sections 4,5,6 */
+	Authentication Schemes { /* Section 3, detailed in Section 4,5,6 */
+		Cryptography { /* Section 4 */
+			Asymmetric cryptography based authentication - AC-BAS {
+				Public Key Infrastructure Certificate Based Authentication Schemes - PKIC-BAS,
+				Elliptic Curve Digital Signature Algorithm Based Authentication Schemes - ECDSA-BAS
+			},
+			Symmetric cryptography based authentication schemes - SC-BAS{
+				Message Authentication Code Based Authentication schemes - MAC-BAS,
+				Hash Function Based Authentication schemes - HF-BAS,
+				TESLA Based Authentication schemes - TESLA-BAS
+			},
+			Identity-based cryptography based authentication schemes /* IBC-BAS */
+		},
+		Signature { /* Section 5 */
+			Single-user signature based authentication schemes - SUS-BAS,
+			Group signature based authentication schemes - GS-BAS
+		},
+		Verification { /* Section 6 */
+			Batch Verification Authentication Schemes - BV-BAS,
+			Cooperative Verification Based Authentication Schemes - CVBAS
+		}
+	}
+}

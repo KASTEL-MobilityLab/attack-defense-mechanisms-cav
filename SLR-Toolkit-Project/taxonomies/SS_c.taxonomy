@@ -1,0 +1,25 @@
+/* BibTeX key: Sharma2015
+ * ID:         S35
+ * Authors:    Priya Sharma, Er Amarpreet Singh
+ * Title:      A Review on Detection and Prevention Techniques of Denial of Service Attack in VANET
+ * URL:        https://www.ijarcs.info/index.php/Ijarcs/article/view/2502
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	DoS Attack,
+	Sybil attack,
+	Blackhole attack,
+	Grayhole attack
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

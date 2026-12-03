@@ -1,0 +1,30 @@
+/* BibTeX key: Pali2024
+ * ID:         S144
+ * Authors:    Isha Pali, Ruhul Amin, Mohammad Abdussami
+ * Title:      Autonomous vehicle security: Current survey and future research challenges
+ * URL:        https://doi.org/10.1002/spy2.367
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Focus on cloud security */
+	Cloud Security {
+		Cloud malware injection attacks,
+		Denial of service attacks,
+		Side channel attacks,
+		Wrapping attacks,
+		Man-in-the-cloud attacks,
+		Insider attacks
+	}	
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

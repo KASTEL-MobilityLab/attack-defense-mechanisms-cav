@@ -1,0 +1,78 @@
+/* BibTeX key: Kumar2019
+ * ID:         S202
+ * Authors:    S. Arabindhu Prof K. Prem Kumar, S. Vinitha
+ * Title:      A Survey on Security Attacks in Vehicular Adhoc Networks (Vanets)
+ * URL:        https://ijsret.com/wp-content/uploads/2019/11/IJSRET_V5_issue6_540.pdf
+ */
+
+Protection Goals {
+	/* Named Security Requirements */
+	/* Half of the requirements are not really protection goals */
+	Integrity,
+	Confidentiality,
+	Non-Repudiation,
+	Pseudonymity,
+	Privacy,
+	Scalability,
+	Mobility,
+	Key-Management,
+	Location-confirmation,
+	Data Encryption
+},
+
+Attacks {
+	Confidentiality Attacks {
+		Eavesdropping,
+		Information get-together assault,
+		Traffic examination
+	},
+
+	Integrity Attacks {
+		Message concealment,
+		Message alteration,
+		Fabrication,
+		Masquerade,
+		Replay
+	},
+	
+	Authentication and Identification Attacks {
+		GPS ridiculing,
+		Position faking,
+		Tunneling
+	},
+	
+	Availability Attacks {
+		DoS Assault,
+		Jamming Assault,
+		Malware and Spamming,
+		Black Opening
+	}
+},
+
+Attackers {
+	Identity {
+		Insider,
+		Pariah
+	},
+	Intention {
+		Malicious,
+		Rational
+	},
+	Method {
+		Active,
+		Inactive
+	}
+},
+
+Mitigations {
+	/* They give categories for defensive mechanism, but it is not really a classification */
+	/* 
+	Cryptographic Models,
+	Conventional Techniques {
+		Tamper-evidence gadget,
+		Secure Localization,
+		Certificate Revocation,
+		Authentication repudation method
+	} 
+	*/
+}

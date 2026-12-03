@@ -1,0 +1,108 @@
+/* BibTeX key: Kerrache2016
+ * ID:         S57
+ * Authors:    Chaker Abdelaziz Kerrache, Carlos T. Calafate, Juan-Carlos Cano, Nasreddine Lagraa, Pietro Manzoni
+ * Title:      Trust Management for Vehicular Networks: An Adversary-Oriented Overview
+ * URL:        https://doi.org/10.1109/ACCESS.2016.2645452
+ */
+   
+Protection Goals { /* Section III.A */
+	Availability,
+	Authenticity,
+	Confidentiality,
+	Integrity,
+	Non-repudiation,
+	Privacy
+},
+
+Attacks { 
+	/* Section III.B, categorized by affected application, 
+	 * mapped to protection goals in Table 1 (which refers to "attacks on privacy" by "tracking/tracing attack") 
+	 */
+
+	Attacks addressing secure communications {
+		Certificate Replication Attack,
+		Eavesdropping Attack,
+		Attacks on Privacy
+	},
+	Attacks addressing safety applications {
+		Denial of Service Attacks,
+		Jamming Attack,
+		Coalition and Platooning Attack,
+		Betrayal Attack
+	},
+	Attacks addressing infotainment applications {
+		Replayed or Altered or Injected Messages Attack,
+		Illusion Attack
+	},
+	
+	
+	/* common attacks affecting two of the above categories */
+	
+	Common attacks against both secure communications and safety applications {
+		Masquerading Attack,
+		Impersonation Attack
+	},
+	Common attacks against both secure communications and infotainment applications {
+		Sybil Attack,
+		GPS Position Faking Attack
+	},
+	Common attacks against both safety and infotainment applications {
+		Timing Attack,
+		Blackhole Attack,
+		Grayhole Attack
+	},
+		
+	/* additional attacks given as open research issues in Section VI and Figure 10 */
+		On-Off attack,
+		Newcomer attack,
+		Betrayal attack,
+	 	Identities tracking,
+	 	Bad-mouthing attack,
+	 	Coalition attack,
+		Platooning attacks
+		
+},
+
+Attackers { /* Table 2, distinguishing features not named explicitly in the paper */
+	Multiplicity {
+		Single, Group
+	},
+	Side {
+		Insider, Outsider
+	},
+	Rationality {
+		Rational, Irrational
+	},
+	Activity {
+		Active, Passive
+	}
+},
+
+Mitigations { /* Table 3, focus on trust-based solutions (concrete approaches discussed in Section IV, clustered by attack types) */
+	Topology {
+		Organization {
+			Flat, Clustered
+		},
+		Architecture - Use of RSU {
+			Centralized, Distributed
+		}
+	}
+
+	/* Additional dimensions not corresponding to mitigations 
+	 * Purpose {
+	 * 	 Privacy,
+	 * 	 Safety,
+	 *	 Infotainment
+	 * },
+	 * Additional Parameters {
+	 *	 Role of vehicles,
+	 *	 Trusted third party,
+	 *	 Message analysis
+	 * },
+	 * Revocation Target {
+	 * 	Dishonest entities,
+	 *  Malicious messages,
+	 *  Both
+	 * }
+	 */
+}

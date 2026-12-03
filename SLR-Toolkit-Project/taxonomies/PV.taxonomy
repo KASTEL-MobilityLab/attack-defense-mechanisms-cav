@@ -1,0 +1,26 @@
+/* BibTeX key: Plosz2018
+ * ID:         S131
+ * Authors:    Sándor Plósz, Pál Varga
+ * Title:      Security and safety risk analysis of vision guided autonomous vehicles
+ * URL:        https://doi.org/10.1109/ICPHYS.2018.8387658
+ */
+   
+Protection Goals {
+	/* No taxonomy, but CIA is mentioned */
+},
+
+Attacks {
+	/* no taxonomy with explicit attack types at the lowest 
+	 * Attacks at the sensors and actuators layer
+	 * Attacks at the communication layer,
+	 * Attacks at the data processing Layer,
+	* Attacks at the application Layer*/
+	 },
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

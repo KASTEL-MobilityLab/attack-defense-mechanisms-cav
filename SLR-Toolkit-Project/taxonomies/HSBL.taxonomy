@@ -1,0 +1,105 @@
+/* BibTeX key: Hasrouny2017
+ * ID:         S118
+ * Authors:    Hamssa Hasrouny, Abed Ellatif Samhat, Carole Bassil, Anis Laouiti
+ * Title:      VANet security challenges and solutions: A survey
+ * URL:        https://doi.org/10.1016/j.vehcom.2017.01.002
+ */
+
+   
+Protection Goals {
+	Authentication,
+	Availability,
+	Confidentiality,
+	Non-repudiation,
+	Integrity,
+	Privacy and anonymity,
+	Data verification,
+	Access control,
+	Traceability and revocability,
+	Error detection,
+	Liability identification,
+	Flexibility and efficiency
+},
+
+Attacks { /* Section 3.1 and Table 2 */
+	Threats to Wireless Interface {
+		Identity and geographical revealing - Location Tracking,
+		DoS {
+			DDoS
+		},
+		Sybil Attack,
+		Malware,
+		Spam,
+		Man in the Middle Attack - MiM,
+		Brute force Attack,
+		Black Hole Attack
+	},
+	Threats to Hardware and Software {
+		DoS, 
+		Sybil attack, 
+		Malware,
+		Spam, 
+		MiM, 
+		Brute force,
+		Injection of erroneous messages - bogus info,
+		Message Suppression or alteration,
+		Usurpation of the identity of a node - Spoofing or Impersonation or Masquerade,
+		Tampering Hardware,
+		Routing Attack {
+			Black Hole Attack,
+			Wormhole attack,
+			Greyhole attack
+		},
+		Cheating with position info - GPS spoofing - and tunneling attack,
+		Timing attack,
+		Replay attack
+	},
+	Threats to Sensors input in vehicle {
+		GPS spoofing,
+		Illusion attack,
+		Jamming attack
+	},
+	Threats to Infrastructure {
+		Spoofing, 
+		Impersonation, 
+		Tampering message and hardware,
+		Unauthorized access,
+		Session Hijacking,
+		Repudiation
+	}
+},
+
+Attackers { /* Also including a classification of "canonical names" of attackers listed below */
+
+	Classes { /* Not explicitly named, names reused from #1195 */
+		Identity {
+			Insider,
+			Outsider
+		},
+		Method {
+			Active,
+			Passive
+		},
+		Intention {
+			Malicious,
+			Rational
+		},
+		Range {
+			Local,
+			Extended
+		}
+	},
+
+	Names {
+		Selfish driver,
+		Malicious attacker,
+		Pranksters,
+		Greedy drivers,
+		Snoops or eavesdropper,
+		Industrial insiders
+	}
+},
+
+Mitigations {
+	/* Discussed in Section 5, but no taxonomy */
+}

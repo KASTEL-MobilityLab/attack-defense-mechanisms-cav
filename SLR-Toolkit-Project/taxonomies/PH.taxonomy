@@ -1,0 +1,30 @@
+/* BibTeX key: Ponikwar2015
+ * ID:         S311
+ * Authors:    Christoph Ponikwar, Hans-Joachim Hof
+ * Title:      Overview on security approaches in intelligent transportation systems
+ * URL:        https://personales.upv.es/thinkmind/dl/conferences/securware/securware_2015/securware_2015_8_10_30019.pdf
+ */
+Protection Goals {
+	/* No Protection Goals were classified */
+},
+
+Attacks { /* Table I */
+	Impersonation,
+	Data Tampering,
+	Routing Attacks,
+	Sybil Attacks,
+	Eclipse Attacks,
+	Wormhole Attacks,
+	Denial of Service,
+	Privacy Violation
+},
+
+Attackers {
+	/* No Attackers  were classified */
+},
+
+Mitigations { /* Trust models (Section II, mapped to attacks in Table I) */
+	Centralized,
+	Decentralized,
+	Hybrid
+}

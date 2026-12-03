@@ -1,0 +1,76 @@
+/* BibTeX key: La2014
+ * ID:         S297
+ * Authors:    Vinh Hoa La, Ana Cavalli
+ * Title:      Security Attacks and Solutions in Vehicular Ad Hoc Networks: A Survey
+ * URL:        https://doi.org/10.5121/ijans.2014.4201
+ */
+Protection Goals {
+
+	/* "Security requirements" introduced in Section 3 */
+	 Confidentiality,
+	 Integrity,
+	 Availability,
+	 Privacy,
+	 Traceability and revocability,
+	 Non-repudiation,
+	 Real-time constraints,
+	 Low Overhead
+
+	/* The mapping of attacks to "Violated Security Properties" in Table 2 is supposed to refer to the above classification (according to Section 5.2).
+	 * However it additionally introduces "Authentication" while never mentioning the last four classes. */
+},
+
+Attacks {
+	Network Attacks {
+		Sybil,
+		Impersonation,
+		Masquerade,
+		GPS Spoofing,
+		Tunnel,
+		Illusion,
+		ID Disclosure,
+		Dos and DDoS,
+		Black Hole,
+		Wormhole,
+		Malware and Spam,
+		MiMA
+	},
+	Application Attacks {
+		Bogus Info,
+		Bus Telegraph, /* Should actually be "Bush" according to the rest of the paper */ 
+		GPS Spoofing,
+		Hidden vehicle,
+		Tunnel
+	},
+	Monitoring Attacks {
+		Impersonation,
+		Masquerade,
+		ID Disclosure
+	},
+	Timing Attacks {
+		Timing
+	}
+},
+
+Attackers {
+	Membership {
+		Insider,
+		Outsider
+	},
+	Motivation {
+		Malicious,
+		Rational
+	},
+	Method {
+		Active,
+		Passive
+	},
+	Scope {
+		Local,
+		Extended
+	}
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

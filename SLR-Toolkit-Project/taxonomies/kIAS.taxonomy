@@ -1,0 +1,26 @@
+/* BibTeX key: Khan2019
+ * ID:         S238
+ * Authors:    Attiya khan, Munazza Ishtiaq, Sajjad Anwar, Munam Ali Shah
+ * Title:      A Survey on secure routing strategies in VANETs
+ * URL:        https://doi.org/10.23919/IConAC.2019.8895221
+ */
+   
+Protection Goals {
+	privacy,
+	confidentiality,
+	integrity,
+	authentication,
+	non-repudiation
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

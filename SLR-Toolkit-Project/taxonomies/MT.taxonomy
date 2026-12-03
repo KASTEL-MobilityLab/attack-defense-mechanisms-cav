@@ -1,0 +1,60 @@
+/* BibTeX key: Manale2020
+ * ID:         S241
+ * Authors:    Boughanja Manale, Tomader Mazri
+ * Title:      A Survey of Intrusion Detection Algorithm in VANET
+ * URL:        https://doi.org/10.1145/3386723.3387830
+ */
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Confidentiality,
+	Non-repudiation,
+	Availability
+},
+
+Attacks {
+	Authenticity and Authentication {
+		Sybil attack,
+		Replay attack,
+		GPS Spoofing
+	},
+	Integrity {
+		Message suppression,
+		Message fabrication,
+		Replay
+	},
+	Confidentiality {
+		Eavesdropping,
+		Information gathering
+	},
+	Non Repudiation {
+		Loss of event traceability
+	},
+	Availability {
+		DoS,
+		Jamming,
+		Malware
+	}
+},
+
+Attackers {
+	Membership {
+		Internal,
+		External
+	},
+	Activity {
+		Active,
+		Passive
+	},
+	Intentions {
+		Relational, /* probably "rational", so just a typo in the paper */
+		Malicious
+	}
+},
+
+Mitigations {
+	Intrusion detection algorithms {
+		/* distinction of modes from Section 7 between "anomaly detection" and "signature identification" only given in the running text */
+	}
+}

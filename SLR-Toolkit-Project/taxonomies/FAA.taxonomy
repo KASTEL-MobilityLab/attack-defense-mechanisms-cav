@@ -1,0 +1,63 @@
+/* BibTeX key: Farhood2024
+ * ID:         S103
+ * Authors:    Zahra K. Farhood, Ali A. Abed, Sarah Al-Shareeda
+ * Title:      Privacy Issues in Vehicular Ad-hoc Networks: A Review
+ * URL:        https://doi.org/10.37917/ijeee.20.1.3
+ */
+
+/* Focus of the paper on privacy issues mitigated by pseudonym-based schemes */
+
+Protection Goals {
+	Authentication,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Privacy and Anonymity,
+	Traceability,
+	Revocability,
+	Non-repudiation
+},
+
+Attacks {
+	Denial of Service,
+	Eavesdropping attack { /* Subclasses below are only given in Section III.B.1 as examples to motivate mitigation using radio-based recognition techniques */
+		Syntactic connecting attack,
+		Semantic link attack
+	},
+	Identity revelation,
+	Location tracking,
+	Malware attack,
+	Man-in-the-Middle attack,
+	Masquerade attack
+},
+
+Attackers {
+	Actively {
+		Active,
+		Passive
+	},
+	Behaviorally {
+		Malicious,
+		Rational
+	},
+	Locationally {
+		Outsider,
+		Insider
+	},
+	Proprietarily {
+		Globally,
+		Local
+	},
+	Occasionally {
+		Perpetual,
+		Temporal
+	},
+	Listening Position { /* Distinctive feature is not explicitly named in the paper (unlike the other ones above) */
+		Fixed,
+		Dynamic
+	}
+},
+
+Mitigations {
+	/* only exploits mentioned (such as "Radio-based Recognition Techniques" and "Identifying License Plates Techniques") */
+}

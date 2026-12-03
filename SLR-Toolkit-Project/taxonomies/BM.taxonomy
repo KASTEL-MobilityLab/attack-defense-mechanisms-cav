@@ -1,0 +1,76 @@
+/* BibTeX key: Manale2021
+ * ID:         S242
+ * Authors:    Boughanja Manale, Tomader Mazri
+ * Title:      Attacks and defenses on autonomous vehicles: a comprehensive Study
+ * URL:        https://doi.org/10.1145/3454127.3456575
+ */
+   
+Protection Goals {
+	Authentication,
+	Availability,
+	Privacy
+},
+
+Attacks {
+	Security Issues for Autonomous Vehicles {
+		Vehicular architecture attack {
+			internal level {
+				dictionary attack,
+				rainbow attack,
+				brute force attack
+			},
+			external level {
+				/* no subclasses given */
+			}
+		} ,
+		Network attack {
+			DoS V2X communication,
+			Replay,
+			MiTM intercept,
+			Malicious packet,
+			Information leakage
+		},
+		Sensor attack {
+			Blind or jam attack,
+			Tamper 	
+		},
+		Hardware attack {
+			Rogue update attack,
+			Physical access attack,
+			Remote access attack
+		}
+	},
+	Attenuated Security Attacks { /*classified according to categories of defense measures*/
+		Cryptography {
+			DoS,
+			Eavesdropping,
+			Replay,
+			Jamming,
+			Collusion
+		},
+		Network security {
+			Sybil,
+			Falsified information
+		},
+		Software vulnerability detection {
+			Control-flow,
+			DoS
+		},
+		Malware detection {
+			DoS,
+			Masquerade,
+			Malware
+		}
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations { /*from Discussion */
+	cryptography ,
+	network security ,
+	software vulnerability detection,
+	malware detection
+}

@@ -1,0 +1,59 @@
+/* BibTeX key: Wu2020
+ * ID:         S53
+ * Authors:    Wufei Wu, Renfa Li, Guoqi Xie, Jiyao An, Yang Bai, Jia Zhou, Keqin Li
+ * Title:      A Survey of Intrusion Detection for In-Vehicle Networks
+ * URL:        https://doi.org/10.1109/TITS.2019.2908074
+ */
+   
+Protection Goals {
+	/* No taxonomy, but CIA mentioned */
+},
+
+Attacks {
+	Experimental Attacks to Automobiles { /* Table 1 */
+		Physical Layer {
+			TPMS spoofing /*Tire-pressure Monitoring Systems */,
+			TPMS tracking,
+			Blinding attack,
+			Jamming attack,
+			Replay attack,
+			Spoofing attack
+		},
+		Data-Link Layer {
+			System failure,
+			Denial-of-service attack
+		},
+		Application Layer {
+			Frame sniffing,
+			Replay attack,
+			DoS attack,
+			Frame injection,
+			Frame falsifying,
+			Remote wireless access,
+			Intrusion into the control system
+		}
+	},
+	Attacks ob In-Vehicle Networks {/* Attacks on In-Vehicle Networks */
+		Attacks from Sensing Layer - Physical Layer,
+		Illegal Access - Data-Link Layer,
+		Attacks from Interfaces - Application Layer
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Intrusion detection systems {
+		Fingerprints-Based Methods - Bus Level,
+		Parameters Monitoring-Based Methods - Message Level,
+		Information-Theoretic-Based IVN IDSs - Data-Flow Level,
+		Machine Learning-Based IVN IDSs - Functional Level,
+		Other Methods {
+			Domain-Aware IVN IDS,
+			Context-Aware IVN IDS
+		}
+	}
+	
+}

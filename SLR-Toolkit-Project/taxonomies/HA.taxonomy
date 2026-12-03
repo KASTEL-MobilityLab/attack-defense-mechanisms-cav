@@ -1,0 +1,26 @@
+/* BibTeX key: Harish2019
+ * ID:         S146
+ * Authors:    K.V. Harish, B. Amutha
+ * Title:      Survey on security in autonomous cars
+ * URL:        https://doi.org/10.1007/978-981-13-0212-1_64
+ */
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Bus Vulnerability,
+	Local Attacks,
+	Remote Attacks
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Authentication and Packet Transmission Using Encryption,
+	Anomaly Detection Techniques,
+	Integrity of ECU Software
+}

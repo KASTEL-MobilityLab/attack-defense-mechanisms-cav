@@ -1,0 +1,30 @@
+/* BibTeX key: Marvin2023
+ * ID:         S134
+ * Authors:    Gabriel Marvin
+ * Title:      The Latest Developments and Future Perspectives of Artificial Intelligence Systems for In-Vehicle Communication Intrusion Detection
+ * URL:        https://doi.org/10.23919/MIPRO57284.2023.10159707
+ */
+
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	/* Focus on in-vehicle networks */
+	Denial of service,
+	Frame overwrite attacks,
+	Message spoofing,
+	Man in the middle attack,
+	Replay attack,
+	Eavesdropping,
+	Buffer overflow attack
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

@@ -1,0 +1,78 @@
+/* BibTeX key: Afzal2020
+ * ID:         S82
+ * Authors:    Zehra Afzal, Manoj Kumar
+ * Title:      Security of Vehicular Ad-Hoc Networks (VANET): A survey
+ * URL:        https://doi.org/10.1088/1742-6596/1427/1/012015
+ */
+   
+Protection Goals { /* Section 3.2 */
+	Availability,
+	Authentication,
+	Confidentiality,
+	Non-repudiation,
+	Integrity,
+	Data verification,
+	Access control
+},
+
+Attacks { /* Figure 4 and Section 4.2 */
+	
+	Availability { /* Section 4.2.1 */
+		Denial of service,
+		Jamming,
+		Greedy behaviour,
+		Broadcast tampering,
+		Malware,
+		Spamming,
+		Black hole Attack,
+		
+		D-DOS, /* not included in Figure 4 */
+		Wormhole /* not included in Figure 4 */		
+	},
+	Authenticity and Identification { /* Section 4.2.2 */
+		Sybil attack,
+		Replay attack, /* referred to as 'Relay Attack' in Section 4.2.2 */
+		GPS spoofing, /* merged with 'Position faking' in Section 4.2.2 */
+		Position faking, /* merged with 'GPS spoofing' in Section 4.2.2 */
+		Masquerading,
+		Tunnelling,
+		Key and certificate replication,
+		
+		Message-tampering, /* not included in Section 4.2.2 */
+		Message-suppression, /* not included in Section 4.2.2 */
+		Fabrication /* not included in Section 4.2.2 */
+		
+	},
+	Confidentiality { /* Section 4.2.3 */
+		Eavesdropping,
+		Information gathering, /* not included in Section 4.2.3 */
+		Traffic Analysis
+	},
+	Integrity and data trust { /* Section 4.2.4 */
+		Message tampering or Suppression or Fabrication or Alteration, /* shortened to 'Message suppression' in Figure 4 */
+		Alteration, /* not included in Section 4.2.4 */
+		Masquerade,
+		Replay,
+		
+		Illusion /* not included in Figure 4 */
+	},
+	Non-repudiation or Accountability { /* Section 4.2.5 */
+		Loss of event traceability
+	}
+	
+},
+
+Attackers { /* Section 4.1 */
+	Insider attacker,
+	Outsider attacker,
+	Malicious attacker,
+	Rational attacker,
+	Active attacker,
+	Passive attacker,
+	Local attacker,
+	Extended attacker
+},
+
+Mitigations {
+	/* no classification of mitigations */
+}

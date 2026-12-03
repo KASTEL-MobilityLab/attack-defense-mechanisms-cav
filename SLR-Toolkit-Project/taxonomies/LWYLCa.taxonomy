@@ -1,0 +1,37 @@
+/* BibTeX key: Luo2022
+ * ID:         S325
+ * Authors:    Yunpeng Luo, Ningfei Wang, Bo Yu, Shaoshan Liu, Qi Alfred Chen
+ * Title:      WIP: Infrastructure-Aided Defense for Autonomous Driving Systems: Opportunities and Challenges
+ * URL:        https://doi.org/10.14722/autosec.2022.23048
+ */
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	/* Categorization of existing AD attacks from perspective of infrastructure-side capability requirements in I-A2D2 designs. */
+	Perception of infrastructure-authoritative information{
+		Sign hiding,
+		Sign appearing,
+		Traffic light changing
+	},
+	Perception of dynamic road objects {
+		Object hiding,
+		Object appearing,
+		Object relocation,
+		Object detection disabling
+	},
+	Localization {
+		Trajectory shifting,
+		Localization disabling
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	/* not mitigation classification */
+}

@@ -1,0 +1,35 @@
+/* BibTeX key: Samara2010
+ * ID:         S314
+ * Authors:    Ghassan Samara, Wafaa A. H. Al-Salihy, R. Sures
+ * Title:      Security issues and challenges of vehicular ad hoc networks (VANET)
+ * URL:        https://www.scopus.com/pages/publications/77957823974
+ */
+Protection Goals {
+	Authentication,
+	Availability,
+	Non-repudiation,
+	Privacy,
+	Confidentiality
+},
+
+Attacks {
+	Denial of Service attack,
+	Message Suppression attack,
+	Fabrication attack,
+	Alteration attack,
+	Replay attack,
+	Sybil attack
+},
+
+Attackers {
+	Selfish Driver,
+	Malicious Attacker,
+	Pranksters
+},
+
+Mitigations {
+	/* only discussed in the text:
+	   Vehicular Public Key Infrastructure,
+	   Group Signature
+	*/
+}

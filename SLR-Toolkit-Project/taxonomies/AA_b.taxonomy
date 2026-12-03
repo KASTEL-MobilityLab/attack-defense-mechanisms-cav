@@ -1,0 +1,28 @@
+/* BibTeX key: Ajulo2022
+ * ID:         S104
+ * Authors:    Emmanuel Bamidele Ajulo, Zachaeus Kayode Adeyemo
+ * Title:      A Review of Vehicular Ad-Hoc Networks and Its Security Challenges
+ * URL:        https://www.researchgate.net/profile/Emmanuel-Ajulo/publication/365185072_2022_5th_Information_Technology_for_Education_and_Development_ITED/links/63692bc537878b3e878dc448/2022-5th-Information-Technology-for-Education-and-Development-ITED.pdf
+ */
+   
+Protection Goals {
+	/* no classification of protection goals */
+},
+
+Attacks {
+	/* no classification of attacks */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations { /* Section IV */
+	Cryptographic Methods {
+		Shared Key Cryptosystems,
+		Certificate-Based Cryptosystem,
+		Identity-Based Cryptosystems
+	}
+	
+	/* "Works Done in Securing Vehicular Ad-hoc Network" discussed in Section IV.D, but no classification */ 	
+}

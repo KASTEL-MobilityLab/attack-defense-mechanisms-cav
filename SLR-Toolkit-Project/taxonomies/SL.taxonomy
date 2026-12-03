@@ -1,0 +1,95 @@
+/* BibTeX key: Sheikh2019a
+ * ID:         S92
+ * Authors:    Muhammad Sameer Sheikh, Jun Liang
+ * Title:      A Comprehensive Survey on VANET Security Services in Traffic Management System
+ * URL:        https://doi.org/10.1155/2019/2423915
+ */
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Authentication,
+	Data Integrity,
+	Nonrepudiation
+},
+
+Attacks { /* mapped to protection goals in Table 1 */
+	Availability {
+		Denial-of-Service Attacks,
+		Jamming Attack,
+		Malware Attack,
+		Broadcast Tampering Attack,
+		Blackhole Attack,
+		Grayhole Attack,
+		Greedy Behavior Attack,
+		Spamming Attack
+	},
+	Confidentiality {
+		Eavesdropping Attack,
+		Traffic Analysis Attack,
+		Man-in-the-Middle Attack,
+		Social Attack
+	},
+	Authentication {
+		Sybil Attack,
+		Tunneling Attack,
+		GPS Spoofing,
+		Node Impersonation Attack,
+		Free-Riding Attack,
+		Replay Attack,
+		Key or Certificate Replication Attack,
+		Message Tampering,
+		Masquerading Attack
+	},
+	Data Integrity {
+		Masquerading Attack,
+		Replay Attack,
+		Message Tampering Attack,
+		Illusion Attack
+	},
+	Nonrepudiation {
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* No classification of attackers. */
+},
+
+Mitigations {
+	/* Countermeasures for VANETs summarized and mapped to attacks in Table 1, but no obvious classification.
+	 * VANET security services mapped to protection goals in Section 5, but no obvious classification.
+	 */
+	 
+	 Authentication schemes in VANET { /* Figure 5 */
+	 	Signature {
+	 		Single-user signature { /* Probably referred to as 'Certificateless Signature' in Section 6.4, further categorized as follows:
+	 		 * Setup,
+	 		 * Partial key,
+	 		 * Secret value,
+	 		 * Private key,
+	 		 * Public key, 
+	 		 * Sign,
+	 		 * Verification
+	 		 */
+	 		},
+	 		Group signature
+	 	},
+	 	Verification {
+	 		Cooperative verification,
+	 		Batch verification
+	 	},
+	 	Cryptography {
+	 		Asymmetric cryptography {
+	 			PKI certificate,
+	 			ECDSA
+	 		},
+	 		ID-based cryptography,
+	 		Symmetric cryptography {
+	 			MAC,
+	 			Hash function,
+	 			TESLA
+	 		}
+	 	}
+	 }
+}

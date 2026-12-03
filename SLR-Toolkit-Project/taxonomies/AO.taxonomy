@@ -1,0 +1,57 @@
+/* BibTeX key: Aref2023
+ * ID:         S124
+ * Authors:    Yazan Aref, Abdelkader Ouda
+ * Title:      Autonomous Vehicle Cyber-Attacks Classification Framework
+ * URL:        https://doi.org/10.1109/COMSNETS56262.2023.10041387
+ */
+
+   
+Protection Goals {
+	/* No taxonomy */
+},
+
+Attacks {
+	Types { /* Fig. 1, Sect. IV-B */
+		Physical Attacks,
+		Close-Proximity Attacks,
+		Remote Attacks
+	},
+	Examples { /* Sect. IV-B */
+		Fuzzing Attack,
+		Key Fob Attack,
+		Denial of Service Attack,
+		Spoofing Attack,
+		Man in the Middle Attack,
+		Ransomware Attacks,
+		Bluetooth Attacks,
+		OBD Port Attacks,
+		Tampering Modules	
+	}
+	
+},
+
+Attackers {
+	Profile {
+		Insider,
+		Outsider,
+		Malicious,
+		Accidental,
+		Human,
+		Machine
+	},
+	Objective {
+		Financial,
+		Stealing data,
+		Terrorism,
+		Accessing User-s- Properties
+	},
+	Target {
+		Application Layer,
+		Network Layer,
+		System
+	}
+},
+
+Mitigations {
+	/* No taxonomy */
+}

@@ -1,0 +1,67 @@
+/* BibTeX key: Boumiza2017
+ * ID:         S179
+ * Authors:    Safa Boumiza, Rafik Braham
+ * Title:      Intrusion Threats and Security Solutions for Autonomous Vehicle Networks
+ * URL:        https://doi.org/10.1109/AICCSA.2017.42
+ */
+
+/* Intrusion Threats and Security Solutions for Autonomous Vehicle Networks */
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	Intrusions in Intra-vehicle networks {
+		Web browser attacks,
+		Telephony attacks,
+		Broadcast attacks
+	},
+	/* They do not claim completeness */
+	Intrusions in Inter-vehicle networks {
+		Denial of service,
+		Bogus information,
+		Cheating attack,
+		Attack on digital privacy,
+		Identity theft
+	}
+},
+
+Attackers {
+	/* For intra-vehicle no distinction is given  */
+	/* Type of attacks */
+	Intrusions in Inter-vehicle networks {
+		Access { /* introduced during the review for separation of classes */
+			Inside,
+			Outside	
+		},
+		Intention { /* introduced during the review for separation of classes */
+			Malicious,
+			Rational
+		}, 
+		Capability { /* introduced during the review for separation of classes */
+			Active,	
+			Passive
+		}
+	}
+},
+
+Mitigations {
+	/* Security solutions (therefore not necesarily mitigations) */
+	Solutions for intra-vehicle networks {
+		Cryptographic solutions,
+		Secure hardware,
+		Secure architectures {
+			Secure interfaces,
+			Secure gateways,
+			Secure networks,
+			Secure processing units
+		},
+		Anomaly detection
+	},
+	Solutions for inter-vehicle networks {
+		Cryptographic solutions,
+		Secure infrastructure,
+		Protocols for authentication and communication,
+		Anomaly detection
+	}
+}

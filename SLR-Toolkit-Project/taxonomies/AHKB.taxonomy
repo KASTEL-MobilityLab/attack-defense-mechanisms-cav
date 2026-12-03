@@ -1,0 +1,89 @@
+/* BibTeX key: Amari2023
+ * ID:         S8
+ * Authors:    Houda Amari, Zakaria Abou El Houda, Lyes Khoukhi, Lamia Hadrich Belguith
+ * Title:      Trust Management in Vehicular Ad-Hoc Networks: Extensive Survey
+ * URL:        https://doi.org/10.1109/ACCESS.2023.3268991
+ */
+   
+Protection Goals {
+	
+	Security { /* Table 1 */
+		Availability,
+		Authentication,
+		Data integrity,
+		Confidentiality,
+		Non-repudiation
+	},
+	
+	Privacy { /* Table 2 */
+		Availability,
+		Authentication of data,
+		Integrity of data,
+		Privacy of vehicle,
+		Authorization,
+		Tracking of vehicle ID,
+		Scalability,
+		Efficiency,
+		Freshness
+	}
+	
+},
+
+Attacks { /* Section IV.C, classified into layers (and mapped to protection goals) in Table 5 */
+	Physical {
+		Jamming,
+		Impersonation,
+		Free riding,
+		Replication,
+		Eavesdropping,
+		Man-in-the-middle
+	},
+	Data Link {
+		Traffic analysis,
+		Illusion,
+		Greedy behavior
+	},
+	Networking {
+		Tunneling,
+		Sybil,
+		Message tampering,
+		Black hole,
+		Jellyfish,
+		Greyhole,
+		Wormhole
+	},
+	Transport {
+		Masquerading,
+		Replay,
+		GPS Spoofing,
+		Denial of Service,
+		Distributed Denial of Service,
+		Spamming
+	},
+	Application {
+		Non-repudiation	
+	}
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Trust Management {
+		Entity-based schemes, /* Section V.A */
+		Data-based schemes, /* Section V.B */
+		Hybrid schemes, /* Section V.C */
+		Technology-based classification { /* Section V.D, referred to as 'technology-used' in Figure 1 */
+			Cloud-based schemes,
+			SDN-based schemes,
+			Fog- or Edge-based schemes,
+			Blockchain-based schemes,
+			Artificial intelligence-based schemes {
+				Clustering and reinforcement learning-based schemes,
+				Fuzzy logic-based schemes,
+				Game theory-based schemes
+			}
+		}
+	}
+}

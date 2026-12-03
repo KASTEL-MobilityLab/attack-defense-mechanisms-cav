@@ -1,0 +1,67 @@
+/* BibTeX key: Rathore2022
+ * ID:         S208
+ * Authors:    Rajkumar Singh Rathore, Chaminda Hewage, Omprakash Kaiwartya, Jaime Lloret
+ * Title:      In-Vehicle Communication Cyber Security: Challenges and Solutions
+ * URL:        https://doi.org/10.3390/s22176679
+ */
+    
+   
+Protection Goals {
+	/* no protection goal classification */
+},
+
+Attacks {
+	In-Vehicle Network Attacks {
+		Infotainment Attack,
+		Physical Attacks,
+		Telematics Attacks,
+		Sensor Attack
+	},		
+	/* Attacks mapped to protocol */
+	Security Threats to Automotive Protocols {
+		Controller Area Network {
+			Bus Off Attack,
+			Denial of Service - DoS - Attack,
+			Masquerading Attack,
+			Injection Attack,
+			Eavesdropping Attack,
+			Replay Attack
+		},
+		
+		FlexRay {
+			Eavesdropping Attack,
+			Static Segment Attacks {
+				Replay Attack,
+				Injection Attack,
+				Masquerading Attack
+			}
+		},
+	
+		Local Interconnect Network {
+			Message Spoofing Attack,
+			Header Collision Attack,
+			Response Collision Attack
+		},
+	
+		Automotive Ethernet {
+			Traffic Integrity Attack,
+			Traffic Confidentially Attack,
+			Network Access Attack,
+			Denial of Service - DoS - Attack
+		},
+		Media Oriented Systems Transport {
+			Jamming Attack,
+			Synchronization Disruption Attack
+		}
+	}
+		
+},
+
+Attackers {
+	/* No specific attackers given */
+},
+
+Mitigations {
+	/* Table with Detection Algorithms based on machine learning given and linked to specific adversary model */
+	/* Same for cryptography */
+}

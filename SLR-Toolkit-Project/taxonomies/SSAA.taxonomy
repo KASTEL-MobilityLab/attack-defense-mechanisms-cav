@@ -1,0 +1,71 @@
+/* BibTeX key: Sumra2018a
+ * ID:         S250
+ * Authors:    Irshad Ahmed Sumra, P. Sellappan, Azween Abdullah, Ahmad Ali
+ * Title:      Security issues and Challenges in MANET-VANET-FANET: A Survey
+ * URL:        https://doi.org/10.4108/EAI.10-4-2018.155884
+ */
+   
+Protection Goals {
+	Availability,
+	Authentication,
+	Data confidentiality,
+	Integrity,
+	Authorization,
+	Privacy
+},
+
+Attacks {
+
+	/* MANET, Section 4.1 */
+
+	Physical Layer Attacks {
+		Snooping,
+		Jamming,
+		Active Interfering
+	},
+	Link Layer Attacks {
+		Egotistic Misbehaviour of Nodes,
+		DOS Attack,
+		Resource Collapse
+	},
+	Network Layer Attacks {
+		Black Hole Attack,
+		Wormhole Attack,
+		Routing Table Poisoning Attack
+	},
+	Transport Layer Attacks {
+		Session Hijacking
+	},
+	Application Layer Attacks {
+		Malicious code attacks,
+		Multilayer attacks
+	},
+
+
+	/* VANET, Section 4.2 */
+
+	Availability {
+		Denial of Service Attack,
+		Broadcast Tampering,
+		Malware,
+		Spamming,
+		Black hole attack
+	},
+	Authenticity {
+		Masquerading,
+		Global Positioning System spoofing,
+		Tunneling,
+		Position Faking,
+		Message Tampering,
+		Message Suppression or Fabrication or Alteration
+	},
+	Confidentiality
+},
+
+Attackers {
+	Active Attacks, Passive Attacks
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

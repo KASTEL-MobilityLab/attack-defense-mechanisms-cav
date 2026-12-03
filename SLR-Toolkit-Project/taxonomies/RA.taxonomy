@@ -1,0 +1,40 @@
+/* BibTeX key: Raut2023
+ * ID:         S37
+ * Authors:    Rahul M. Raut, Suresh Asole
+ * Title:      A Survey on Security Threats in VANET and Its Solutions
+ * URL:        https://doi.org/10.1007/978-3-031-37303-9_17
+ */
+   
+Protection Goals {
+	/* No protection goals are give, but Characteristics are enumerated */
+},
+
+Attacks {
+	DoS Attack,
+	Malware Attack,
+	Broadcast Tampering Attack,
+	Black Hole Attack,
+	Grey Hole Attack,
+	Jamming Attack,
+	Greedy Behavior Attack,
+	Spamming Attack,
+	Eavesdropping Attack,
+	Traffic Analysis Attack,
+	Sybil Attack,
+	Tunneling Attack,
+	GPS Spoofing,
+	Free-Riding Attack,
+	Message Fabrication Attack,
+	Masquerading Attack
+},
+
+Attackers {
+	/* Not really specified, some attackers are semi specified per attack description */
+},
+
+Mitigations {
+	/* They dont give mitigation categories per se, however they split solutions for some attacks into 3 categories */
+	Cryptography Base Schemes,
+	Trust Based Schemes,
+	Schemes for Location Privacy
+}

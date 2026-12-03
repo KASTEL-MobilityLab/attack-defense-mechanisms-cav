@@ -1,0 +1,64 @@
+/* BibTeX key: Taylor2023
+ * ID:         S313
+ * Authors:    Sean Joe Taylor, Farhan Ahmad, Hoang Nga Nguyen, Siraj Ahmed Shaikh
+ * Title:      Vehicular Platoon Communication: Architecture, Security Threats and Open Challenges
+ * URL:        https://doi.org/10.3390/s23010134
+ */
+Protection Goals {
+	 /* Section 3 */
+	 Authentication,
+	 Availability,
+	 Confidentiality,
+	 Data Verification,
+	 Integrity,
+	 Privacy,
+	 Non-Repudiation
+},
+Attacks {
+	Vehicular Platoon Attacks {
+		Access Management {
+			Collision Attacks,
+			Impersonation,
+			Maneuver attacks,
+			Repudiation attack,
+			Sybil attacks
+		},
+		Data Collection {
+			Eavesdropping attacks,
+			Information Theft,
+			Location Tracking
+		},
+		Financial Gain {
+			Malware attack,
+			Ransomware attack
+		},
+		Prevent Platooning {
+			Denial Of Service attacks,
+			Flooding attack,
+			Jamming attacks,
+			Worm Hole attack
+		},
+		Platooning Disruption {
+			Black Hole attack,
+			Fake Data Injection attacks,
+			Fake Position attacks,
+			GPS and Sensor Spoofing,
+			Illusion attack,
+			Message Altering attack,
+			Replay attacks
+		}
+	}
+},
+
+Attackers {
+	 /* No attackers classified */
+},
+
+Mitigations { /* Table 4 */ 	 
+	 Secret and Public Keys,
+	 Roadside Units,
+	 Control Algorithms,
+	 Hybrid Communications,
+	 Trust-Based methods,
+	 Blockchain
+}

@@ -1,0 +1,53 @@
+/* BibTeX key: Sackstein2023
+ * ID:         S312
+ * Authors:    Suzanne Sackstein, Linda Spark, Detan Lipshitz
+ * Title:      Smart and Safe Driving: A Review of Threats and Security Measures for Autonomous Vehicles
+ * URL:        https://doi.org/10.1109/ICECET58911.2023.10389456
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* Table I */
+	Application Layer{
+		Service hijacking,
+		Code Injection,
+		Bogus information attack,
+		Masquerading attack,
+		Spoofing,
+		Sybil attack
+	},
+	
+	Operating System Layer{
+		Service hijacking,
+		Imbedded code OTA
+	},
+	
+	Network Layer{
+		Code Injection,
+		Bogus information attack,
+		Masquerading attack,
+		Spoofing,
+		Sybil attack,
+		DOS attack,
+		Eavesdropping,
+		Replay attack,
+		Timing attack,
+		Wormhole attack		
+	},
+	
+	Physical Layer{
+		Illusion attack,
+		Jamming attack
+	}
+	
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No proper classification of mitigations given */
+}

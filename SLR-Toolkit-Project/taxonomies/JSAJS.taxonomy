@@ -1,0 +1,68 @@
+/* BibTeX key: Javed2019
+ * ID:         S142
+ * Authors:    Muhammad Noman Javed, Hammad Shafiq, Khubaib Amjad Alam, Abid Jamil, Muhammad Umar Sattar
+ * Title:      VANET's Security Concerns and Solutions: A Systematic Literature Review
+ * URL:        https://doi.org/10.1145/3341325.3342028
+ */
+   
+Protection Goals {
+	Authentication,
+	Privacy,
+	Confidentiality,
+	Availability,
+	Integrity
+},
+
+Attacks {
+	Denial of Service,
+	Timing Attack,
+	Jamming Attack,
+	Man-in-the-middle attack,
+	Eavesdropping,
+	Sybil Attack,
+	Wormhole Attacks,
+	Replay attacks,
+	Black hole attacks,
+	Broadcast tempering
+},
+
+Attackers {
+	/* no classification */
+},
+
+Mitigations {
+	/* Table 5 */
+	Mitigation techniques with respect to Authentication {
+		Trust-Based,
+		Model-Based,
+		Algorithm-Based,
+		Signature-based technique,
+		Cryptography Based,
+		Key-Based,
+		Hash Table,
+		On-site Driver ID based solution
+	},
+	/* Table 6 */
+	Mitigation techniques with respect to privacy {
+		Key-based solution,
+		Pseudonyms Distribution Algorithm,
+		Block-chain and PKI based Solution,
+		Hash Tree Based,
+		Algorithm-based,
+		Protocol,
+		Architecture or model,
+		Architecture Based,
+		Location-based solution
+	},
+	/* Table 7 */
+	Mitigation techniques with respect to availability {
+		Trust Table,
+		Mathematical Model,
+		Jamming aware algorithm,
+		Intrusion Detection System,
+		Bloom filter Hash function,		
+		Machine learning,
+		Algorithm Based
+	}
+
+}

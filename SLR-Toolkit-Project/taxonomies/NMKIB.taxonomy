@@ -1,0 +1,100 @@
+/* BibTeX key: Nandy2024
+ * ID:         S23
+ * Authors:    Tarak Nandy, Rafidah Md Noor, Raenu Kolandaisamy, Mohd Yamani Idna Bin Idris, Sananda Bhattacharyya
+ * Title:      A review of security attacks and intrusion detection in the vehicular networks
+ * URL:        https://doi.org/10.1016/j.jksuci.2024.101945
+ */
+   
+Protection Goals {
+	/* Security Services of VANET (Section 2.4, Fig 6.)*/
+	Availability,
+	Confidentiality,
+	Authenticity,
+	Integrity,
+	Non-Repudiation
+},
+
+Attacks {
+	/* Attacks on VANET */
+	Message Based {
+		Packet Dropping,
+		Social Attack,
+		Message Suppression,
+		Pollution Attack,
+		Message Modification,
+		Bogus Information,
+		Broadcast Tampering Attack
+	},
+	Sensing Based {
+		Snooping,
+		Traffic Analysis Attack,
+		GPS Spoofing,
+		Eavesdropping
+	},
+	Service Based {
+		Brute Force Attack,
+		Replay Attack,
+		Timing Attack,
+		Black Hole Attack,
+		Malware and Spam,
+		Intentional Attack,
+		Jamming,
+		DoS Attack
+	},
+	Forgery Based {
+		Masquerade Attack,
+		Greedy Behavior Attack,
+		Unauthorized Preemption Attack,
+		Impersonation Attack,
+		Forging,
+		Man in the Middle Attack,
+		Illusion Attack,
+		Wormhole Attack,
+		Tunneling,
+		Sleep Deprivation Torture Attack
+	},
+	Identity Based {
+		Movement tracking,
+		Identity Revealing,
+		Hardware Tampering,
+		Malicious Vehicle,
+		Sybil Attack,
+		Repudiation Attack
+	}
+},
+
+Attackers {
+	/* No attackers given */
+},
+
+Mitigations {
+	/* They also discuss attacks on detection */
+	Intrusion Detection Systems {
+		Data Analysis Based {
+			Sensor Data,
+			Message Data {
+				Data Frequency,
+				Time Interval,
+				Trace File
+			},
+			Statistical
+		},
+		Information Retrieval Based {
+			Entropy,
+			Behavior,
+			Location
+		},
+		Deployment Based {
+			Onboard,
+			Off-board
+		},
+		Technology Based {
+			Standalone,
+			Artificial Intelligence
+		},
+		Participant Based {
+			Individual,
+			Collaborative
+		}
+	}
+}

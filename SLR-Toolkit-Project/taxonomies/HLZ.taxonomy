@@ -1,0 +1,42 @@
+/* BibTeX key: Hussain2021
+ * ID:         S295
+ * Authors:    Rasheed Hussain, JooYoung Lee, Sherali Zeadally
+ * Title:      Trust in VANET: A Survey of Current Solutions and Future Research Opportunities
+ * URL:        https://doi.org/10.1109/TITS.2020.2973715
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	/* No attacks were classified */
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	VANET trust management {
+		Trust management methodologies {
+			Cryptographic approaches,
+			Recommendation approaches,
+			Fuzzy logic-based approaches,
+			Miscellaneous approaches,
+			Road and consensus-based approaches,
+			Game theoretic approaches,
+			Blockchain-based approaches,
+			Infrastructure-based approaches,
+			Machine learning approaches
+		},
+		Trust management in enabling technologies {
+			Trust in VANET clouds,
+			Trust in cellular VANET,
+			Trust in information-centric VANET,
+			Trust in software-defined VANET,
+			Trust in vehicular social networks
+		},
+		Trust-based services,
+		Standardization efforts in trust management
+	}
+}

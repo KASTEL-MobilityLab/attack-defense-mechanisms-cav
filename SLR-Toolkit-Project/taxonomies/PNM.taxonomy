@@ -1,0 +1,28 @@
+/* BibTeX key: Plossl2006
+ * ID:         S231
+ * Authors:    Klaus Plößl, Thomas Nowey, Christian Mletzko
+ * Title:      Towards a Security Architecture for Vehicular Ad Hoc Networks
+ * URL:        https://doi.org/10.1109/ARES.2006.136
+ */
+   
+Protection Goals {
+	Integrity, 
+	Confidentiality,
+	Availability,
+	non-repudiation
+},
+
+Attacks {
+	/* no attack classification */
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Position and time determination and a correct and provable way, /*privacy and forgery prevention */
+	PKI implementation,
+	Pseudonymity, 
+	Intrusion detection
+}

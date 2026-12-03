@@ -1,0 +1,64 @@
+/* BibTeX key: Kour2023
+ * ID:         S186
+ * Authors:    Jasmeet Kour, Pooja Sharma, Anuj Mahajan
+ * Title:      Security Breaches in VANETs and Possible Solutions
+ * URL:        https://doi.org/10.1109/ICSCSS57650.2023.10169394
+ */
+   
+Protection Goals {
+	/* Given implicitly through the Attacks classification. */
+	Data Accessibility,
+	Confidentiality,
+	Data Integrity,
+	Data Authenticity
+},
+
+Attacks {
+	/* They classify attacks into four groups with specific attacks.
+	 * However, not all specific attacks are properly listed.
+	 */
+	Data Accessibility Attacks {
+		Malicious Attack,
+		Blackhole Attack
+	},
+	Confidentiality Attack {
+		/* attacks like MitM only discussed in the text */
+	},
+	Data Integrity Attack {
+		Attack using Masquerading,
+		Tampering of messages,
+		Delay Attack
+	},
+	Data Authenticity Attack {
+		Spoofing of GPS,
+		Impersonation of nodes
+	}
+},
+
+Attackers {
+	/* Distinction of Attacks is given as which indirectly is a distinction of attackers.
+	 * However they call it distinction of attacks, which technically is not attackers.
+	 *
+	 * Distinctive features not explicitly named, names reused from #1195.
+	 */
+	Identity {
+		Internal, 
+		External
+	},
+	Method {
+		Passive, 
+		Active
+	},
+	Intention {
+		Rational, 
+		Malicious
+	},
+	Range {
+		Extended, 
+		Local
+	}
+},
+
+Mitigations {
+	/* Mechanisms for security improvement are given, but no classification is performed. */
+}

@@ -1,0 +1,126 @@
+/* BibTeX key: Haddaji2022
+ * ID:         S170
+ * Authors:    Achref Haddaji, Samiha Ayed, Lamia Chaari Fourati
+ * Title:      Artificial Intelligence techniques to mitigate cyber-attacks within vehicular networks: Survey
+ * URL:        https://doi.org/10.1016/j.compeleceng.2022.108460
+ */
+
+/* Artificial Intelligence techniques to mitigate cyber-attacks within vehicular networks: Survey */
+Protection Goals {
+	/* Security services/goals */
+	Authentication,
+	Availability,
+	Integrity,
+	Confidentiality,
+	Privacy,
+	Non-Repudiation
+},
+
+Attacks {
+	/* Table 6 */
+	Identity attacks {
+		Sybil,
+		/* Authentication, Privacy,
+		 Multi-layer,
+		 Active, Inside, Extension,
+		 V2V */ 
+		GPS Spoofing, 
+		/* Authentication, Privacy,
+		Physical layer,
+		Active, Outside, Extension,
+		V2V, V2I */ 
+		Masquerading,
+		/* Authentication, Non-repudiation,
+		Multi-layer,
+		Active, Inside, Local,
+		V2V */ 
+		MITM 
+		/* Mapped to Confidentiality, Integrity, Non-repudiation,
+		Transport layer,
+		Active, Inside, Local,
+		V2V */ 
+	},
+	Altering deleting and injecting attacks {
+		Black Hole,
+		/* Authentication, Availability, Confidentiality, Integrity,
+		Network layer,
+		Active, Outside, Extension,
+		V2V */
+		Gray Hole,
+		/* Authentication, Availability, Confidentiality, Integrity,
+		Network layer,
+		Active, Extension,
+		V2V */
+		Illusion,
+		/* Authentication, Integrity,
+		Application layer,
+		Outside,
+		V2V, V2I */
+		Eavesdrop 
+		/* Confidentiality,
+		Physical layer,
+		Passive, Extension,
+		V2V */
+	},
+	Replay message attacks {
+		Replay,
+		Wormhole
+	},
+	Network availability attacks {
+		Dos,
+		/* Authentication, Availability, Confidentiality, Integrity,
+		Multi Layer,
+		Active, Inside, Local,
+		V2V, V2I */
+		DDos, 
+		/* Authentication, Availability, Confidentiality, Integrity,
+		Multi Layer,
+		Active, Inside, Local,
+		V2V, V2I
+		*/
+		Jamming
+		/* Availability,
+		Physical Layer,
+		Active, Passive
+		*/
+	}
+},
+
+Attackers {
+	/* Given in Table 6 */
+	Method {
+		Active,
+		Passive
+	},
+	Identity {
+		Inside,
+		Outside
+	},
+	Range {
+		Local,
+		Extension
+	}
+},
+
+Mitigations {
+	/* Mitigations are given, but not really classified, however in Fig 12 therre is kind of a classificaiton */
+	/* Usage of AI Technologies for Vehicular Environments Security */
+	Privacy Protection {
+		Location Privacy Protection,
+		Trajectory Privacy Protection,
+		Identity Privacy Protection,
+		Data Sharing Protection
+	},
+	Intrusion and Misbehavior {
+		Intrusion Detection {
+			Centralized Architecture,
+			Distributed Architecture
+		},
+		Misbehavior Detection
+	},
+	Trust Management {
+		Entity Based Approaches,
+		Data Based Approaches,
+		Hybrid Approaches
+	}
+}

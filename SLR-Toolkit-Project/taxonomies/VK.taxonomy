@@ -1,0 +1,64 @@
+/* BibTeX key: Varma2023
+ * ID:         S222
+ * Authors:    Indukuri Mani Varma, Neetesh Kumar
+ * Title:      A comprehensive survey on SDN and blockchain-based secure vehicular networks
+ * URL:        https://doi.org/10.1016/j.vehcom.2023.100663
+ */
+   
+Protection Goals {
+	/* no actual taxonomy, the following are only given in the running text: 
+	 * Anonymity and data privacy, 
+	 * End-to-end traceability, 
+	 * Authentication, 
+	 * Identity verification, 
+	 * Confidentiality, 
+	 * Data integrity, 
+	 * Availability
+	 */ 
+},
+
+Attacks {
+	security issues in SDVN {
+		Network topology poisoning {
+			Host Location Hijacking,
+			Switch-based attack
+		},
+		Routing attacks,
+		Denial of service attack {
+			DoS attack on flow table,
+			DoS attack on flow buffer
+		},
+		Application-based attacks
+	}
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	SDN security services {
+		Intrusion detection system {
+			Signature-based Intrusion Detection,
+			Anomaly-based Intrusion Detection
+		},
+		Authentication and Authorization,
+		Secure Network Programmability,
+		Network Verification
+	},
+	Security issues in SDVN {
+		countermeasures for network topology poisoning,
+		countermeasures for routing attacks,
+		countermeasures for DoS attacks
+	},
+	Blockchain-based schemes focusing on security requirements of vehicular networks 
+	/* addressing specific goals:
+	 *	Trust and anonymity,
+	 *	Authentication,
+	 *	Key managament,
+	 *	Confidentiality,
+	 *	Authorization,
+	 *	Privacy
+	 */,
+	Blockchain-based schemes focusing on security for SDVNs
+}

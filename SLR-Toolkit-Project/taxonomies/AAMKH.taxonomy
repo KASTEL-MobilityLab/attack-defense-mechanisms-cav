@@ -1,0 +1,39 @@
+/* BibTeX key: AlShareeda2021
+ * ID:         S6
+ * Authors:    Mahmood Al Shareeda, Mohammed Anbar, Selvakumar Manickam, Ayman Khalil, Iznan Husainy Hasbullah
+ * Title:      Security and Privacy Schemes in Vehicular Ad-Hoc Network With Identity-Based Cryptography Approach: A Survey
+ * URL:        https://doi.org/10.1109/ACCESS.2021.3109264
+ */
+   
+Protection Goals { /* Section III.B */
+	Security {
+		Authentication,
+		Integrity,
+		Non-repudiation,
+		Traceability,
+		Revocability
+	},
+	Privacy {
+		 Identity privacy-preservation,
+		 Unlinkability,
+		 Unobserveability
+	}
+},
+
+Attacks { /* Section III.C */
+	Replay attacks,
+	Modification attacks,
+	Impersonation attacks,
+	Man-In-The-Middle attacks
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	Identity-based security and privacy schemes { /* Section V, distinguished by cryptography algorithms utilized */
+		Bilinear pair based,
+		Elliptic curve cryptography based	
+	}
+}

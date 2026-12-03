@@ -1,0 +1,58 @@
+/* BibTeX key: Velayudhan2020
+ * ID:         S113
+ * Authors:    Nitha C. Velayudhan, A. Anitha
+ * Title:      Sybil attack in vanet operating in an urban environment: an overview
+ * URL:        https://doi.org/10.1007/978-981-15-3992-3_36
+ */
+
+/* Focus of taxonomy on sybil attacks in VANET */
+
+Protection Goals {
+	Message authentication and integrity,
+	Message non-repudiation,
+	Entity authentication,
+	Access control authorization,
+	Message confidentiality,
+	Privacy and anonymity,
+	Availability,
+	Liability identification
+},
+
+Attacks {
+	Monitoring attacks,
+		/* The subcategories below are mentioned as examples only
+		 * Impersonation,
+		 * Session attack
+		 */
+	Social Attacks,
+	Timing attacks,
+	Application attack, 
+		/* The subcategories below are mentioned as examples only
+		 * Eavesdropping,
+		 * Bogus information
+		 */
+	Network attack 
+		/* The subcategories below are mentioned as examples only 
+		 * DOS attack,
+		 * Sybil attack
+		 */
+},
+
+Attackers {
+	Membership {
+		Internal attackers,
+		External attackers
+	},
+	Activity {
+		Passive attackers,
+		Active attackers
+	},
+	Intention {
+		Rational attackers,
+		Malicious attackers
+	}
+},
+
+Mitigations {
+	/* 16 different approaches discussed in the running text */
+}

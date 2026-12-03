@@ -1,0 +1,31 @@
+/* BibTeX key: Adele2024
+ * ID:         S291
+ * Authors:    Gideon Adele, Abinash Borah, Anirudh Paranjothi, Mohammad S. Khan
+ * Title:      A Survey and Comparative Analysis of Methods for Countering Sybil Attacks in VANETs
+ * URL:        https://doi.org/10.1109/CCWC60891.2024.10427979
+ */
+Protection Goals {
+	/* No protection goals were classified */
+},
+
+Attacks {
+	VANET {
+		Sybil attack
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	VANET {
+		Sybil attack {
+			Trust-Based Approaches,
+			Machine Learning-Based Approaches,
+			Blockchain Technology-Based Approaches,
+			Cryptography-Based Approaches,
+			Routing Protocol-Based Approaches	
+		}		
+	}
+}

@@ -1,0 +1,196 @@
+/* BibTeX key: Malhi2020
+ * ID:         S171
+ * Authors:    Avleen Kaur Malhi, Shalini Batra, Husanbir Singh Pannu
+ * Title:      Security of vehicular ad-hoc networks: A comprehensive survey
+ * URL:        https://doi.org/10.1016/j.cose.2019.101664
+ */
+   
+Protection Goals {
+	/* Security Requirements per Fig 9 are different to security requirements in 3.3*/
+	Authentication,
+	Integrity,
+	Entity Authentication,
+	Confidentiality,
+	Privacy,
+	Availability,
+	Access Control,
+	Auditability,
+	Physical Security
+},
+
+Attacks {
+	/* There is also Fig 7 which shows the evolution of security attacks */
+	/* Fig 8 major attacks possible in VANETs */
+	Prankster based attacks {
+		Industrial insiders,
+		Illusion attacks,
+		Greedy drivers,
+		position attacks
+	},
+	Message Alteration attacks {
+		Message falsification,
+		Message delay,
+		Forgery
+	},
+	Misleading attacks {
+		Availability hindering attacks {
+			Sybil attacks,
+			DDoS,
+			DoS
+		},
+		Impersonation attacks,
+		Time and location based attacks {
+			Blackhole attack,
+			Wormhole attack,
+			Grayhole attack,
+			Sinkhole attack
+		}
+	},
+	
+	/* Fig 10 and Table 2 (differs from Fig 7) */
+	
+	/* Mapped to Violated Security Requirement */	
+	Confidentiality {
+		Wormhole attack,
+		Impersonation attack,
+		Sinkhole attack,
+		In-transit tampering
+	},
+	Data Integrity {
+		Message falsification,
+		Message delay attack,
+		Illusion attack,
+		Message alteration attack,
+		Greedy drivers,
+		Grayhole attack,
+		Industrial insider attack,
+		Forgery,
+		In-transit tampering
+	},
+	Authentication {
+		Sybil attack,
+		Tunnelling,
+		GPS spoofing,
+		Impersonation,
+		Message replay attack,
+		Illusion attack
+	},
+	Non-Repudiation {
+		Repudiation Attack
+	},
+	Availability {
+		Blackhole attack,
+		Grayhole attack,
+		Denial of service attack,
+		Distributed DoS
+	},
+	
+	/* Mapped to Adversary */
+	Insider {
+		Message Falsification Attack,
+		Greedy Drivers,
+		Message Delay Attack,
+		Illusion Attack,
+		Wormhole Attack,
+		Sinkhole Attack,
+		Message Alteration Attack,
+		Sybil Attack,
+		Distributed Denial of Service Attack,
+		Forgery,
+		In-Transit Traffic Tampering
+	},
+	Outsider {
+		Impersonation Attack,
+		Industrial Insider Attack,
+		Denial of Service Attack,
+		Position Attacks
+	},
+	Rational {
+		Message Falsification Attack,
+		Greedy Drivers,
+		Message Delay Attack
+	},
+	Malicious{
+		Impersonation Attack,
+		Illusion Attack,
+		Grayhole Attack,
+		Message Alteration Attack,
+		Industrial Insider Attack
+	},
+	Active {
+		Message Falsification Attack,
+		Greedy Drivers,
+		Sybil Attack,
+		Denial of Service Attack,
+		Distributed Denial of Service Attack,
+		In-Transit Traffic Tampering
+	},
+	Passive{
+		Impersonation Attack,
+		Wormhole Attack,
+		Blackhole Attack,
+		Grayhole Attack
+	},
+	Local {
+		Sinkhole Attack,
+		Sybil Attack,
+		Denial of Service Attack
+	},
+	Extended {
+		Wormhole Attack,
+		Forgery
+	},
+	Independent {
+		Sinkhole,
+		Denial of Service Attack,
+		Forgery
+	},
+	Colluding {
+		Wormhole Attack,
+		Distributed Denial of Service Attack
+	}
+},
+
+Attackers {
+	/* Classes of adversaries */
+	Attack Surface { /* review: intermediate node introduced to separate leaf classes*/
+		Insider,
+		Outsider	
+	},
+	Intention { /* review: intermediate node introduced to separate leaf classes*/
+	  Malicious,
+	  Rational	
+	},
+	Capability { /* review: intermediate node introduced to separate leaf classes*/
+		Active,
+		Passive	
+	},
+	Scope { /* review: intermediate node introduced to separate leaf classes*/
+		Local,
+		Extended
+	},
+	Collusion { /* review: intermediate node introduced to separate leaf classes*/
+	  Independent,
+	  Colluding	
+	}
+},
+
+Mitigations {
+	/* Security Mechanisms */
+	Cryptography Mechanisms {
+		Symmetric key cryptography,
+		Public Key Infrastructure {
+			Public key cryptography {
+				Certificate Revocation
+			},
+			Identity based cryptography,
+			Certificateless Cryptography
+		}
+	},
+	Intrusion Detection systems,
+	Trust based models {
+		Entity based trust model,
+		Data based trust model,
+		Hybrid trust model
+	}
+}

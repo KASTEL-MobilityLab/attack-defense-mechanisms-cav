@@ -1,0 +1,30 @@
+/* BibTeX key: Saglam2019
+ * ID:         S68
+ * Authors:    Ezgi Tetik Saglam, Serif Bahtiyar
+ * Title:      A Survey: Security and Privacy in 5G Vehicular Networks
+ * URL:        https://doi.org/10.1109/UBMK.2019.8907026
+ */
+   
+Protection Goals { /* used to distinguish mitigations in Section III */
+	Authentication,
+	Confidentiality,
+	Availability,
+	Integrity
+},
+
+Attacks { /* Section II */
+	Eavesdropping,
+	Jamming,
+	DoS and DDoS,
+	Sybil Attack /* sic! */
+},
+
+Attackers {
+	/* no classification of attackers */
+},
+
+Mitigations {
+	/* discussed as 'security services' in Section III (per protection goal),
+	 * but no explicit classification
+	 */
+}

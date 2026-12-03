@@ -1,0 +1,49 @@
+/* BibTeX key: Ilavendhan2018
+ * ID:         S276
+ * Authors:    A. Ilavendhan, K. Saruladha
+ * Title:      Comparative study of game theoretic approaches to mitigate network layer attacks in VANETs
+ * URL:        https://doi.org/10.1016/j.icte.2017.12.002
+ */
+Protection Goals {
+	Data authentication,
+	Data integrity,
+	Data confidentiality,
+	Data non-repudiation,
+	Vehicle privacy,
+	Availability of service
+},
+
+Attacks {
+	Network layer attacks {
+		Denial of Service attack,
+		Blackhole attack,
+		Wormhole attack,
+		Sinkhole attack,
+		Sybil attack
+	}	
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* Fig. 1 */
+	Game Theoretic Techniques {
+		Non-Cooperative Games {
+			Zero sum,
+			Non zero sum,
+			Stackelberg,
+			Jamming,
+			Stochastic,
+			Bayesian,
+			Evolutionary
+
+		},
+		Cooperative Games {
+			Bargaining,
+			Repeated,
+			Coalition
+		}
+	}
+}

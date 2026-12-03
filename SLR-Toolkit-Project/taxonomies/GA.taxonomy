@@ -1,0 +1,35 @@
+/* BibTeX key: Gandhi2015
+ * ID:         S300
+ * Authors:    Jeet Gandhi, Mr Jay Amin
+ * Title:      A Survey on Security Enhancement in Vehicular Ad-Hoc Network
+ * URL:        https://www.ijrdt.org/upload/59669A
+ */
+Protection Goals {
+	Authentication,
+	Availability,
+	Non-repudiation,
+	Privacy,
+	Real-time constraints,
+	Integrity,
+	Confidentiality,
+	Security Enhancement
+},
+
+Attacks {
+	VANET {
+		Denial of Service attack,
+		Fabrication Attack,
+		Alteration Attack,
+		Replay Attack,
+		Sybil Attack,
+		Routing attack	
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	/* No mitigations were classified */
+}

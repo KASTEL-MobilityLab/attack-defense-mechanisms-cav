@@ -1,0 +1,182 @@
+/* BibTeX key: Mansour2018
+ * ID:         S32
+ * Authors:    Marvy B. Mansour, Cherif Salama, Hoda K. Mohamed, Sherif A. Hammad
+ * Title:      VANET Security and Privacy - An Overview
+ * URL:        https://doi.org/10.5121/ijnsa.2018.10202
+ */
+   
+Protection Goals {
+	Security Requirements {
+		Authentication,
+		Integrity,
+		Accountability,
+		Non-repudiation,
+		Restricted Credential Usage,
+		Credential Revocation,
+		Data Consistency
+	},
+	Privacy Requirements {
+		Anonymity,
+		Conditional Privacy,
+		Confidentiality, /* Not included above as security requirement */
+		Unlinkability,
+		Minimum Disclosure,
+		Distributed Resolution,
+		Perfect Forward Secrecy
+	},
+	Other System Requirements { /* Included here because they are mapped to attacks in Table 2 of the paper */
+		Scalability,
+		Storage Requirements,
+		Availability, /* Not included above as security requirement */
+		Real-time Requirements,
+		Robustness
+	}
+},
+
+Attacks { /* Mapped to protection goals in Table 2 of the paper */
+	Application and Transport Layers {
+		Movement Tracking,
+		Impersonation Attack,
+		Sybil Attack,
+		Information Block,
+		Malicious Vehicle
+	},
+	Network Layer {
+		Location Disclosure,
+		Trajectory Disclosure,
+		Packet Dropping,
+		Bogus Information or Forgery or Fabrication Attack,
+		Jungle Communication,
+		Tunnel Attack,
+		Wormhole Attack
+	},
+	Physical Layer {
+		Eavesdropping,
+		On-board and Vehicle Information Tampering or Illusion Attack,
+		In-transit Traffic Tampering Attack {
+			Message Replay,
+			Message Modification or Alteration
+		},
+		Jamming Attack,
+		Denial-of-Service,
+		RSU Relocation
+	},
+	Group-related {
+		Disclosure of group secrets,
+		Tracing based on group secrets,
+		Collusion between new Group Leader and old GL
+		
+	}
+
+},
+
+Attackers { 
+/* Difference between "Adversaries" and "Attackers" not entirely clear,
+ * possibly attackers are concrete combinations of the individual adversary characteristics
+ */
+	Adversaries {
+		Side {
+			External,
+			Internal
+		},
+		Activity {
+			Passive,
+			Active
+		},
+		Scope {
+			Local, 
+			Extended,
+			Global
+		},
+		Dependence {
+			Independent,
+			Colluding
+		},
+		
+		Mixture of the above types {
+			Global Passive,
+			Local Passive,
+			Local Active
+		}
+	},
+	
+	Attackers {
+		Malicious,
+		Selfish or Greedy,
+		Snooper or Eavesdropper,
+		Prankster,
+		Industrial
+	}
+},
+
+Mitigations { /* Distinction between methods and approaches unclear */
+	Authentication and Privacy {
+		Methods {
+			Credential Usage,
+			Digital Signature,
+			Encryption,
+			Anonymizer Proxy
+		},
+		Approaches {
+			Group Signature Approaches,
+			Pseudonymous Authentication Approaches
+		}
+	},
+	Authentication and Data Integrity {
+		Methods {
+			Credential Usage,
+			Digital Signature,
+			Encryption,
+			Message Authentication Code
+		},
+		Approaches {
+			Multiple Approaches,
+			Identity-based Approaches
+		}
+	},
+	Anonymity and Unlinkability {
+		Methods {
+			Pseudonym Usage,
+			Silent Period,
+			Mix-zone
+		},
+		Approaches {
+			Pseudonym Approaches,
+			Mix-zone Approaches,
+			Other Approaches
+		}
+	},
+	Traceability and Accountability {
+		Methods {
+			Credential Usage,
+			Digital Signature,
+			Traceability
+		},
+		Approaches {
+			Traceability
+		}
+	},
+	Non-Repudiation {
+		Methods {
+			Misbehaviour Authority,
+			Event Data Recorder			
+		},
+		Approaches {
+			Accountability and Non-Repudiation
+		}
+	},
+	Misbehaviour Detection and Revocation {
+		Methods {
+			Intrusion Detection System,
+			Certificate Revocation List,
+			Reputation-based Methods
+		},
+		Approaches {
+			Revocation Approaches { /* further classified in the running text (Section 3.5) as listed below */
+				Local Revocation,
+				Global Revocation
+			},
+			Misbehaviour Detection Approaches
+		}
+	}
+}

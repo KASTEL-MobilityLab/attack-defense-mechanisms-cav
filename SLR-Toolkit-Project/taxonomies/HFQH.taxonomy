@@ -1,0 +1,59 @@
+/* BibTeX key: Huang2020
+ * ID:         S184
+ * Authors:    Jiaqi Huang, Dongfeng Fang, Yi Qian, Rose Qingyang Hu
+ * Title:      Recent advances and challenges in security and privacy for V2X communications
+ * URL:        https://doi.org/10.1109/OJVT.2020.2999885
+ */
+   
+Protection Goals {
+	/* Security Services */
+	Authentication,
+	Integrity,
+	Non-repudiation,
+	Availability,
+	Anonymity,
+	Unlinkability,
+	Conditional Traceability,
+	Efficient Revocation,
+	Location Privacy Preservation
+},
+
+Attacks {
+	/* Listed and explained attacks */
+	Bogus messages,
+	Message modification,
+	Sybil attack,
+	DoS,
+	Eavesdropping,
+	Impersonate attack,
+	Replay attack,
+	Black hole attack,
+	Grey hole attack,
+	Location tracking
+},
+
+Attackers {
+	/* No architectures are specified */
+},
+
+Mitigations {
+	Security solutions {
+		Cryptography based schemes {
+			Non-batch verification schemes{
+				/* Taken from the different sections */
+				Group signature based schemes,
+				Identity based schemes,
+				Hybrid schemes
+			},
+			Batch verification schemes
+		},
+		Trust based schemes
+	},
+	Privacy solutions {
+		Identity privacy,
+		Location privacy {
+			Pseudonym changing strategies,
+			Solutions for LBS
+		}
+	}
+}

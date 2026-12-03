@@ -1,0 +1,155 @@
+/* BibTeX key: Martinez-Cruz2021
+ * ID:         S119
+ * Authors:    Alfonso Martínez-Cruz, Kelsey A. Ramírez-Gutiérrez, Claudia Feregrino-Uribe, Alicia Morales-Reyes
+ * Title:      Security on in-vehicle communication protocols: Issues, challenges, and future research directions
+ * URL:        https://doi.org/10.1016/j.comcom.2021.08.027
+ */
+   
+Protection Goals {
+	/* Focus on security services for CAN (Section 4.6) */
+	Data integrity,
+	Authentication,
+	Confidentiality,
+	Non-Repudiation,
+	Availability
+},
+
+Attacks {
+	/* Focus on in-vehicle networks (Table 2) */
+	Attacks on OBD-II {
+		Injection attack, 
+		DoS, 
+		Spoofing messages,
+		Man in the middle attack, 
+		Fuzzy Attack,
+		Replay attack, 
+		Masquerade attack
+	},
+	Attacks on Bluetooth {
+		Surveillance, 
+		Fuzzing, 
+		Denial of Service - DoS, 
+		Malware, 
+		Man in the middle,
+		Eavesdropping, 
+		Sniffing, 
+		Brute force, 
+		Buffer overflow, 
+		Backdoor Attack
+	},
+	Attacks on Wi-fi {
+		Shell injection, 
+		Malicious smartphone app, 
+		DoS attacks, 
+		Spoofing attacks
+	},
+	Attacks on LiDAR {
+		Tampering attacks, 
+		Noise-addition attacks, 
+		Sensor saturation, 
+		Spoofing attacks, 
+		Interference
+	},
+	Attacks on CD {
+		Malicious code, 
+		Firmware update
+	},
+	Attacks on radar {
+		Spoofing attacks, 
+		DoS attacks, 
+		injection attacks, 
+		Jamming attacks
+	},
+	Attacks on Keyless Entry Systems {
+		Relay attacks, 
+		Jamming, 
+		Replay attacks,
+		Scan attacks, 
+		Playback attacks, 
+		Forward prediction, 
+		Dictionary attack, 
+		Two-thief attack, 
+		Interferences
+	}
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* There are two taxonomies */
+	Taxonomy of countermeasures by the attack surface { /* Table 2 */
+		Countermeasures against attacks on OBD-II {
+			Message authentication between devices,
+			Key management, 
+			Embed the malware, 
+			Establishing session keys, 
+			Encrypt messages, 
+			Cryptographic algorithms,
+			PUFs
+		},
+		Countermeasures against attacks on Bluetooth {
+			Cryptographic algorithms, 
+			Ensure device mutual authentication, 
+			Configure encryption key sizes to the maximum allowable
+		},
+		Countermeasures against attacks on Wi-fi {
+			Security protocols, 
+			Encryption and hash algorithms, 
+			Filter incoming packets, blocking the download and installation of malicious APK files
+		},
+		Countermeasures against attacks on LiDAR {
+			Data integrity verification, 
+			Tamper detection techniques, 
+			Correlation-based detection, 
+			Pulse detection, 
+			Beat frequency detection, 
+			Redundancy
+		},
+		Countermeasures against attacks on CD {
+			Malicious software detection
+		},
+		Countermeasures against attacks on radar {
+			Sensor fusion with LiDAR or camera, 
+			Phase randomization, 
+			Frequency randomization
+		},
+		Countermeasures against attacks on Keyless Entry Systems {
+			Shielding the key, 
+			Removing the battery from the key, 
+			Hardware modification,
+			Security protocols, 
+			Increase the number of challenge bits, 
+			Changes of transmitted code, 
+			Cryptographic algorithms
+		}
+	},
+	Taxonomy of security architectures { /* Figure 7 */
+		Centralized {
+			IDS {
+				Machine learning,
+				Neural networks,
+				Other techniques
+			},
+			Prevention {
+				Cryptographic techniques
+			}
+		},
+		Semi-distributed {
+			IDS {
+				Other techniques
+			}
+		},
+		Distributed {
+			IDS {
+				Other techniques
+			},
+			Prevention {
+				Cryptographic techniques,
+				Other techniques
+			}
+		}
+	}
+	
+}

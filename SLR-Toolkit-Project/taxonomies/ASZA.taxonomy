@@ -1,0 +1,83 @@
+/* BibTeX key: Abdelgader2017
+ * ID:         S259
+ * Authors:    Abdeldime M.S. Abdelgader, Feng Shu, Wei Zhu, Khalid Ayoub
+ * Title:      Security challenges and trends in vehicular communications
+ * URL:        https://doi.org/10.1109/SPC.2017.8313030
+ */
+   
+Protection Goals {
+	privacy, 
+	integrity,
+	authentication, 
+	availability
+},
+
+Attacks {
+	Attacks against privacy {
+		Timing Attack,
+		Home Attack,
+		Man in-the-middle Attack,
+		Traffic Analysis,
+		Brute Force,
+		ID Disclosure,
+		Bogus Information /*integrity? */
+	},
+	
+	Authentication and Integrity Attack {
+		Impersonation attack,
+		Sybil Attack,
+		Message suppression,
+		Alteration {
+			/* the following are extracted from the running text without representing actual classes:
+			 * 
+			 * replaying previous transmitted messages,
+			 * deliberate delaying of the message transmission,
+			 * altering a particular part of the message
+			 */
+		},
+		Replay,
+		GPS Spoofing,
+		Tunneling
+	},
+	
+	Availability Attacks {
+		Denial of Service {
+			/* the following are extracted from the running text without representing actual classes:
+			 * 
+			 * resource consumption,
+			 * communication jamming,
+			 * interruption and dropping of messages
+			 */
+		},
+		Distributed DOS {
+			/* the following are extracted from the running text without representing actual classes:
+			 * 
+			 * Vehicle to infrastructure _RSU_ attack,
+			 * Vehicle to vehicle attack,
+			 * DDOS attack during multi-hop operation
+			 */
+		},
+		Attacks on Information in transit,
+		Black Hole,
+		Wormhole Attack,
+		Hello Flood Attack,
+		Spamming,
+		Malware
+	}
+},
+
+Attackers { /* the classification was included in the description of different attacks, accordingly we do not consider it as classification */
+	/* Side { /* the feature was not explicitly mentioned in the paper
+	 *	insider,
+	 *	outsider
+	 * },
+	 * Authorization { /*the feature was not explicitly mentioned in the paper
+	 *	malicious,
+	 *	authorized
+	 * }
+	 */
+},
+
+Mitigations {
+	/* no mitigation classification */
+}

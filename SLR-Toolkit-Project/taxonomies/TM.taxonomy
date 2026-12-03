@@ -1,0 +1,45 @@
+/* BibTeX key: Tangade2013
+ * ID:         S137
+ * Authors:    Shrikant S. Tangade, Sunilkumar S. Manvi
+ * Title:      A survey on attacks, security and trust management solutions in VANETs
+ * URL:        https://doi.org/10.1109/ICCCNT.2013.6726668
+ */
+
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Integrity,
+	Authenticity,
+	Non-Repudiation
+},
+
+Attacks {
+	Bogus Information,
+	Alteration Attack,
+	Sybil Attack,
+	Denial of Service - DOS,
+	Identity Revealing,
+	Black Hole,
+	Message suppression,
+	Timing Attack,
+	Tunneling,
+	Social attack
+
+},
+
+Attackers {
+	Passive Attackers,
+	Active Attackers,
+	Insider Attackers,
+	Outsider Attackers,
+	Malicious Attackers,
+	Rational attacker,
+	Local attacker
+},
+
+Mitigations {
+	Entity-oriented Trust Model,
+	Data-oriented Trust Model,
+	Combined Trust Model
+}

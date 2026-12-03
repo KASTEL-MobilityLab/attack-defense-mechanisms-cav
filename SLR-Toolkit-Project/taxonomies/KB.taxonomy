@@ -1,0 +1,54 @@
+/* BibTeX key: Khanpara2022
+ * ID:         S261
+ * Authors:    Pimal Khanpara, Stuti Bhojak
+ * Title:      Routing Protocols and Security Issues in Vehicular Ad hoc Networks: A Review
+ * URL:        https://doi.org/10.1088/1742-6596/2325/1/012042
+ */
+   
+Protection Goals {
+	/* Security requirements from chapter 3.2, only some of them are real protection goals */
+	Authentication,
+	Accessibility,
+	Message Integrity,
+	Privacy,
+	Event information recording,
+	Non-Repudiation,
+	Tamper evidence hardware,
+	Tamper Detection,
+	Electronic license plates,
+	Information Correlation,
+	Reliability,
+	Scalability
+},
+
+Attacks {
+	Network Attacks {
+		Denial of service attack,
+		Distributed denial of service attack,
+		Sybil attack,
+		Node impersonation attack
+	},
+	Application Attacks,
+	Timing Attacks,
+	Social Attacks,
+	Monitoring Attacks
+},
+
+Attackers {
+	/* Figure 3 */
+	Insider attackers,
+	Outsider attackers,
+	Local attackers,
+	Extended attackers,
+	Rational attackers,
+	Malicious attackers,
+	Passive attackers,
+	Active attackers
+},
+
+Mitigations {
+	/* Section 6, Security Mechanisms for Vehicular Ad hoc Networks */
+	Public-Key Infrastructure,
+	Identity-based Cryptography,
+	Situation-based Modeling
+}

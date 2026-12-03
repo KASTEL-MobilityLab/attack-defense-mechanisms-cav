@@ -1,0 +1,98 @@
+/* BibTeX key: Azees2016
+ * ID:         S147
+ * Authors:    Maria Azees, Pandi Vijayakumar, Lazarus Jegatha Deborah
+ * Title:      Comprehensive survey on security services in vehicular ad-hoc networks
+ * URL:        https://doi.org/10.1049/iet-its.2015.0072
+ */
+   
+Protection Goals {
+	Availability,
+	Confidentiality,
+	Data integrity,
+	Authentication,
+	Non-repudiation
+},
+
+Attacks {
+	Attacks on Availability {
+		Denial of service - DOS attacks,
+		Jamming attack,
+		Malware attack,
+		Broadcast tampering attack,
+		Blackhole attack,
+		Greedy behaviour attack,
+		Spamming attack
+	},
+	Attacks on confidentiality {
+		Eavesdropping attack,
+		Traffic analysis attack,
+		Man in the middle attack,
+		Social attack		
+	},
+	Attacks on Authentication {
+		Sybil attack,
+		Tunnelling attack,
+		GPS spoofing,
+		Impersonation attack,
+		Replay attack,
+		Free-riding attack or active free-riding attack,
+		Masquerading,
+		Key or certificate replication,
+		Message tampering
+	},
+	Attacks on data integrity {
+		Masquerading attack,
+		Replay attack,
+		Message modification attack,
+		Illusion attack
+	},
+	Attacks on non-repudiation {
+		Repudiation attack
+	}
+	
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	use pre-authentication scheme, 
+	use an attacked packet detection algorithm, 
+	use threshold-based jamming countermeasure technique, 
+	frequency hopping technique, 
+	installing anti-malware applications, 
+	installing basic internet security applications, 
+	use digital signatures, 
+	embedded anti-malware frameworks, 
+	use watchdogs, 
+	use intrusion detection systems, 
+	use detection prevention and reactive AODV protocol, 
+	use BAMBi technique, 
+	use encryption techniques, 
+	use encryption techniques, 
+	use VIPER technique for V2I communications, 
+	use strong authentication methods, 
+	use Hash functions, 
+	use digital signatures, 
+	use a timestamp series approach, 
+	use a distributed and robust approach, 
+	do not save passwords on computers, 
+	change passwords on a regular basis, 
+	use long and hard to guess passwords, 
+	use a globally synchronised time for all nodes, 
+	use time stamps or nonce, 
+	use secure and privacy enhancing communications schemes, 
+	use digital certificates, 
+	analyse of signal strength distribution between transmitted and received signals, 
+	use hashing techniques,
+	use digital signatures, 
+	use strong authorisation, 
+	use strong authentication, 
+	avoid sharing of keys, 
+	use strong authentication,
+	use digital signatures,
+	use trusted hardware, 
+	use digital signatures, 
+	use PKC-based pseudo-IDs
+}

@@ -1,0 +1,62 @@
+/* BibTeX key: Jolfaei2023
+ * ID:         S126
+ * Authors:    Amirhossein Adavoudi Jolfaei, Abdelwahab Boualouache, Andy Rupp, Stefan Schiffner, Thomas Engel
+ * Title:      A Survey on Privacy-Preserving Electronic Toll Collection Schemes for Intelligent Transportation Systems
+ * URL:        https://doi.org/10.1109/TITS.2023.3266828
+ */
+   
+Protection Goals {
+	Security Properties {
+		Confidentiality,
+		Integrity,
+		Availability,
+		Authentication,
+		Non-repudiation,
+		Access control,
+		Physical security,
+		Enforcement or Auditing,
+		Accountability,
+		Blacklisting and Revocation
+	},
+	Privacy Properties {
+		Anonymity,
+		Pseudonymity,
+		Unlinkability,
+		Unobserveability
+	}
+},
+
+Attacks {
+	/* Focus on Electronic Toll Collection Schemes, that attacks are too specific */
+	Attacks by Malicious Drivers {
+		Collusion among dishonest drivers,
+		Physical attacks,
+		Message modification,
+		Double spending,
+		Masquerade as another car
+	},
+	Attacks by Malicious Servers {
+		Tracking attack,
+		Identification attack,
+		Function modification
+	},
+	Attacks by Intermediate Routers
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Methods { /* ... to design privacy-preserving electronic toll collection systems */
+		Cryptographic primitive-based method,
+		Secure multiparty computation-based method,
+		Blockchain-based methods
+	},
+
+	Schemes { /* Privacy-preserving electronic toll collection schemes */
+		GNSS-Based Schemes,
+		DSRC-Based Schemes
+	}
+
+}

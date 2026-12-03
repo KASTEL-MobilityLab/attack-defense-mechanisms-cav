@@ -1,0 +1,83 @@
+/* BibTeX key: Kumar2017
+ * ID:         S90
+ * Authors:    Sushil Kumar, Kulwinder Singh Mann
+ * Title:      Comprehensive Survey of Denial of Service Attacks in VANETs
+ * URL:        https://doi.org/10.26483/ijarcs.v8i9.5069
+ */
+   
+Protection Goals { /* Section 2 */
+	Data Authentication and Integrity,
+	Data Confidentiality,
+	Vehicle Privacy and Anonymity,
+	Access Control,
+	Data Non-Repudiation,
+	Vehicle ID Traceability,
+	Scalability,
+	Forgery,
+	Availability,
+	Anti-Jamming
+},
+
+Attacks { /* classes and specific VANET attacks treated separately */
+	Classes { /* Section 3.B */
+		Network Class Attacks, /* Dos, DDos, Sybil, and Node Impersonation given as exmples */
+		Application Class Attacks, /* Bogus Information Attack given as example */
+		Timing class attacks,
+		Social class attacks,
+		Monitoring class attacks
+	},
+	
+	VANET { /* Section 3.C */
+		Sybil Attack,
+		Node Impersonation,
+		Sending False Information,
+		ID Disclosure,
+		Black Hole Attack,
+		DoS and DDoS Attack { /* distinguished further in Section 4 */
+			Impersonation,
+			Jamming,
+			Overwhelming of Node Resources,
+			Distributed Denial of Service Attack
+		},
+		Gray Hole Attack
+	}
+},
+
+Attackers { /* Section 3.A */
+	Side {
+		Insider, Outsider
+	},
+	Intent {
+		Malicious, Rational
+	},
+	Activity {
+		Active, Passive
+	},
+	Scope {
+		Local, Extended
+	}
+	
+},
+
+Mitigations { /* Section 4.D (whereas there are no sections 4.A-C) */
+	DoS {
+		Using On Board Units in Vehicles,
+		Unique IP address given to each mobile node in the network, /* no specific name given */
+		Rate decreasing algorithm,
+		State Transition,
+		Packet Detection Algorithm,
+			/* concrete examples given below:
+			 * Attacked Packet Detection Algorithm,
+			 * Request and Response Detection Algorithm,
+			 * Enhanced Packet Detection Algorithm,
+			 * Malicious and Irrelevant Packet Detection Algorithm
+			 */
+		Cryptographic Solutions
+			/* concrete examples given below:
+			 * ECDSA (Elliptic Curve Digital Signature Algorithm),
+			 * TESLA (Timed Efficient Stream Loss-Tolerant Authentication) and TESLA++,
+			 * VAST (VANET Authentication using Signature and TESLA++),
+			 * FastAuth and SelAuth
+			 */
+	}
+}

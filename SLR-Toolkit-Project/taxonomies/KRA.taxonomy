@@ -1,0 +1,62 @@
+/* BibTeX key: Kaur2015
+ * ID:         S217
+ * Authors:    Gurleen Kaur, Sudesh Rani, Tirlok C. Aseri
+ * Title:      An Analytical Study towards mitigation of Grayhole Attack in VANET
+ * URL:        https://www.researchgate.net/profile/Sudesh-Rani-3/publication/352552804_An_Analytical_Study_towards_mitigation_of_Grayhole_Attack_in_VANET/links/60cf4042458515dc1795c94b/An-Analytical-Study-towards-mitigation-of-Grayhole-Attack-in-VANET.pdf
+ */
+
+
+
+/* Analytical Study of Grayhole attack */   
+
+Protection Goals {
+	/* No specific protection goals are described */
+},
+
+Attacks {
+	
+	/* From Table 1, one attack overlaps with the routing attacks*/
+	Active Attacks {
+		Snooping,
+		Eavesdropping,
+		Traffic analysis,
+		Monitoring
+	},
+		
+	Passive Attacks {
+		Grayhole,
+		Information disclosure,
+		Black hole,
+		Resource consumption
+	},
+	
+	
+	/* Routing attacks listed by the paper */
+	Routing Attacks {
+		Denial of Service,
+		Wormhole Attack,
+		Black hole Attack,
+		Byzantine Attack,
+		Replay Attack,
+		Jamming,
+		Man-in-the-middle Attack,
+		Gray-hole attack
+	}
+},
+
+Attackers {
+	/* Table 1 */
+
+	Active attacks, Passive attacks
+},
+
+Mitigations {
+	Gray-hole attack{
+		Flow Conservation,
+		End-to-end Checking,
+		Prelude and Postlude messaging,
+		Channel-aware Detection Algorithm,
+		Anti-Blackhole-Mechanism ABM,
+		Non-Cryptographic technique
+	}
+}

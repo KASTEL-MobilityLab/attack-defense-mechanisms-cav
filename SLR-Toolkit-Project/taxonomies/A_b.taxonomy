@@ -1,0 +1,40 @@
+/* BibTeX key: Ahmed2018
+ * ID:         S248
+ * Authors:    Irshad Ahmed Irshad Ahmed
+ * Title:      Security in Vehicular Ad hoc Network (VANET) using Trusted Platform Module (TPM): A Survey
+ * URL:        https://doi.org/10.54692/ijeci.2018.020319
+ */
+   
+Protection Goals {
+	Authenticity,
+	Confidentiality,
+	Availability,
+	Integrity,
+	Non-Repudiation
+},
+
+Attacks {
+	Application Attack,
+	Network Attack {
+		Sybil Attack,
+		Denial of Service Attack
+	},
+	Social Attack,
+	Timing Attack,
+	Monitoring Attack 
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+	Trusted Platform Module-based mechanisms {
+		trusted user,
+		trusted vehicle,
+		trusted applications,
+		trusted routing,
+		trusted medium,
+		trusted infrastructure
+	}
+}

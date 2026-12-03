@@ -1,0 +1,41 @@
+/* BibTeX key: Kourav2018
+ * ID:         S33
+ * Authors:    Pooja Kourav, Sumit Sharma
+ * Title:      A Survey on Attacks and Preservation Analysis of IDS in Vanet
+ * URL:        https://www.iiste.org/Journals/index.php/CEIS/article/view/40574
+ */
+
+Protection Goals {
+	Authentication,
+	Verification of Data Consistency,
+	Message Integrity,
+	Availability,
+	Non-repudiation,
+	Secrecy,
+	Traceability and Revocation,
+	Real-Time Constraints
+},
+
+Attacks {
+	/* Focus on VANET */
+	Bogus Information,
+	Fake Position Information,
+	ID Exposure,
+	Denial of Service,
+	Impersonation,
+	Forgery,
+	In-transit Traffic Tampering,
+	Vehicle Information Tampering,
+	Information Block,
+	Tunnel,
+	Wormhole,
+	Jungle Communication
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	/* No taxonomy */
+}

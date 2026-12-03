@@ -1,0 +1,110 @@
+/* BibTeX key: Lamssaggad2021
+ * ID:         S281
+ * Authors:    Ayyoub Lamssaggad, Nabil Benamar, Abdelhakim Senhaji Hafid, Mounira Msahli
+ * Title:      A Survey on the Current Security Landscape of Intelligent Transportation Systems
+ * URL:        https://doi.org/10.1109/ACCESS.2021.3050038
+ */
+Protection Goals {
+	Availability,
+	Authentication,
+	Integrity,
+	Confidentiality
+},
+
+/*
+ * This list is the union of attack classes presented in Section 3D, Table 3 (named Attack methodologies) and Table 4
+ */
+Attacks {
+	/* Table 3 */
+	Spoofing attacks,
+	bus-off attacks against an ECU,
+	Reverse engineering,
+	Malicious frames injection,
+	Internet attacks,
+	unauthorized attack,
+	Malicious Wi-Fi hotspot,
+	code signing bypass,
+	local privilege escalation,
+	Malicious CAN bus message injection,
+	CAN buses vulnerabilities,
+	Malicious mobile applications,
+	Cross-site scripting,
+	buffer overflow,
+	Vulnerability exploits,
+	
+	/* Table 4 */
+	Availability {
+		D-Dos attacks,
+		Black hole attacks,
+		Malware attacks,
+		Sybil attacks,
+		Wormhole attacks,
+		Bush Telegraph attacks,
+		Timing attacks
+	},
+	Integrity {
+		Black hole attacks,
+		Replay attack,
+		Bush Telegraph attacks,
+		Timing attacks
+	},
+	Confidentiality {
+		Malware attacks,
+		Wormhole attacks,
+		Passive attacks,
+		Replay attack
+	},
+	Authentication {
+		Sybil attacks,
+		Replay attack	
+	},
+	
+	/* Section 3D */
+	Attacks on Availability {
+		Denial of Service attacks,
+		Black hole attacks,
+		Malware attack		
+	},
+	Attacks on Authenticity {
+		Sybil attack,
+		Wormhole attacks		
+	},
+	Attacks on Confidentiality,
+	Attacks on Integrity {
+		Replay attacks,
+		Timing attacks,
+		Bush Telegraph Attacks		
+	}
+},
+
+Attackers {
+	Method {
+		Active,
+		Passive
+	},
+	Identity {	
+		External,
+		Internal		
+	},
+	Range {
+		Local,
+		Extended
+	},
+	Intention {
+		Malicious,
+		Rational
+	}
+},
+
+Mitigations {
+	Authentication based {
+		Public Key-based Authentication schemes,
+		Identity-based Authentication schemes,
+		Group Signature based Authentication schemes,
+		Symmetric key based Authentication schemes
+	},
+	Machine learning based {
+		Supervised learning defenses,
+		Unsupervised and Reinforcement learning defenses
+	}
+}

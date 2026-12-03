@@ -1,0 +1,50 @@
+/* BibTeX key: Talat2019
+ * ID:         S46
+ * Authors:    Hassan Talat, Tuaha Nomani, Mujahid Mohsin, Saira Sattar
+ * Title:      A Survey on Location Privacy Techniques Deployed in Vehicular Networks
+ * URL:        https://doi.org/10.1109/IBCAST.2019.8667248
+ */
+   
+Protection Goals {
+	/* No protection goals given */
+},
+
+Attacks {
+	Denial of Information or Services {
+		Denial of Service Attack,
+		Jamming Attack,
+		Broadcast Tampering Attack and Malware,
+		Black Hole or Gray Hole Attacks,
+		Spamming Attack
+	},
+	Breach of Information Privacy {
+		Traffic Analysis,
+		Eavesdropping Attack
+	},
+	Masquerading {
+		Sybil Attack,
+		Tunneling Attack,
+		GPS Spoofing
+	},
+	Data Modification {
+		Data Fabrication or Alteration,
+		Replay Attack
+	}
+},
+
+Attackers {
+	/* No attacker distinction given */
+},
+
+Mitigations {
+	/* In the paper each leaf lists the specific solutions */
+	Location Privacy Protection Schemes {
+		ID Perturbation Anonymization {
+			Group Based Authentication,
+			Mix-Group Authentication
+		},
+		Location Perturbation {
+			Obfuscation Based Techniques
+		}
+	}
+}

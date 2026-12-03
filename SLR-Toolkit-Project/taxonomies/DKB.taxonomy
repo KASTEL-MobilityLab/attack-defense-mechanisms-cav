@@ -1,0 +1,68 @@
+/* BibTeX key: Deeksha2017
+ * ID:         S135
+ * Authors:    Deeksha, Ajay Kumar, Manu Bansal
+ * Title:      A review on VANET security attacks and their countermeasure
+ * URL:        https://doi.org/10.1109/ISPCC.2017.8269745
+ */
+
+   
+Protection Goals {
+	Authentication,
+	Integrity,
+	Non Repudiation - NR,
+	Availability,
+	Confidentiality
+},
+
+Attacks {
+	DOS attack,
+	Sybil attack,
+	Replay Attack,
+	Routing attack,
+	Timing attack,
+	Eavesdropping,
+	Location Trailing,
+	Fake Information
+},
+
+Attackers {
+	/* No taxonomy */
+},
+
+Mitigations {
+	Prevention Measures for Location trailing Attack {
+		ID based system
+	},
+	Prevention Measures for Denial of Service - DOS - Attack {
+		IP Info Handling
+	},
+	Prevention Measures for Routing attacks {
+		Cryptography Hashing
+	},
+	Prevention Measures for Eavesdropping Attack {
+		Creation of cipher
+	},
+	Prevention Measures for Replay Attack {
+		Time-stamping
+	},
+	Prevention Measures for Bogus information Attack {
+		Hashing, 
+		Asymmetric cryptography
+	},
+	Prevention Measures for Sybil Attack {
+		Radio resource testing, 
+		Registration, 
+		Position verification
+	},
+	Prevention Measures for Impersonation Attack {
+		Trust authority, 
+		PK1
+	},
+	Prevention Measures for Timing Attack {
+		Encryption solution - TPM
+	},
+	Prevention Measures for Session hijacking Attack {
+		Encryption, 
+		Random SID generation
+	}
+}

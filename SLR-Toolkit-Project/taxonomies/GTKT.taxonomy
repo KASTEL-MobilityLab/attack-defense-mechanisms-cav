@@ -1,0 +1,52 @@
+/* BibTeX key: Gupta2020
+ * ID:         S309
+ * Authors:    Rajesh Gupta, Sudeep Tanwar, Neeraj Kumar, Sudhanshu Tyagi
+ * Title:      Blockchain-based security attack resilience schemes for autonomous vehicles in industry 4.0: A systematic review
+ * URL:        https://doi.org/10.1016/j.compeleceng.2020.106717
+ */
+Protection Goals {
+	/* No Protection Goals were classified */
+},
+
+Attacks {
+	Processing based {
+		Authentication {
+			Sybil attack,
+			GPS,
+			Wormhole attack,
+			Timing attack,
+			Masquerade attack,
+			Information Tampering,
+			Replication attack
+		},
+		Routing attack {
+			Eavesdropping,
+			DoS,
+			Misrouting attack,
+			Flooding,
+			Jamming attack
+		},
+		Attack on Accountability {
+			Auditing,
+			Non-Repudiation
+		},
+		Miscellaneous {
+			Replay attack,
+			Data Interception,
+			Greedy behavior attack,
+			Malware attack
+		}
+	}
+},
+
+Attackers {
+	/* No attackers were classified */
+},
+
+Mitigations {
+	Key based,
+	Trust based,
+	Identity based,
+	Misbehavior Detection,
+	ML based
+}

@@ -1,0 +1,138 @@
+/* BibTeX key: Sultana2021
+ * ID:         S225
+ * Authors:    Rukhsar Sultana, Jyoti Grover, Meenakshi Tripathi
+ * Title:      Security of SDN-based vehicular ad hoc networks: State-of-the-art and challenges
+ * URL:        https://doi.org/10.1016/j.vehcom.2020.100284
+ */
+   
+   /* In this paper VANET SDNs are represented as a mitigation and as attack target. */
+
+Protection Goals { /* Table 3 */
+	Authentication,
+	Availability,
+	Confidentiality,
+	Data integrity,
+	Non-repudiation
+},
+
+/*
+ * The attack taxonomies are divided between VANET and SDB based VANET.
+ * Different attack classification features where used in this paper: protection goals, network layers, and SDN features.
+ */
+Attacks { /* multiple classifications differing in the attack types included */
+
+	VANET security attacks { /* general, Table 3 */
+		Brute force attack,
+		GPS spoofing, 
+		Illusion attack, 
+		Bogus information attack, 
+		Replay attack,
+		Masquerading attack,
+		Sybil attack,
+		Tunneling attack, 
+		Man-in-the-middle attack, 
+		Routing attack,
+		Denial of Service attack, 
+		Distributed Denial of Service attack,
+		Repudiation,
+		Spamming,
+		Malware, 
+		Black hole attack,
+		Jamming,
+		Snooping attack,
+		Traffic analysis, 
+		Sinkhole attack,
+		Eavesdropping,
+		Tampering hardware attack,
+		Timing attack,
+		Misbehavior
+	},
+
+	Solution { /* Table 4, see Mitigations for the same solutions */
+		Attacks whose solutions are provided using centralized control SDN feature {
+			Masquerading attack,
+			Sybil attack,
+			Replay attack,
+			Sinkhole attack,
+			Black hole attack
+		},
+
+		Attacks whose solutions are provided using flow-based Controlling and Forwarding SDN feature {
+			Malware,
+			Distributed Denial of Service attack,
+			Bogus information attack
+		},
+
+		Attacks whose solutions are provided using programmability SDN feature {
+			Jamming,
+			Snooping attack,
+			Intrusion,
+			Denial of Service attack
+		},
+
+		Attacks whose solutions are not provided using SDN features {
+			Repudiation,
+			Tunneling attack,
+			Man-in-the-middle attack,
+			Tampering hardware attack,
+			Routing attack,
+			Timing attack,
+			Misbehavior
+		}
+	},
+
+	Origin { /* Table 5 */
+		Attacks occurring due to centralized control {
+			DDoS Attack,
+			Privacy violation,
+			Unauthorized access
+		},
+
+		Attacks occurring due to flow-based controlling and forwarding {
+			Conflict in rules,
+			Routing attacks {
+				/* distinction between Sybil/Replay/Sinkhole is given only in the textual description (Section 4.2.1) */		
+			},
+			DoS Attack
+		},
+
+		Attacks occurring due to programmability {
+			Network topology poisoning,
+			Malware
+		},
+
+		Miscellaneous attacks {
+			Control plane resource consumption,
+			Forgery {
+				/* Inclusion of GPS spoofing and Bogus information attack only given in the textual description (Section 4.2.1) */
+			}
+		},
+
+		Attacks inherited from VANET {
+			On Board Tampering,
+			Jamming,
+			Impersonation
+		}
+	}
+
+},
+
+Attackers {
+	/* no attacker classification */
+},
+
+Mitigations {
+
+	/* distinction between network-based solutions and host-based solutions (Section 4) is only included in the running text */
+
+	SDN approaches to overcome security challenges in VANET { /* Section 4.1.2 and Table 4 with mapping of attack types */
+		Solutions provided using centralized control feature,
+		Solutions provided using flow-based controlling feature,
+		Solutions provided using programmability feature
+	},
+
+	Novel security approaches in SDN based VANET { /* Section 4.2.2 */
+		Security attack detection, /* using blockchain and machine learning */ 
+		Trust based secure algorithms
+	}
+}
