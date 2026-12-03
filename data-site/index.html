@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SLR Taxonomy Unification – Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SLR Taxonomy Unification</h1>
+  <span id="stats" class="muted">loading …</span>
+</header>
+
+<div id="layout">
+  <!-- ============ Sidebar: search + results ============ -->
+  <aside id="sidebar">
+    <div class="searchbox">
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search S-numbers, authors, keys, titles, classes …  (press /)">
+      <details class="help">
+        <summary>Search syntax</summary>
+        <p>Words are combined with AND, every word may match any field. Accents and case are ignored.</p>
+        <table>
+          <tr><td><code>S59</code></td><td>ID of the study in the paper (Appendix A), also just <code>59</code></td></tr>
+          <tr><td><code>author:conti</code></td><td>only author names (<code>a:</code>)</td></tr>
+          <tr><td><code>key:Halder</code></td><td>BibTeX key</td></tr>
+          <tr><td><code>title:survey</code></td><td>title (<code>t:</code>)</td></tr>
+          <tr><td><code>class:sybil</code></td><td>the study's own class names (<code>c:</code>)</td></tr>
+          <tr><td><code>year:2020</code></td><td>also <code>year:2019-2022</code>, <code>year:&gt;2020</code></td></tr>
+          <tr><td><code>venue:access</code></td><td>journal / conference (<code>v:</code>)</td></tr>
+          <tr><td><code>kw:VANET</code></td><td>keywords of the study</td></tr>
+          <tr><td><code>"exact phrase"</code></td><td>quotes keep words together</td></tr>
+        </table>
+        <p><kbd>Enter</kbd> adds the first result to the matrix.</p>
+      </details>
+    </div>
+    <div id="banner"></div>
+    <div id="classHits"></div>
+    <div id="resultsHead"></div>
+    <ol id="results"></ol>
+  </aside>
+
+  <!-- ============ Main: matrix ============ -->
+  <main>
+    <nav id="tabs"></nav>
+    <div id="toolbar">
+      <!-- overview -->
+      <label class="switch" data-for="overview"><input type="checkbox" role="switch" id="sortCount"><span class="slider"></span>Sort by count</label>
+      <label class="switch" data-for="overview"><input type="checkbox" role="switch" id="hideZero"><span class="slider"></span>Hide classes without mappings</label>
+      <!-- dimensions -->
+      <label class="switch" data-for="dim"><input type="checkbox" role="switch" id="showNames"><span class="slider"></span>Show class names</label>
+      <label class="switch" data-for="dim"><input type="checkbox" role="switch" id="hideEmpty"><span class="slider"></span>Only rows used by selected papers</label>
+      <label class="switch" data-for="dim" id="unmappedSwitch"><input type="checkbox" role="switch" id="showUnmapped"><span class="slider"></span>Show unmapped classes</label>
+      <button id="expandAll" type="button" data-for="tree">Expand all</button>
+      <button id="collapseAll" type="button" data-for="tree">Collapse all</button>
+      <!-- analysis -->
+      <label data-for="ana" class="num-input">Confirmed by ≥ <input id="minStudies" type="number" min="1" max="50" step="1"> studies</label>
+      <label class="switch" data-for="ana" title="A class also gets the relations of its parent classes"><input type="checkbox" role="switch" id="inherit"><span class="slider"></span>Inherit from parent classes</label>
+      <label data-for="ana">Columns <select id="colDepth"></select></label>
+      <label class="switch" data-for="ana"><input type="checkbox" role="switch" id="exclRetracted"><span class="slider"></span>Exclude retracted</label>
+      <label class="switch" data-for="ana"><input type="checkbox" role="switch" id="onlySel"><span class="slider"></span>Only selected studies</label>
+      <!-- relations -->
+      <input id="relFilter" type="search" placeholder="filter pairs …" data-for="rel">
+      <span class="spacer"></span>
+      <button id="copyLink" type="button" title="Copy a link to this exact view">Copy link</button>
+      <button id="clearSel" type="button">Remove all studies</button>
+    </div>
+    <div id="matrixWrap"><div id="matrix"></div></div>
+  </main>
+</div>
+
+<dialog id="details"><div id="detailsBody"></div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"id":246,"dims":{"Goals":{"mapped":{},"unmapped":[]},"Attacks":{"mapped":{"26":["Message Injection",null,null,null,null],"59":["Message Suppression Attack",null,null,null,null]},"unmapped":[["Denial of Service Attack",null,null,null]]},"Attackers":{"mapped":{},"unmapped":[]},"Mitigations":{"mapped":{},"unmapped":[]}},"relations":{}}
